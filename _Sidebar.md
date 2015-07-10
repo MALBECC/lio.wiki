@@ -1,4 +1,4 @@
-[**Home**](www.google.com)
+[**Home**](https://github.com/nanolebrero/lio/wiki)
 
 **Introduction**
 * [First Page](www.google.com)
@@ -7,6 +7,6 @@
 
 ***
 
-**Other Title**
+**Developers**
 * And more stuff
 * Even more
