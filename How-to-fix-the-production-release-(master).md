@@ -1,0 +1,1 @@
+If there is some urgent change that needs to be done to master, a new branch must be created from it.
