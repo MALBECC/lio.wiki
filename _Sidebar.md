@@ -1,10 +1,10 @@
-### **Introduction**
+**Introduction**
 * [First Page](www.google.com)
 * Second Page
 
 
 ***
 
-### **Other Title**
+**Other Title**
 * And more stuff
 * Even more
