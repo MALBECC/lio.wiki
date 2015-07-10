@@ -1,1 +1,10 @@
 The most common way in which to contribute to the LIO project is either by adding a new feature or improving the way a feature is implemented. For any of these, the first step is to create a new branch from develop, where you will work in your contribution (1). Then, after you are done and have tested that the code works, you need to incorporate it back into the develop branch (2). Then you are done; your contribution will eventually be incorporated into the next release of LIO; you can delete your branch if you want, but please remain in touch in case any problem is detected with the code you modified.
+
+```
+git checkout -b feature develop
+```
+
+```
+git checkout develop
+git merge --no-ff feature
+```
