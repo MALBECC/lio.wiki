@@ -10,6 +10,19 @@ Testo
 git checkout master
 git merge --no-ff hotfix-v2.0.1
 git push
+```
+
+Mas testo
+
+```
+git checkout release-v2.1
+git merge --no-ff hotfix-v2.0.1
+git push
+```
+
+Ultimo testo
+
+```
 git checkout develop
 git merge --no-ff hotfix-v2.0.1
 git push
