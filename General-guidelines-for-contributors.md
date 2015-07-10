@@ -1,4 +1,6 @@
-Our work scheme is based mostly on the branching model proposed by Vincent Driessen in his page (http://nvie.com/posts/a-successful-git-branching-model/).
+Thank you for your interest in contributing to the LIO project!
+
+Before you start, please read this few pages and follow the guidelines we have established. Our work scheme is based mostly on the branching model proposed by Vincent Driessen in his page: http://nvie.com/posts/a-successful-git-branching-model/.
 
 Basically, there are two main branches called master (which has the latest release version of the code) and develop (which has the last working incorporations, not yet polished and released). Each contributor should branch from and into develop when adding new features; when all desired features have been successfully implemented into develop, a “new release” branch is started and dedicated to catch any remaining bugs and polishing the code to incorporate it to master in a production-ready state.
 
