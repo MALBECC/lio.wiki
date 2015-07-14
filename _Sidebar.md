@@ -9,5 +9,5 @@
 ***
 
 **[Developer Guide] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
-* And more stuff
+* The Gitflow Workflow
 * Even more
