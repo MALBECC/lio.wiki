@@ -10,4 +10,4 @@
 
 **[Developer Guide] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
 * The Gitflow Workflow
-* Even more
+* Pending Subjects
