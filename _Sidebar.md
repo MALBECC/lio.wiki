@@ -2,12 +2,12 @@
 
 ***
 
-**Introduction**
+**User Guide**
 * [First Page](www.google.com)
 * Second Page
 
 ***
 
-**Developers**
+**Developer Guide**
 * And more stuff
 * Even more
