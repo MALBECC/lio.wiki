@@ -3,7 +3,7 @@
 ***
 
 **[User Guide] (https://github.com/nanolebrero/lio/wiki/User-Guide-Contents)**
-* [First Page](www.google.com)
+* [First Page]
 * Second Page
 
 ***
