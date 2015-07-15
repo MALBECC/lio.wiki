@@ -3,14 +3,14 @@
 ***
 
 **[User Guide] (https://github.com/nanolebrero/lio/wiki/User-Guide-Contents)**
-* [First Page]
+* First Page
 * Second Page
 
 ***
 
 **[Developer Guide] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
 * The Gitflow Workflow
-* Add a new feature
+* Developing a new feature
 * Prepare a new release
 * Fix bugs on master
 * 
