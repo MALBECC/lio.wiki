@@ -1,7 +1,5 @@
 [**Wiki Home**](https://github.com/nanolebrero/lio/wiki)
 
-Getting Started With Git
-
 ***
 
 **[User Guide] (https://github.com/nanolebrero/lio/wiki/User-Guide-Contents)**
