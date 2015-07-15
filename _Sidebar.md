@@ -9,7 +9,7 @@
 ***
 
 **[Developer Guide] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
-* Getting started with Git
+* Getting started
 * The Gitflow Workflow
 * Developing a new feature
 * Prepare a new release
