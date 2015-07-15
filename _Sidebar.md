@@ -10,8 +10,9 @@
 
 **[Developer Guide] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
 * Getting Started
-* The Gitflow Workflow
-* Developing a new feature
-* Prepare a new release
-* Fix bugs on master
-* 
+* General Guidelines
+* Working on Additions
+* Preparing Releases
+* Fixing Production Code
+* Managing Commits
+* Managing Tracking
