@@ -10,4 +10,7 @@
 
 **[Developer Guide] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
 * The Gitflow Workflow
-* How to add a new feature
+* Add a new feature
+* Prepare a new release
+* Fix bugs on master
+* 
