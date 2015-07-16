@@ -8,3 +8,8 @@ Adhering to this guideline can be difficult, specially when you need to switch b
 ## Stashing
 
 Stashing is a useful tool for when you want to switch branches without *committing* the accumulated changes. Simply running `git stash` will create a new **local** stash into your stack and clean your current directory, allowing you to freely change branches now. You can then see all stashes of your stack (and their respective numbers id) by using `git stash list` and then reapply them by using `git stash apply stash@{n}` (where n is the stash number id). Note that the stash will be kept at the list unless you manually remove it by using `git stash drop stash@{n}`; keep your stack clean and don't let stashes accumulate!
+
+
+## Ammending
+
+Stashing is a useful tool
