@@ -1,3 +1,5 @@
 Welcome to the lio wiki! Thank you for your interest in our code.
 
+If you are going to use or develop for LIO, it is highly advisable that you do so by using git. You will need to install and configure the program and then clone the repository. [This page](https://help.github.com/articles/set-up-git/) may help you through the process.
+
 This wiki is currently under construction.
