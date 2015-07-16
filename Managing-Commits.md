@@ -14,8 +14,19 @@ Once you are done and back on the original branch, you can then see all stashes 
 
 ## Ammending
 
-What if you have *committed* something and immediately realize there was some minor detail missing? You can then overwrite your last *commit* by running `git commit --ammend`.
+What if you have *committed* something and immediately realize there was some minor detail missing? You can then run `git commit --ammend` to overwrite your last *commit*.
 
 Please note that when you do this you are in fact overwriting history; this will probably be fine at a local level and with such "recent" history, but **never ever** rewrite a *commit* that has already been pushed to github. This may create all sort of compatibility problems if the other users have already included said commit to their own history and their own work.
 
-If you do, by mistake, ammend commit you have just pushed, a simple solution to this is to simply pull from the remote repository, which will overwrite your ammend and you will be again in sync. Usually you don't have to worry about rewriting the history in github because git won't allow you to push if that is the case.
+If you do, by mistake, ammend commit you have just pushed, a simple solution to this is to simply pull from the remote repository, which will overwrite your ammend and you will be again in sync. Usually you don't have to worry about rewriting the history in github because git won't allow you to push if that is the case. That is, unless you explicitly force the pull: as a general rule, **never force anything**.
+
+## Squashing
+
+
+
+## Rebasing
+http://stackoverflow.com/questions/1186535/how-to-modify-a-specified-commit-in-git
+http://stackoverflow.com/questions/3926768/amend-a-commit-that-wasnt-the-previous-commit/3926832#3926832
+
+
+source: 
