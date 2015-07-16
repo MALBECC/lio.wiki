@@ -13,5 +13,6 @@
 * Working on Additions
 * Preparing Releases
 * Fixing Production Code
-* Managing Commits
 * Managing Tracking
+* Managing Commits
+* Rewriting History
