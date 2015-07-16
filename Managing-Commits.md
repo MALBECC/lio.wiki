@@ -5,3 +5,6 @@ This is not to say that *commits* are not allowed until the feature is completed
 Adhering to this guideline can be difficult, specially when you need to switch branches and git won't let you if you haven't *commited*, or if you need to save your changes **now** for any reason but you don't really want them to be a *commit* yet. Here are some tools that may help you in that respect; but if it ever comes to it, it is not terrible to do **one** "bad" *commit* once in a while, as long as you keep the good habits.
 
 
+## Stashing
+
+Stashing is a useful tool for when you want to switch branches without *committing* the accumulated changes. Simply running `git stash` will create a new **local** stash into your stack and clean your current directory, allowing you to freely change branches now. You can then see all stashes of your stack (and their respective numbers id) by using `git stash list` and then reapply them by using `git stash apply stash@{n}` (where n is the stash number id). Note that the stash will be kept at the list unless you manually remove it by using `git stash drop stash@{n}`; keep your stack clean and don't let stashes accumulate!
