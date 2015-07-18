@@ -16,3 +16,6 @@ This wiki is currently under construction.
 * https://git-scm.com/documentation
 * https://guides.github.com/
 * https://help.github.com/articles/good-resources-for-learning-git-and-github/
+
+* http://stackoverflow.com/questions/2613903/does-deleting-a-branch-in-git-remove-it-from-the-history
+* http://think-like-a-git.net/sections/graphs-and-git/garbage-collection.html
