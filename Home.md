@@ -6,8 +6,13 @@ This wiki is currently under construction.
 
 # Resources
 
-https://guides.github.com/features/wikis/
-https://github.com/mcMMO-Dev/mcMMO/wiki
-https://github.com/Netflix/Hystrix/wiki
-https://github.com/guard/guard/wiki/Create-a-guard
-http://stackoverflow.com/questions/15641937/git-workflow-nvie-branching-model-ahead-and-behind
+* https://guides.github.com/features/wikis/
+* https://github.com/mcMMO-Dev/mcMMO/wiki
+* https://github.com/Netflix/Hystrix/wiki
+* https://github.com/guard/guard/wiki/Create-a-guard
+* http://stackoverflow.com/questions/15641937/git-workflow-nvie-branching-model-ahead-and-behind
+
+* http://rogerdudler.github.io/git-guide/index.es.html
+* https://git-scm.com/documentation
+* https://guides.github.com/
+* https://help.github.com/articles/good-resources-for-learning-git-and-github/
