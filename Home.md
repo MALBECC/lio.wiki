@@ -19,3 +19,11 @@ This wiki is currently under construction.
 
 * http://stackoverflow.com/questions/2613903/does-deleting-a-branch-in-git-remove-it-from-the-history
 * http://think-like-a-git.net/sections/graphs-and-git/garbage-collection.html
+
+* http://stackoverflow.com/questions/253055/how-do-i-push-amended-commit-to-the-remote-git-repo
+* http://stackoverflow.com/questions/12370714/git-how-do-i-list-only-local-branches
+* https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+* http://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote
+* gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
+* https://ariejan.net/2011/07/05/git-squash-your-latests-commits-into-one/
+* http://stackoverflow.com/questions/1186535/how-to-modify-a-specified-commit-in-git
