@@ -24,6 +24,8 @@ This wiki is currently under construction.
 * http://stackoverflow.com/questions/12370714/git-how-do-i-list-only-local-branches
 * https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 * http://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote
-* gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
+* https://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
 * https://ariejan.net/2011/07/05/git-squash-your-latests-commits-into-one/
 * http://stackoverflow.com/questions/1186535/how-to-modify-a-specified-commit-in-git
+* https://www.youtube.com/watch?v=0fKg7e37bQE&index=1&list=PLryj8jRbjujB3EL3jyEPzf5fjYsIu1Z-i
+* https://www.youtube.com/watch?v=oFYyTZwMyAg&index=3&list=PLryj8jRbjujB3EL3jyEPzf5fjYsIu1Z-i
