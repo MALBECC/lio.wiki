@@ -31,3 +31,4 @@ This wiki is currently under construction.
 * https://www.youtube.com/watch?v=oFYyTZwMyAg&index=3&list=PLryj8jRbjujB3EL3jyEPzf5fjYsIu1Z-i
 
 * http://stackoverflow.com/questions/2389361/undo-a-git-merge
+* http://stackoverflow.com/questions/3338126/git-how-to-diff-the-same-file-between-two-different-commits-on-the-same-branch
