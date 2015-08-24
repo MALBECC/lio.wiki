@@ -14,3 +14,11 @@ The following commands will list: (1) the branches you have a local copy of, (2)
 The most common configuration is that each local branch will be “conected” to a remote branch with the same name: when you pull, you pull from remote branch “X” and commit into your local branch “X”, and when you push, git will try to push your local branch “X” into the remote branch “X”. This is called tracking, and this is not the only way in which it can be configured (local branches that were recently created and never pushed, will be connected to no remote branch). You can check how this is configured on your local clone by running the following command:
 
 	git branch -vv
+
+
+> FUENTES
+
+http://www.benjaminlhaas.com/blog/locally-and-remotely-renaming-branch-git
+http://stackoverflow.com/questions/4753888/git-renaming-branches-remotely
+http://solvedstack.com/questions/how-do-you-stop-tracking-a-remote-branch-in-git
+https://gist.github.com/blackymetal/5782003
