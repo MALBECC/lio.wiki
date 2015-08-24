@@ -16,9 +16,16 @@ The most common configuration is that each local branch will be “conected” t
 	git branch -vv
 
 
-> FUENTES
+# FUENTES
 
 http://www.benjaminlhaas.com/blog/locally-and-remotely-renaming-branch-git
 http://stackoverflow.com/questions/4753888/git-renaming-branches-remotely
 http://solvedstack.com/questions/how-do-you-stop-tracking-a-remote-branch-in-git
 https://gist.github.com/blackymetal/5782003
+http://stackoverflow.com/questions/6089294/why-do-i-need-to-do-set-upstream-all-the-time
+http://stackoverflow.com/questions/6591213/how-do-you-rename-the-local-branch
+http://stackoverflow.com/questions/3046436/how-do-you-stop-tracking-a-remote-branch-in-git
+http://www.gitguys.com/topics/tracking-branches-and-remote-tracking-branches/
+https://git-scm.com/book/it/v2/Git-Branching-Remote-Branches
+http://stackoverflow.com/questions/520650/make-an-existing-git-branch-track-a-remote-branch
+
