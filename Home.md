@@ -32,3 +32,5 @@ This wiki is currently under construction.
 
 * http://stackoverflow.com/questions/2389361/undo-a-git-merge
 * http://stackoverflow.com/questions/3338126/git-how-to-diff-the-same-file-between-two-different-commits-on-the-same-branch
+
+* https://help.github.com/articles/ignoring-files/
