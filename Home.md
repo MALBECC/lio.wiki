@@ -34,3 +34,13 @@ This wiki is currently under construction.
 * http://stackoverflow.com/questions/3338126/git-how-to-diff-the-same-file-between-two-different-commits-on-the-same-branch
 
 * https://help.github.com/articles/ignoring-files/
+
+* http://git-scm.com/book/en/v2
+* http://git-scm.com/book/en/v2/Git-on-the-Server-The-Protocols
+* http://rogerdudler.github.io/git-guide/index.es.html
+
+* https://help.github.com/articles/error-permission-denied-publickey/
+* https://help.github.com/articles/generating-ssh-keys/
+* http://stackoverflow.com/questions/27323525/git-change-tracking-configuration-of-branches
+* http://www.benjaminlhaas.com/blog/locally-and-remotely-renaming-branch-git
+* http://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote
