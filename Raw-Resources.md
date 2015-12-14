@@ -1,1 +1,0 @@
-This page contains links to other web-pages with useful information on how to work with git. We will be trying to process this information and incorporate in a more natural way into the wiki in the future.
