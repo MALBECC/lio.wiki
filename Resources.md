@@ -1,12 +1,12 @@
 This page contains links to other web-pages with useful information on how to work with git. We will be trying to process this information and incorporate in a more natural way into the wiki in the future.
 
-## General Reference
+### General Reference
 * https://git-scm.com/documentation
 * https://guides.github.com/
 
-## TODO: Extract information
+### Todo: Extract information
 
-## Unclasified
+### Unclasified
 * https://guides.github.com/features/wikis/
 * https://github.com/mcMMO-Dev/mcMMO/wiki
 * https://github.com/Netflix/Hystrix/wiki
