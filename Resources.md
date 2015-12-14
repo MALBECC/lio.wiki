@@ -39,3 +39,5 @@ This page contains links to other web-pages with useful information on how to wo
 * http://stackoverflow.com/questions/27323525/git-change-tracking-configuration-of-branches
 * http://www.benjaminlhaas.com/blog/locally-and-remotely-renaming-branch-git
 * http://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote
+* http://stackoverflow.com/questions/822811/showing-which-files-have-changed-between-two-revisions
+* http://stackoverflow.com/questions/9834689/comparing-two-branches-in-git
