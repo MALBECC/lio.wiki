@@ -1,6 +1,12 @@
 This page contains links to other web-pages with useful information on how to work with git. We will be trying to process this information and incorporate in a more natural way into the wiki in the future.
 
+## General Reference
+* https://git-scm.com/documentation
+* https://guides.github.com/
 
+## TODO: Extract information
+
+## Unclasified
 * https://guides.github.com/features/wikis/
 * https://github.com/mcMMO-Dev/mcMMO/wiki
 * https://github.com/Netflix/Hystrix/wiki
@@ -8,8 +14,6 @@ This page contains links to other web-pages with useful information on how to wo
 * http://stackoverflow.com/questions/15641937/git-workflow-nvie-branching-model-ahead-and-behind
 
 * http://rogerdudler.github.io/git-guide/index.es.html
-* https://git-scm.com/documentation
-* https://guides.github.com/
 * https://help.github.com/articles/good-resources-for-learning-git-and-github/
 
 * http://stackoverflow.com/questions/2613903/does-deleting-a-branch-in-git-remove-it-from-the-history
