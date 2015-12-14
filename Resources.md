@@ -4,7 +4,7 @@ This page contains links to other web-pages with useful information on how to wo
 * https://git-scm.com/documentation
 * https://guides.github.com/
 
-### Todo: Extract information
+### To do - Extract information
 
 ### Unclasified
 * https://guides.github.com/features/wikis/
