@@ -4,7 +4,7 @@ It is often necessary or useful (when looking for bugs or analyzing performance)
     $ (list of files)
     $ git diff branch_1..branch_2 -- path/to/file
 
-This will work for showing differences with your last commit; if you want to see the differences between a branch and your **working copy**, however, you should be using the following instead:
+This will work for showing differences between the last commits of both branches. However, if you are currently modifying a branch and you want to see the differences between another branch and your **working copy**, however, you should be using the following instead:
 
     $ git diff --name-status branch_1
     $ (list of files)
