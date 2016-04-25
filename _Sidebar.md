@@ -1,4 +1,6 @@
-[**Wiki Home**](https://github.com/nanolebrero/lio/wiki)
+[**General Information**](https://github.com/nanolebrero/lio/wiki)
+* Introduction to LIO
+* Second Page
 
 ***
 
@@ -8,7 +10,7 @@
 
 ***
 
-**[Developer Guide] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
+**[Developer Guidelines] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
 * [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines-for-Development)
 * Working on Additions
 * Preparing Releases
