@@ -2,5 +2,11 @@
 
 "When a project reaches the point at which no one completely understands the impact that code changes in one area will have on other areas, progress grinds to a halt" - Code Complete
 
+Dealing with complex numbers:
+
+* znum = complex( rpart, ipart ) ! will have the same kind as rpart and ipart
+* rpart = real( znum, kind=2 ) ! will have the kind specified
+
+
 ### Sources
 * Modern Fortran: Style and Usage - N. S. Clerman, W. Spector
