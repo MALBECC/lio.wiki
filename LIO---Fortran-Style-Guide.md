@@ -9,4 +9,5 @@ Dealing with complex numbers:
 
 
 ### Sources
+* [Fortran Best Practices](http://www.fortran90.org/src/best-practices.html)
 * Modern Fortran: Style and Usage - N. S. Clerman, W. Spector
