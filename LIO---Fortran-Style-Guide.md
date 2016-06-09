@@ -7,6 +7,8 @@ Dealing with complex numbers:
 * znum = complex( rpart, ipart ) ! will have the same kind as rpart and ipart
 * rpart = real( znum, kind=2 ) ! will have the kind specified
 
+REMEMBER:
+* Fortran has a column major order (it stores in memory first the array of the first index, then the second, etc)
 
 ### Sources
 * [Fortran Best Practices](http://www.fortran90.org/src/best-practices.html)
