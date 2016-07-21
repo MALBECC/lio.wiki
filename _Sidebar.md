@@ -6,7 +6,7 @@
 
 **[User Guide] (https://github.com/nanolebrero/lio/wiki/User-Guide-Contents)**
 * First Page
-* [How to: Clone and Compile LIO](https://github.com/nanolebrero/lio/wiki/How-to:-Clone-and-Compile-LIO)
+* [Clone and Compile LIO](https://github.com/nanolebrero/lio/wiki/Clone-and-Compile-LIO)
 * Second Page
 
 ***
