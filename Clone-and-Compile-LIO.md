@@ -12,7 +12,9 @@ Developers will always need an account for pushing content, and when using this 
 ***
 ### Compiling LIO
 
-
+>
+> $ ./configure -lio -noX11 gnu
+>
 
 
 ***
