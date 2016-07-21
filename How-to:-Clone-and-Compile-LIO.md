@@ -2,4 +2,11 @@
 
 >$ git clone https://github.com/nanolebrero/lio
 
-The easiest way to download a copy of lio is by using the previous command.
+This is the easiest way to download a copy of lio and will suffice if for users. 
+
+
+### Sources
+
+* http://stackoverflow.com/questions/29297154/git-invalid-username-or-password
+* http://stackoverflow.com/questions/20913962/github-authentication-failing-over-https-returning-wrong-email-address/21374369#21374369
+
