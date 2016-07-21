@@ -19,7 +19,9 @@ Developers will always need an account for pushing content, and when using this 
 
 > $ export LIOHOME=/dir/to/lio/
 
-> $ ./configure -lio -noX11 gnu
+> $ ./configure -lio -noX11 [-netcdfstatic -nofftw3] gnu
+
+> $ make clean
 
 > $ make install
 
