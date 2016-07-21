@@ -1,10 +1,8 @@
 ### Cloning LIO
 
-The easiest way to get a copy of LIO is to clone it using the https protocol. Users can clone (to download for the first time) and pull (to download updates) without needing and account in github. The corresponding commands are:
+The easiest way to get a copy of LIO is to clone it using the https protocol. You don't need a github account for downloading content this way (cloning and pulling), so it is specially useful for users. The following command will create a folder named "lio" and will download there the code (you can change that name). Whenever you wish to update it, just run `$ git pull` from anywhere inside that folder.
 
->$ git clone https://github.com/nanolebrero/lio
->
->$ git pull
+>$ git clone https://github.com/nanolebrero/lio lio
 
 
 
