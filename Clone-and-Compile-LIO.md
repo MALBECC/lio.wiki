@@ -5,6 +5,8 @@ The easiest way to get a copy of LIO is to clone it using the https protocol. Yo
 
 >$ git clone https://github.com/nanolebrero/lio local_lio
 
+Those two commands are the only git you need to know for using our production code (branch: master).
+
 Developers will always need an account for pushing content, and when using this protocol git will ask for their github username and password for authentication. For those concerned with security issues, github also offers the option of two-factor authentication and interacting via ssh protocol. More information is available [here](https://help.github.com/articles/which-remote-url-should-i-use/).
 
 ***
