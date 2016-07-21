@@ -7,13 +7,13 @@ The easiest way to get a copy of LIO is to clone it using the https protocol. Yo
 
 Developers will always need an account for pushing content, and when using this protocol git will ask for their github username and password for authentication. For those concerned with security issues, github also offers the option of two-factor authentication and interacting via ssh protocol. More information is available [here](https://help.github.com/articles/which-remote-url-should-i-use/).
 
+***
 ### Compiling LIO
 
 
 
 
 ***
-
 ### Sources
 
 * https://gist.github.com/grawity/4392747
