@@ -16,8 +16,11 @@ Developers will always need an account for pushing content, and when using this 
 ### Compiling AMBER with LIO
 
 > $ export AMBERHOME=/dir/to/amber/
+
 > $ export LIOHOME=/dir/to/lio/
+
 > $ ./configure -lio -noX11 gnu
+
 > $ make install
 
 
