@@ -8,3 +8,7 @@ git checkout -b feature develop
 git checkout develop
 git merge --no-ff feature
 ```
+
+Sources:
+* http://stackoverflow.com/questions/4752387/pushing-a-local-branch-up-to-github
+* https://help.github.com/articles/pushing-to-a-remote/
