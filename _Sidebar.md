@@ -6,7 +6,7 @@
 * Page...
 
 ## Developer Guide
-* [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines-for-Development)
+* [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines)
 * [Adding Features]()
 * [Preparing Releases]()
 * [Fixing Bugs]()
