@@ -1,4 +1,4 @@
-[**Home**](https://github.com/nanolebrero/lio/wiki)
+### [Home](https://github.com/nanolebrero/lio/wiki)
 
 ***
 
@@ -9,7 +9,7 @@
 
 ***
 
-**Developer Guide**
+### Developer Guide
 * [First Page](https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)
 * [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines-for-Development)
 * [Adding Features]()
