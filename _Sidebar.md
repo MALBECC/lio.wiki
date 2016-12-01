@@ -11,7 +11,7 @@
 
 ***
 
-**[Developer Guidelines] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
+**[Developer Guide] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
 * [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines-for-Development)
 * [How-to: Work on a new feature]()
 * [How-to: Prepare for a new release]()
