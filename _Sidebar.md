@@ -1,4 +1,4 @@
-# [Wiki Home](https://github.com/nanolebrero/lio/wiki)
+### [Wiki Home](https://github.com/nanolebrero/lio/wiki)
 
 ## User Guide
 * [First Page](https://github.com/nanolebrero/lio/wiki/User-Guide-Contents)
