@@ -5,13 +5,16 @@ git checkout -b feature develop
 ```
 
 
-Then, after you are done and have tested that the code works, you need to incorporate it back into the develop branch (2). Then you are done; your contribution will eventually be incorporated into the next release of LIO; you can delete your branch if you want, but please remain in touch in case any problem is detected with the code you modified.
-
+Then, after you are done and have tested that the code works, you need to incorporate it back into the develop branch. You can do this by executing the following commands.
 
 ```
 git checkout develop
 git merge --no-ff feature
 ```
+
+
+Then you are done; your contribution will eventually be incorporated into the next release of LIO; you can delete your branch if you want, but please remain in touch in case any problem is detected with the code you modified.
+
 
 Sources:
 * http://stackoverflow.com/questions/4752387/pushing-a-local-branch-up-to-github
