@@ -1,15 +1,15 @@
-### [Home](https://github.com/nanolebrero/lio/wiki)
+## [Home](https://github.com/nanolebrero/lio/wiki)
 
 ***
 
-### User Guide
+## User Guide
 * [First Page](https://github.com/nanolebrero/lio/wiki/User-Guide-Contents)
 * [Clone and Compile LIO](https://github.com/nanolebrero/lio/wiki/Clone-and-Compile-LIO)
 * Second Page
 
 ***
 
-### Developer Guide
+## Developer Guide
 * [First Page](https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)
 * [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines-for-Development)
 * [Adding Features]()
