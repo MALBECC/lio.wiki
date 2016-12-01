@@ -1,6 +1,4 @@
-[**General Information**](https://github.com/nanolebrero/lio/wiki)
-* Introduction to LIO
-* Second Page
+[**Home**](https://github.com/nanolebrero/lio/wiki)
 
 ***
 
