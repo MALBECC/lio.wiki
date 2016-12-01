@@ -1,4 +1,4 @@
-[**Home**](https://github.com/nanolebrero/lio/wiki)
+[***Home***](https://github.com/nanolebrero/lio/wiki)
 
 ***
 
