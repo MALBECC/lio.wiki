@@ -5,8 +5,6 @@
 * [Clone and Compile LIO](https://github.com/nanolebrero/lio/wiki/Clone-and-Compile-LIO)
 * Second Page
 
-***
-
 ## Developer Guide
 * [First Page](https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)
 * [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines-for-Development)
