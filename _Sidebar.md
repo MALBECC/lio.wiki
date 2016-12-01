@@ -13,9 +13,9 @@
 
 **[Developer Guidelines] (https://github.com/nanolebrero/lio/wiki/Developer-Guide-Contents)**
 * [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines-for-Development)
-* Working on Additions
-* Preparing Releases
-* Fixing Production Code
+* [How-to: Work on a new feature]()
+* [How-to: Prepare for a new release]()
+* [How-to: Fix bugs in the code]()
 * Managing Tracking
 * Managing Commits
 * Rewriting History
