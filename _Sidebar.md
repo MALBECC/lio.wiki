@@ -2,7 +2,7 @@
 
 ## User Guide
 * [Introduction to LIO](https://github.com/nanolebrero/lio/wiki/Introduction-to-LIO)
-* [Installation](https://github.com/nanolebrero/lio/wiki/Clone-and-Compile-LIO)
+* [Installation](https://github.com/nanolebrero/lio/wiki/Installation)
 * Page...
 
 ## Developer Guide
