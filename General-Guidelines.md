@@ -1,3 +1,9 @@
+* Introduction
+* Organization
+* Implementation
+* Advanced Topics
+
+
 Thank you for your interest in contributing to the LIO project!
 
 Before you start, please read this few pages and follow the guidelines we have established. Our work scheme is based mostly on the branching model proposed by Vincent Driessen in his page: http://nvie.com/posts/a-successful-git-branching-model/.
