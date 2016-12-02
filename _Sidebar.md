@@ -1,7 +1,7 @@
 ### [Wiki Home](https://github.com/nanolebrero/lio/wiki)
 
 ## User Guide
-* [Introduction to LIO](https://github.com/nanolebrero/lio/wiki/Introduction-to-LIO)
+* [Introduction](https://github.com/nanolebrero/lio/wiki/Introduction-to-LIO)
 * [Installation](https://github.com/nanolebrero/lio/wiki/Installation)
 * [Usage]()
 * [Tutorials]()
