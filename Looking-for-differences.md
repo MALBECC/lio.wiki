@@ -23,3 +23,12 @@ For reference, a general way of using the tool is:
 You can use "--name-status" in the place for "--options" (and path is where the path to the file goes). Lastly, if you wish to compare two different files in two different commits, you can use the following:
 
     $ git diff <revision_1>:<file_1> <revision_2>:<file_2>
+
+
+***
+
+Ver archivos diferentes
+> git diff --name-status branch1 branch2
+
+Ver diferencia en archivo
+> git diff branch1 branch2 -- file.f
