@@ -8,7 +8,7 @@
 
 ## Developer Guide
 * [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines)
-* [Adding Features]()
+* [Adding Features](https://github.com/nanolebrero/lio/wiki/Adding-Features)
 * [Preparing Releases]()
 * [Fixing Bugs]()
 * Managing Tracking
