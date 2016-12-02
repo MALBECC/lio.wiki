@@ -8,10 +8,10 @@
 
 ## Developer Guide
 * [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines)
-* [Issues: Organizing Work]()
-* [Branches: Adding Features](https://github.com/nanolebrero/lio/wiki/Adding-Features)
-* [Branches: New Releases]()
-* [Branches: Fixing Bugs](https://github.com/nanolebrero/lio/wiki/Fixing-Bugs)
+* [Organizing Work]()
+* [Adding Features](https://github.com/nanolebrero/lio/wiki/Adding-Features)
+* [New Releases]()
+* [Fixing Bugs](https://github.com/nanolebrero/lio/wiki/Fixing-Bugs)
 * Managing Tracking
 * Managing Commits
 * Rewriting History
