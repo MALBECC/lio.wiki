@@ -10,7 +10,7 @@
 * [General Guidelines](https://github.com/nanolebrero/lio/wiki/General-Guidelines)
 * [Adding Features](https://github.com/nanolebrero/lio/wiki/Adding-Features)
 * [Preparing Releases]()
-* [Fixing Bugs]()
+* [Fixing Bugs](https://github.com/nanolebrero/lio/wiki/Fixing-Bugs)
 * Managing Tracking
 * Managing Commits
 * Rewriting History
