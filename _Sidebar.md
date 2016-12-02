@@ -3,9 +3,7 @@
 ## User Guide
 * [Introduction to LIO](https://github.com/nanolebrero/lio/wiki/Introduction-to-LIO)
 * [Installation](https://github.com/nanolebrero/lio/wiki/Installation)
-* [Running liosolo]()
-* [Running lioamber]()
-* [Running liogromacs]()
+* [Usage]()
 * [Tutorials]()
 
 ## Developer Guide
