@@ -22,7 +22,7 @@ git checkout feature
 git merge --no-ff develop
 ```
 
-After merging your branch back into develop you are done: your contribution will eventually be incorporated into the next release of LIO. You can delete your branch if you want, but please remain in touch in case any problem is detected with the code you modified.
+After merging your branch back into develop you need to push it back to our github repository and you are done: your contribution will eventually be incorporated into the next release of LIO. You can delete your branch if you want, but please remain in touch in case any problem is detected with the code you modified.
 
 
 Sources:
