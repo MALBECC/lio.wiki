@@ -11,7 +11,10 @@ git checkout develop
 git merge --no-ff feature
 ```
 
-If new changes are incorporated into develop before you are ready to merge your work, you will have to first incorporate the new features in your own branch and only after making sure that everything works fine
+If changes are made in the develop branch while you are working on your feature, you will have to incorporate them in your own branch before merging back into develop. Though you can do this after your are done working, just before
+
+
+If new changes were incorporated into develop before you were ready to merge your work, you will have to first include those changes in your own branch. Then, after 
 
 Then you are done; your contribution will eventually be incorporated into the next release of LIO; you can delete your branch if you want, but please remain in touch in case any problem is detected with the code you modified.
 
