@@ -15,8 +15,3 @@
 * Managing Tracking
 * Managing Commits
 * Rewriting History
-
-## References
-* Managing Tracking
-* Managing Commits
-* Rewriting History
