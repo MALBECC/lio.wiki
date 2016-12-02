@@ -6,6 +6,10 @@ Basically, there are two main branches called master (which has the latest relea
 
 If it is necessary to make a modification to the production code in master and it cannot wait for the next version, it can be done via hotfixes. A new branch is created from master, and once the problem is fixed, it is then merged into master and into develop (or into the current release branch instead of develop, if such branch exists).
 
+Description still pending.
+
+Article: https://guides.github.com/features/issues/
+
 
 ## Adding a new feature
 
