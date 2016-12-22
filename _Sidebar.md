@@ -1,12 +1,6 @@
-### [Wiki Home](https://github.com/nanolebrero/lio/wiki)
+### [Home](https://github.com/nanolebrero/lio/wiki)
 
-## User Guide
-* [Introduction](https://github.com/nanolebrero/lio/wiki/Introduction)
-* [Installation](https://github.com/nanolebrero/lio/wiki/Installation)
-* [Usage]()
-* [Tutorials]()
-
-## Developer Guide
+## Developer Guidelines
 * [Overview](https://github.com/nanolebrero/lio/wiki/General-Guidelines)
 * [Planification]()
 * [Adding Features](https://github.com/nanolebrero/lio/wiki/Adding-Features)
