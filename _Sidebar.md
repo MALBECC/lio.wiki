@@ -1,4 +1,4 @@
-# [Home](https://github.com/nanolebrero/lio/wiki)
+## [Home](https://github.com/nanolebrero/lio/wiki)
 
 ## Developer Guidelines
 * [Overview](https://github.com/nanolebrero/lio/wiki/General-Guidelines)
