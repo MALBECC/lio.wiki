@@ -4,7 +4,12 @@ This page contains links to other web-pages with useful information on how to wo
 * https://git-scm.com/documentation
 * https://guides.github.com/
 
-### To do - Extract information
+### Testing
+* https://en.wikipedia.org/wiki/Functional_testing
+* https://en.wikipedia.org/wiki/Integration_testing
+* https://en.wikipedia.org/wiki/Software_verification_and_validation
+* https://en.wikipedia.org/wiki/Unit_testing
+* https://en.wikipedia.org/wiki/Software_testing
 
 ### Unclasified
 * https://guides.github.com/features/wikis/
