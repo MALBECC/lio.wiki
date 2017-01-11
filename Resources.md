@@ -50,3 +50,7 @@ This page contains links to other web-pages with useful information on how to wo
 * http://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote
 * http://stackoverflow.com/questions/822811/showing-which-files-have-changed-between-two-revisions
 * http://stackoverflow.com/questions/9834689/comparing-two-branches-in-git
+
+* https://help.github.com/articles/defining-the-mergeability-of-pull-requests/
+* https://help.github.com/articles/enabling-required-status-checks/
+* https://help.github.com/articles/about-pull-request-merges/
