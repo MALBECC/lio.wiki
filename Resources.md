@@ -54,3 +54,6 @@ This page contains links to other web-pages with useful information on how to wo
 * https://help.github.com/articles/defining-the-mergeability-of-pull-requests/
 * https://help.github.com/articles/enabling-required-status-checks/
 * https://help.github.com/articles/about-pull-request-merges/
+
+* [Show current hash](http://stackoverflow.com/questions/949314/how-to-retrieve-the-hash-for-the-current-commit-in-git)
+* [Show log with nice format](http://stackoverflow.com/questions/1441010/the-shortest-possible-output-from-git-log-containing-author-and-date)
