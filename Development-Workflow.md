@@ -70,20 +70,19 @@ A final comment to add is that the name of the local branch and the name of the 
 
 If new changes by other contributors are incorporated in the `develop` branch, you will probably want to include them in your working branch as soon as possible. This is because you **will have to** do it before being able to send your own contributions, and is usually better to incorporate them one at a time that all at once.
 
-In order to do this you will first need to update your copy of the `develop` branch. This should be an easy two step process in which you first update the branch in one of your current workstation and then push the changes to your online repository. After this you should simply pull the changes in your other clones from your repository and this stage is done. The relevant commands, respectively, are:
+In order to do this you will first need to update your copy of the `develop` branch. This should be an easy two step process in which you first update the branch in your current clone and then push the changes to your online repository. The relevant commands, respectively, are:
 
 ```
-# ( in any of your clones )
 $ git checkout develop
-$ git pull upstream develop
+$ git pull --ff-only upstream develop
 $ git push origin develop
 ```
-```
-# ( in the rest of your clones )
-$ git checkout develop
-$ git pull origin develop
-```
 
+This should run smoothly as long as you keep your forked version of 'develop' as a perfect copy of the one in the main repository. This is why you should always work in separate branches and not in `develop` directly, and this is why when you ask for a pull request, you do it directly from your working branch (as you will see in the next section).
+
+
+
+After having updated both `develop` and your working branches and pushing to your online forked repository, you will probably want to update your other clones by pulling the new changes.
 
 
 <br>
