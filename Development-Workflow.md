@@ -61,7 +61,9 @@ $ git branch branch_name --set-upstream-to origin/branch_name
 $ git push -u branch_name origin
 ```
 
-Your branch `branch_name` is now ready and configured: now you can modify files and add your own features, commit to save your changes, and push them to your repository to share among your other workstations or collaborators. Please check out our other sections on how to use commits, style guides and how we organize our code to make sure your contributions will comply with our coding rules. See the last section to find out how to finally incorporate your changes to the official distribution.
+Your branch `branch_name` is now ready and configured; to make sure everything looks good, you can run `git branch -vv`, which should show you your branches and what are they tracking.
+
+Now you can modify files and add your own features, commit to save your changes, and push them to your repository to share among your other workstations or collaborators. Please check out our other sections on how to use commits, style guides and how we organize our code to make sure your contributions will comply with our coding rules. See the last section to find out how to finally incorporate your changes to the official distribution.
 
 A final comment to add is that the name of the local branch and the name of the remote branch is tracking need not be the same name. Moreover, you may have many local branches tracking the same remote branch. This is more advanced git usage and you don't need it by now, but when you are interested you can learn more in our sections on how to manage branches and remotes.
 
