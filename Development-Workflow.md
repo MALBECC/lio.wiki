@@ -3,7 +3,7 @@ The main repository of LIO (this one) will permanently maintain the two basic br
 If you want to contribute to our code, the first step is creating a github account ([sign up here](https://github.com/join?source=header-home)) and forking this repository (click "Fork" on the upper right corner of this page). The following sections contain basic descriptions on the 4 most important processes you will need to perform. Further knowledge on how git and github work is encouraged, but this should suffice for your first steps.
 
 
-## Cloning your repository
+# Cloning your repository
 
 When you clone your repository, you make a local copy in your computer of all the information on your remote repository. This local copy is "linked" to the repository hosted in github so as to let you easily update changes in one or the other. This way you can not only keep those two synced, but also all your cloned copies in all your workstations.
 
@@ -28,12 +28,12 @@ This will set up a `local_repo` folder in your current location and download the
 >$ git remote add upstream git@github.com:nanolebrero/lio
 
 
-## Working in Branches
+# Working in Branches
 
 
-## Updating Changes
+# Updating Changes
 
 Now enter your new directory and change your current branch (probably `master`) to `develop` using `>$ git checkout develop`. Create a new branch by running `>$ git checkout -b newbranch` and push it to your online repository with `git push -u origin newbranch`. Now you can work here, commit changes and push them to you forked repository as you please. 
 
 
-## Sending your work
+# Sending your work
