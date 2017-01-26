@@ -80,6 +80,7 @@ $ git push origin develop
 
 This should run smoothly as long as you keep your forked version of 'develop' as a perfect copy of the one in the main repository. This is why you should always work in separate branches and not in `develop` directly, and this is why when you ask for a pull request, you do it directly from your working branch (as you will see in the next section).
 
+Now you have to incorporate this new changes in your working branch. The best way to do this that keeps the contribution process as clean as possible is to do a rebase of your work.
 
 
 After having updated both `develop` and your working branches and pushing to your online forked repository, you will probably want to update your other clones by pulling the new changes.
@@ -87,3 +88,10 @@ After having updated both `develop` and your working branches and pushing to you
 
 <br>
 ## Sending your work
+
+After this, if you wish to delete your branch you can do so using the following commands. The first will delete your local branch, whereas the second one will ask github to delete the one in your online repository. Make sure this is what you want before proceeding.
+
+```
+git branch -d branch_name
+git push origin :branch_name
+```
