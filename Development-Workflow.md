@@ -106,13 +106,19 @@ $ git checkout branch_name
 $ git reset --hard origin/branch_name
 ```
 
-Never forget that this rebasing is effectively a re-write of the history of the branch. Overwritting the history of branches (sections) where contributions are decentralized is usually not very nice. So be careful when working collaboratively in one of your feature branches and beware of not keeping different commits in different clones for the same branch.
+Never forget that this rebasing is effectively a re-write of the history of the branch. Overwritting the history of branches (sections) where contributions are decentralized is usually not a very good idea. So be careful when working collaboratively in one of your feature branches and beware of not keeping different commits in different clones for the same branch.
 
 <br><a href="#top">Back to the top</a><br>
 
 ## Sending your work
 
-After this, if you wish to delete your branch you can do so using the following commands. The first will delete your local branch, whereas the second one will ask github to delete the one in your online repository. Make sure this is what you want before proceeding.
+When you are done with a block of changes and you wish us to incorporate it to our official distribution, you need to ask for a pull request. In order to do so, first make sure that you have rebased your branch with the latest modifications in `develop` and that you have pushed it to your github repository. Please, also make sure you have read and complied with the guidelines uploaded to this wiki regarding code style, organization, testing, etc.
+
+Now go to the online page of your repository and click on the "New pull request" button in the upper left corner, right next to the branch selection list. The base fork should be `nanolebrero/lio` and the base branch should be develop, whereas the head fork should be your own and the head branch your feature branch. Notice that you request a pull directly from your branch in your fork to `develop` in the original repository without passing through your own copy of `develop`. As explained earlier, it is important that your forked copy of `develop` should only be modified by fast-forwarding changes made to the original.
+
+Now that you have sent your changes, all that is left is that someone reviews them and decides whether to incorporate them or ask you to make any modifications. If other incorporations are made before yours is approved, you might be asked to rebase your work again before it can be accepted. Denials are also a possibility, so to dramatically reduce that chance it helps a lot to check with us before starting to add a feature without us knowing about it. Collaboration is communication.
+
+After you are completely finished, please do keep in touch in case a problem is later detected in your code modifications (or related to). If you wish to delete your branch you can do so using the following commands: the first one will delete your local branch, whereas the second one will ask github to delete the one in your online repository. Make sure this is what you want before proceeding.
 
 ```
 git branch -d branch_name
