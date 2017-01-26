@@ -30,10 +30,10 @@ This will set up a `local_repo` folder in your current location and download the
 
 # Working in Branches
 
+Now enter your new directory and change your current branch (probably `master`) to `develop` using `>$ git checkout develop`. Create a new branch by running `>$ git checkout -b newbranch` and push it to your online repository with `git push -u origin newbranch`. Now you can work here, commit changes and push them to you forked repository as you please. 
 
 # Updating Changes
 
-Now enter your new directory and change your current branch (probably `master`) to `develop` using `>$ git checkout develop`. Create a new branch by running `>$ git checkout -b newbranch` and push it to your online repository with `git push -u origin newbranch`. Now you can work here, commit changes and push them to you forked repository as you please. 
 
 
 # Sending your work
