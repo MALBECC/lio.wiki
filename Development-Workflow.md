@@ -9,6 +9,8 @@ When you clone your repository, you make a local copy in your computer of all th
 
 The process of cloning a repository is described in the main page of this Wiki, and you could adapt that for your forked version and use it as it is. Here we will first describe how to set up a clone by using the ssh protocol instead of the https, because the first one is usually more secure and comfortable for development (to reconfigure a clone from https to ssh, check [this link](https://help.github.com/articles/changing-a-remote-s-url/#switching-remote-urls-from-ssh-to-https)). If you wish to keep using https, feel free to skip this part **except for the third step** of setting up the upstream remote (adapted for https).
 
+For more information on github protocols, you can check out this [link](https://help.github.com/articles/which-remote-url-should-i-use/).
+
 1) You will first need and ssh keypair. You can [check your keypairs](https://help.github.com/articles/checking-for-existing-ssh-keys/) by running `ls -al ~/.ssh`: they have the form `id_blabla` and `id_blabla.pub` (the private-key and public-key respectively). If you don't have one or you want to [create a new one](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key) for this clone, you can do so by running:
 
 >$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
@@ -21,7 +23,7 @@ You can accept the default location, but it is advisable to not leave the passph
 
 This will set up a `local_repo` folder in your current location and download there all the content of your forked repository (`user` and `repo` should be changed with your user and fork's information).
 
-3) Finally we will set up a special remote that points to the original repository. You won't be able to push here, but I will be useful for pulling data. You simply need to run the following command:
+3) Finally we will set up a special remote that points to the original repository. You won't be able to push here, but I will be useful for pulling data. If you want to know more about remotes you can check out this [link](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes). For now, you simply need to run the following command:
 
 >$ git remote add upstream git@github.com:nanolebrero/lio
 
