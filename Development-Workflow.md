@@ -19,9 +19,9 @@ You can accept the default location, but it is advisable to not leave the passph
 
 2) Then you need to add your private-key to your ssh agent (`ssh-add ~/.ssh/id_rsa`) and then add your public-key to your github account (you can follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)). Now you are ready to clone your repository:
 
->$ git clone git@github.com:user/repo.git local_repo
+>$ git clone git@github.com:user_name/repo_name.git local_repo
 
-This will set up a `local_repo` folder in your current location and download there all the content of your forked repository (`user` and `repo` should be changed with your user and fork's information).
+This will set up a `local_repo` folder in your current location and download there all the content of your forked repository (`user_name` and `repo_name` should be changed with your user and fork's information).
 
 3) Finally we will set up a special remote that points to the original repository. You won't be able to push here, but I will be useful for pulling data. If you want to know more about remotes you can check out this [link](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes). For now, you simply need to run the following command:
 
