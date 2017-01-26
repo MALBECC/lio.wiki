@@ -39,9 +39,9 @@ $ git remote add upstream git@github.com:nanolebrero/lio
 
 As a general rule of thumb you should never modify `master` or `develop` directly. You should always create new branches, make your modifications there, and then merge them back into `develop` (which will eventually be merged into `master`).
 
-To create a new branch to work in, you should do so branching off `develop` by running any of these two set of commands (two are included for illustrative purposes):
+To create a new branch to work in, you should do so branching off `develop` by running any of these two set of commands:
 
-```bashscript
+```
 $ git branch branch_name develop
 $ git checkout branch_name #switch to new branch
 ```
@@ -50,9 +50,18 @@ $ git checkout branch_name #switch to new branch
 $ git checkout -b branch_name develop
 ```
 
-The first will automatically switch you to that branch And now you should switch to that branch (`git checkout branch_name`)
+We include two options for illustrative purposes: the first creates the branch and switches to it in two steps, whereas the second performs both operations with the same command. Now that you have switched to the branch, you have to push it to your remote repository and set it up to track it so that it will know where to push changes. Again, we show how to do so in two steps or in one:
 
- to `develop` using `>$ git checkout develop`. Create a new branch by running `>$ git checkout -b newbranch` and push it to your online repository with `git push -u origin newbranch`. Now you can work here, commit changes and push them to you forked repository as you please. 
+```
+$ git push origin branch_name
+$ git branch branch_name --set-upstream-to origin/branch_name
+```
+
+```
+$ git push -u branch_name origin
+```
+
+A little comment to add is that the name of the local branch and the name of the remote branch is tracking need not be the same name. Moreover, you may have many local branches tracking the same remote branch. You can check our sections on how to manage branches and remotes to know more about this.
 
 <br>
 ## Updating Changes
