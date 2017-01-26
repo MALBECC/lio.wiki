@@ -2,6 +2,11 @@ The main repository of LIO (this one) will permanently maintain the two basic br
 
 If you want to contribute to our code, the first step is creating a github account ([sign up here](https://github.com/join?source=header-home)) and forking this repository (click "Fork" on the upper right corner of this page). The following sections contain basic descriptions on the 4 most important processes you will need to perform. Further knowledge on how git and github work is encouraged, but this should suffice for your first steps.
 
+* [Cloning your repository]()
+* [Working in Branches]()
+* [Updating Changes]()
+* [Sending your work]()
+
 <br>
 ## Cloning your repository
 
