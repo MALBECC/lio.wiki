@@ -68,6 +68,20 @@ A final comment to add is that the name of the local branch and the name of the 
 <br>
 ## Updating Changes
 
+If new changes by other contributors are incorporated in the `develop` branch, you will probably want to include them in your working branch as soon as possible. This is because you **will have to** do it before being able to send your own contributions, and is usually better to incorporate them one at a time that all at once.
+
+In order to do this you will first need to update your copy of the `develop` branch. This should be an easy two step process in which you first update the branch in one of your current workstation and then push the changes to your online repository. After this you should simply pull the changes in your other clones from your repository and this stage is done. The relevant commands, respectively, are:
+
+```
+$ git checkout develop
+$ git pull upstream develop
+$ git push origin develop
+```
+```
+$ git checkout develop
+$ git pull origin develop
+```
+
 
 
 <br>
