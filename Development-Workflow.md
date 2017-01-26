@@ -82,10 +82,24 @@ $ git push origin develop
 
 This should run smoothly as long as you keep your forked version of 'develop' as a perfect copy of the one in the main repository. This is why you should always work in separate branches and not in `develop` directly, and this is why when you ask for a pull request, you do it directly from your working branch (as you will see in the next section).
 
-Now you have to incorporate this new changes in your working branch. The best way to do this that keeps the contribution process as clean as possible is to do a rebase of your work.
+Now you have to incorporate this new changes in your working branch. The best way to do this that keeps the contribution process as clean as possible is to do a rebase of your work. Basically, git will take the last common ancestor of both branches and then proceed to apply over the last commit of `develop` all the commits of your working branch that follow said ancestor. To do this you have to run the following command:
+
+```
+$ git checkout branch_name
+$ git pull --rebase develop
+```
+
+As with regular merges, you will be asked to resolve any resulting conflicts, but you may be required to do so more that once (remember: all your commits will be re-applied as patches to the last commit of `develop`). 
 
 
-After having updated both `develop` and your working branches and pushing to your online forked repository, you will probably want to update your other clones by pulling the new changes.
+After having updated both `develop` and your working branches and pushing to your online forked repository, you will probably want to update your other clones by pulling the new changes. Remember that `develop` was only fast-forwarded, but your working branches were rebased, so you will have to do force pulls to overwrite your local configurations. You should be able to see how having different commits in different clones overcomplicates things, so try to keep your work in one clone.
+
+```
+$ git checkout develop
+$ git pull origin develop
+$ git checkout branch_name
+$ git reset --hard origin/branch_name
+```
 
 
 <br>
