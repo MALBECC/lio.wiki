@@ -13,25 +13,46 @@ For more information on github protocols, you can check out this [link](https://
 
 1) You will first need and ssh keypair. You can [check your keypairs](https://help.github.com/articles/checking-for-existing-ssh-keys/) by running `ls -al ~/.ssh`: they have the form `id_blabla` and `id_blabla.pub` (the private-key and public-key respectively). If you don't have one or you want to [create a new one](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key) for this clone, you can do so by running:
 
->$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+```
+$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+```
 
 You can accept the default location, but it is advisable to not leave the passphrase empty.
 
 2) Then you need to add your private-key to your ssh agent (`ssh-add ~/.ssh/id_rsa`) and then add your public-key to your github account (you can follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)). Now you are ready to clone your repository:
 
->$ git clone git@github.com:user_name/repo_name.git local_repo
+```
+$ git clone git@github.com:user_name/repo_name.git local_repo
+```
 
 This will set up a `local_repo` folder in your current location and download there all the content of your forked repository (`user_name` and `repo_name` should be changed with your user and fork's information).
 
 3) Finally we will set up a special remote that points to the original repository. You won't be able to push here, but I will be useful for pulling data. If you want to know more about remotes you can check out this [link](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes). For now, you simply need to run the following command:
 
->$ git remote add upstream git@github.com:nanolebrero/lio
+```
+$ git remote add upstream git@github.com:nanolebrero/lio
+```
 
 
 <br>
 ## Working in Branches
 
-Now enter your new directory and change your current branch (probably `master`) to `develop` using `>$ git checkout develop`. Create a new branch by running `>$ git checkout -b newbranch` and push it to your online repository with `git push -u origin newbranch`. Now you can work here, commit changes and push them to you forked repository as you please. 
+As a general rule of thumb you should never modify `master` or `develop` directly. You should always create new branches, make your modifications there, and then merge them back into `develop` (which will eventually be merged into `master`).
+
+To create a new branch to work in, you should do so branching off `develop` by running any of these two set of commands (two are included for illustrative purposes):
+
+```bashscript
+$ git branch branch_name develop
+$ git checkout branch_name #switch to new branch
+```
+
+```
+$ git checkout -b branch_name develop
+```
+
+The first will automatically switch you to that branch And now you should switch to that branch (`git checkout branch_name`)
+
+ to `develop` using `>$ git checkout develop`. Create a new branch by running `>$ git checkout -b newbranch` and push it to your online repository with `git push -u origin newbranch`. Now you can work here, commit changes and push them to you forked repository as you please. 
 
 <br>
 ## Updating Changes
