@@ -73,11 +73,13 @@ If new changes by other contributors are incorporated in the `develop` branch, y
 In order to do this you will first need to update your copy of the `develop` branch. This should be an easy two step process in which you first update the branch in one of your current workstation and then push the changes to your online repository. After this you should simply pull the changes in your other clones from your repository and this stage is done. The relevant commands, respectively, are:
 
 ```
+# ( in any of your clones )
 $ git checkout develop
 $ git pull upstream develop
 $ git push origin develop
 ```
 ```
+# ( in the rest of your clones )
 $ git checkout develop
 $ git pull origin develop
 ```
