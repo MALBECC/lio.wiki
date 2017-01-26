@@ -17,13 +17,11 @@ You will first need and ssh keypair. You can [check your keypairs](https://help.
 
 You can accept the default location, but it is advisable to not leave the passphrase empty.
 
-Then you need to add your private-key to your ssh agent (`ssh-add ~/.ssh/id_rsa`) and then add your public-key to your github account (you can follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)).
+Then you need to add your private-key to your ssh agent (`ssh-add ~/.ssh/id_rsa`) and then add your public-key to your github account (you can follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)). Now you are ready to clone your repository:
 
-We will first then clone our repository by running the following command:
+>$ git clone git@github.com:user/repo.git local_repo
 
->$ git clone https://github.com/user/repo local_name
-
-This will set up a `local_name` folder in your current location and download there all the content of your forked repository (`user` and `repo` should be changed with your fork's information). The information here will stay linked to your github online repository via an https protocol, but it is possible (and recommended) to use an ssh protocol instead (for more information visit [this page](https://help.github.com/articles/which-remote-url-should-i-use/)).
+This will set up a `local_repo` folder in your current location and download there all the content of your forked repository (`user` and `repo` should be changed with your user and fork's information).
 
 ### Useful configuration
 
