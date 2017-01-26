@@ -17,6 +17,8 @@ You will first need and ssh keypair. You can [check your keypairs](https://help.
 
 You can accept the default location, but it is advisable to not leave the passphrase empty.
 
+Then you need to add your private-key to your ssh agent (`ssh-add ~/.ssh/id_rsa`) and then add your public-key to your github account (you can follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/)).
+
 We will first then clone our repository by running the following command:
 
 >$ git clone https://github.com/user/repo local_name
