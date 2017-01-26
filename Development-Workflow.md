@@ -38,9 +38,7 @@ This will set up a `local_repo` folder in your current location and download the
 $ git remote add upstream git@github.com:nanolebrero/lio
 ```
 
-<br><div style="text-align: right">
-<a href="#top">Back to the top</a>
-</div><br>
+<br><div style="text-align: right"><a href="#top">Back to the top</a></div><br>
 
 ## Working in Branches
 
