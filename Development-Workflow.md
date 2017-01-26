@@ -7,7 +7,7 @@ If you want to contribute to our code, the first step is creating a github accou
 * [Updating Changes](https://github.com/nanolebrero/lio/wiki/Development-Workflow#updating-changes)
 * [Sending your work](https://github.com/nanolebrero/lio/wiki/Development-Workflow#sending-your-work)
 
-<br>
+<br><br>
 ## Cloning your repository
 
 When you clone your repository, you make a local copy in your computer of all the information on your remote repository. This local copy is "linked" to the repository hosted in github so as to let you easily update changes in one or the other. This way you can not only keep those two synced, but also all your cloned copies in all your workstations.
@@ -38,8 +38,10 @@ This will set up a `local_repo` folder in your current location and download the
 $ git remote add upstream git@github.com:nanolebrero/lio
 ```
 
+<br>
 <a href="#top">Back to the top</a>
 <br>
+
 ## Working in Branches
 
 As a general rule of thumb you should never modify `master` or `develop` directly. You should always create new branches, make your modifications there, and then merge them back into `develop` (which will eventually be merged into `master`).
@@ -72,8 +74,8 @@ Now you can modify files and add your own features, commit to save your changes,
 
 A final comment to add is that the name of the local branch and the name of the remote branch is tracking need not be the same name. Moreover, you may have many local branches tracking the same remote branch. This is more advanced git usage and you don't need it by now, but when you are interested you can learn more in our sections on how to manage branches and remotes.
 
-<a href="#top">Back to the top</a>
-<br>
+<br><a href="#top">Back to the top</a><br>
+
 ## Updating Changes
 
 If new changes by other contributors are incorporated in the `develop` branch, you will probably want to include them in your working branch as soon as possible. This is because you **will have to** do it before being able to send your own contributions, and is usually better to incorporate them one at a time that all at once.
@@ -108,8 +110,8 @@ $ git reset --hard origin/branch_name
 
 Never forget that this rebasing is effectively a re-write of the history of the branch. Overwritting the history of branches (sections) where contributions are decentralized is usually not very nice. So be careful when working collaboratively in one of your feature branches and beware of not keeping different commits in different clones for the same branch.
 
-<a href="#top">Back to the top</a>
-<br>
+<br><a href="#top">Back to the top</a><br>
+
 ## Sending your work
 
 After this, if you wish to delete your branch you can do so using the following commands. The first will delete your local branch, whereas the second one will ask github to delete the one in your online repository. Make sure this is what you want before proceeding.
@@ -119,4 +121,4 @@ git branch -d branch_name
 git push origin :branch_name
 ```
 
-<a href="#top">Back to the top</a>
+<br><a href="#top">Back to the top</a>
