@@ -38,7 +38,7 @@ This will set up a `local_repo` folder in your current location and download the
 $ git remote add upstream git@github.com:nanolebrero/lio
 ```
 
-
+<a href="#top">Back to the top</a>
 <br>
 ## Working in Branches
 
@@ -72,6 +72,7 @@ Now you can modify files and add your own features, commit to save your changes,
 
 A final comment to add is that the name of the local branch and the name of the remote branch is tracking need not be the same name. Moreover, you may have many local branches tracking the same remote branch. This is more advanced git usage and you don't need it by now, but when you are interested you can learn more in our sections on how to manage branches and remotes.
 
+<a href="#top">Back to the top</a>
 <br>
 ## Updating Changes
 
@@ -107,6 +108,7 @@ $ git reset --hard origin/branch_name
 
 Never forget that this rebasing is effectively a re-write of the history of the branch. Overwritting the history of branches (sections) where contributions are decentralized is usually not very nice. So be careful when working collaboratively in one of your feature branches and beware of not keeping different commits in different clones for the same branch.
 
+<a href="#top">Back to the top</a>
 <br>
 ## Sending your work
 
@@ -116,3 +118,5 @@ After this, if you wish to delete your branch you can do so using the following 
 git branch -d branch_name
 git push origin :branch_name
 ```
+
+<a href="#top">Back to the top</a>
