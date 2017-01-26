@@ -61,7 +61,7 @@ $ git branch branch_name --set-upstream-to origin/branch_name
 $ git push -u branch_name origin
 ```
 
-A little comment to add is that the name of the local branch and the name of the remote branch is tracking need not be the same name. Moreover, you may have many local branches tracking the same remote branch. You can check our sections on how to manage branches and remotes to know more about this.
+A little comment to add is that the name of the local branch and the name of the remote branch is tracking need not be the same name. Moreover, you may have many local branches tracking the same remote branch. This is more advanced git usage and you don't need it by now, but when you are interested you can learn more in our sections on how to manage branches and remotes.
 
 <br>
 ## Updating Changes
