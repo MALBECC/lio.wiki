@@ -89,10 +89,9 @@ $ git checkout branch_name
 $ git pull --rebase develop
 ```
 
-As with regular merges, you will be asked to resolve any resulting conflicts, but you may be required to do so more that once (remember: all your commits will be re-applied as patches to the last commit of `develop`). 
+As with regular merges, you will be asked to resolve any resulting conflicts, but you may be required to do so more that once (remember: all your commits will be re-applied as patches to the last commit of `develop`). This may seem more obnoxious than a simple merge, but keep in mind that this way the history is kept cleaner and more debug-friendly. 
 
-
-After having updated both `develop` and your working branches and pushing to your online forked repository, you will probably want to update your other clones by pulling the new changes. Remember that `develop` was only fast-forwarded, but your working branches were rebased, so you will have to do force pulls to overwrite your local configurations. You should be able to see how having different commits in different clones overcomplicates things, so try to keep your work in one clone.
+After having updated both `develop` and your working branches and pushing to your online forked repository, you will probably want to update your other clones by pulling the new changes. Remember that `develop` was only fast-forwarded, but your working branches were rebased, so you will have to do force pulls to overwrite your local configurations.
 
 ```
 $ git checkout develop
@@ -101,6 +100,7 @@ $ git checkout branch_name
 $ git reset --hard origin/branch_name
 ```
 
+Never forget that this rebasing is effectively a re-write of the history of the branch. Overwritting the history of branches (sections) where contributions are decentralized is usually not very nice. So be careful when working collaboratively in one of your feature branches and beware of not keeping different commits in different clones for the same branch.
 
 <br>
 ## Sending your work
