@@ -9,7 +9,7 @@ When you clone your repository, you make a local copy in your computer of all th
 
 The process of cloning a repository is described in the main page of this Wiki, and you could adapt that for your forked version and use it as it is. Here we will first describe how to set up a clone by using the ssh protocol instead of the https and then introduce some extra configuration steps. We present this alternative because is usually more secure and comfortable for development (to reconfigure a clone from https to ssh, check [this link](https://help.github.com/articles/changing-a-remote-s-url/#switching-remote-urls-from-ssh-to-https)), but if you wish to keep using https just skip this first part and go directly to the second one.
 
-### Setting up an ssh clone
+### Clone using ssh
 
 You will first need and ssh keypair. You can [check your keypairs](https://help.github.com/articles/checking-for-existing-ssh-keys/) by running `ls -al ~/.ssh`: they have the form `id_blabla` and `id_blabla.pub` (the private-key and public-key respectively). If you don't have one or you want to [create a new one](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key) for this clone, you can do so by running:
 
