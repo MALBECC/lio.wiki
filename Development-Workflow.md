@@ -1,4 +1,4 @@
-This is the main repository for Lio. It maintains the main two branches of the code: `master` and `develop`. We keep `master` as the placeholder for the latest official release of the code. On the other hand, `develop` is where new features are continually added to the code. It might eventually also host some `release` or `hotfix` branches, but these should be transitory.
+The main repository of LIO (this one) will permanently maintain the two basic branches of the code: `master` and `develop`. We have `master` as the placeholder for the latest official release of the code, whereas `develop` is where new features are continually incorporated. This repository might eventually also host some `release` or `hotfix` branches, but these should be transitory.
 
 The default way of contributing to the code is to fork this repository and create a branch for your work. Once you are done, you simply ask for a pull request on github and wait for either comments/corrections or acceptance, and you are done. We will now go into the details of the step by step, but the general that was the general idea.
 
