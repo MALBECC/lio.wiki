@@ -21,9 +21,9 @@ You can accept the default location, but it is advisable to not leave the passph
 
 This will set up a `local_repo` folder in your current location and download there all the content of your forked repository (`user` and `repo` should be changed with your user and fork's information).
 
-3) Finally we will set up a special remote that points to the original repository. You won't be able to push here, but I will be useful for pulling data.
+3) Finally we will set up a special remote that points to the original repository. You won't be able to push here, but I will be useful for pulling data. You simply need to run the following command:
 
-### Useful configuration
+>$ git remote add upstream git@github.com:nanolebrero/lio
 
 
 ## Working in Branches
