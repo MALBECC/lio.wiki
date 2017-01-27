@@ -48,7 +48,7 @@ To create a new branch to work in, you should do so branching off `develop` by r
 
 ```
 $ git branch branch_name develop
-$ git checkout branch_name #switch to new branch
+$ git checkout branch_name
 ```
 
 ```
