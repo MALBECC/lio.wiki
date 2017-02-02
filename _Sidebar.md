@@ -2,7 +2,7 @@
 
 ## Developer Guidelines
 * [Overview](https://github.com/nanolebrero/lio/wiki/General-Guidelines)
-* [Planification]()
+* [Development Workflow](https://github.com/nanolebrero/lio/wiki/Development-Workflow)
 * [Adding Features](https://github.com/nanolebrero/lio/wiki/Adding-Features)
 * [New Releases]()
 * [Fixing Bugs](https://github.com/nanolebrero/lio/wiki/Fixing-Bugs)
