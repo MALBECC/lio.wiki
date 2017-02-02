@@ -1,5 +1,5 @@
 ### INDEX
-* Avoid asking username
+* [Avoid asking username](https://github.com/nanolebrero/lio/wiki/Git-Usage#avoid-asking-username-https-connection)
 
 
 ### Avoid asking username (HTTPS connection)
@@ -9,4 +9,6 @@ As a default, git will always ask for your username and password if you have you
 Check the `.git/config` file and add your username in the "url" section of the desired remote. For example, it should read something like `url = https://username@repository-url.com`.
 
 
-### Avoid asking username (HTTPS connection)
+### Overwrite branches (**dangerous**)
+
+To overwrite a local branch with the content of a remote branch, checkout that branch and run `git reset --hard <remote>/<branch>`. To overwrite the branch in a remote repository with the current commit, run `git push -f <remote> <branch>`. Be careful with this last one, the history of other people sharing this repository will conflict with the new one, and if they have any local commits after the point of change they will become invalid.
