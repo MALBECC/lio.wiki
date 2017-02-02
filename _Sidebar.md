@@ -5,5 +5,5 @@
 * [Development Workflow](https://github.com/nanolebrero/lio/wiki/Development-Workflow)
 * [Releases and Hotfixes](https://github.com/nanolebrero/lio/wiki/Fixing-Bugs)
 * [Git Usage](https://github.com/nanolebrero/lio/wiki/Git-Usage)
-* [Managing Commits]()
-* [Managing Branches]()
+* [Managing Commits](https://github.com/nanolebrero/lio/wiki/Managing-Commits)
+* [Managing Branches](https://github.com/nanolebrero/lio/wiki/Managing-Branches)
