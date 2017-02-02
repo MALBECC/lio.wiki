@@ -1,6 +1,6 @@
 ### INDEX
 * [Avoid asking username](https://github.com/nanolebrero/lio/wiki/Git-Usage#avoid-asking-username-https-connection)
-
+* [Overwrite branches](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
 ### Avoid asking username (HTTPS connection)
 
