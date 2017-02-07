@@ -63,7 +63,7 @@ $ git branch branch_name --set-upstream-to origin/branch_name
 ```
 
 ```
-$ git push -u branch_name origin
+$ git push -u origin branch_name
 ```
 
 Your branch `branch_name` is now ready and configured; to make sure everything looks good, you can run `git branch -vv`, which should show you your branches and what are they tracking.
