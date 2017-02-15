@@ -95,9 +95,16 @@ $ git checkout branch_name
 $ git pull --rebase develop
 ```
 
-As with regular merges, you will be asked to resolve any resulting conflicts, but you may be required to do so more that once (remember: all your commits will be re-applied as patches to the last commit of `develop`). This may seem more obnoxious than a simple merge, but keep in mind that this way the history is kept cleaner and more debug-friendly. 
+As with regular merges, you will be asked to resolve any resulting conflicts, but you may be required to do so more that once (remember: all your commits will be re-applied as patches to the last commit of `develop`). This may seem more obnoxious than a simple merge, but keep in mind that this way the history is kept cleaner and more debug-friendly.
 
-After having updated both `develop` and your working branches and pushing to your online forked repository, you will probably want to update your other clones by pulling the new changes. Remember that `develop` was only fast-forwarded, but your working branches were rebased, so you will have to do force pulls to overwrite your local configurations.
+Now when you try to push your updated branch, github will note that the histories no longer coincide. You will need to overwrite the branch in the github repository with your local updated one. Notice how this might be annoying if there are many people working upon this branch. Make sure everybody has commited their contributions before doing the rebase to minimize damage and have everybody collaborate with dealing with conflicts during it.
+
+```
+$ git checkout branch_name
+$ git push -f origin branch_name
+```
+
+After having updated both `develop` and your working branches and pushing to your online forked repository, you will probably want to update your other clones by pulling the new changes. Remember that `develop` was only fast-forwarded, but your working branches were rebased, so you will have to do force pulls to overwrite your other local configurations.
 
 ```
 $ git checkout develop
@@ -119,6 +126,13 @@ Now go to the online page of your repository and click on the "New pull request"
 Now that you have sent your changes, all that is left is that someone reviews them and decides whether to incorporate them or ask you to make any modifications. If other incorporations are made before yours is approved, you might be asked to rebase your work again before it can be accepted. As long as the pull request is open, any commit or change you make in your branch will be updated in the request. Please pay attention to the comments and interactions in the pull request. Denials are also a possibility, so to dramatically reduce that chance it helps a lot to check with us before starting to add a feature without us knowing about it. Collaboration is communication.
 
 Keep in mind that if your contribution is accepted, the default way we will incorporate it into the `develop` branch is via a squash commit. If you wish to keep a more detailed history, please ask so in the request and be willing to discuss it in the comments. It also helps a lot if you have been careful in the way you have kept your commits, amending and squashing to keep a sensible history.
+
+If your branch has been squashed into `develop`, you will need to overwrite you copy if you want to keep working on it. Instead of rebasing it like you do when other branches are incorporated, you can just perform a hard reset using the following commands (you can use `origin` instead of `upstream` if you have already updated your own copy of develop):
+
+```
+$ git checkout branch_name
+$ reset --hard upstream/develop
+```
 
 After you are completely finished, please do keep in touch in case a problem is later detected in your code modifications (or related to). If you wish to delete your branch you can do so using the following commands: the first one will delete your local branch, whereas the second one will ask github to delete the one in your online repository. Make sure this is what you want before proceeding.
 
