@@ -2,10 +2,10 @@ The main repository of LIO (this one) will permanently maintain the two basic br
 
 If you want to contribute to our code, the first step is creating a github account ([sign up here](https://github.com/join?source=header-home)) and forking this repository (click "Fork" on the upper right corner of this page). The following sections contain basic descriptions on the 4 most important processes you will need to perform. Basic knowledge on how to use git is required (such as how to merge or push) and further knowledge on how git and github work is encouraged, but this should cover the basic idea.
 
-* [Cloning your repository](https://github.com/nanolebrero/lio/wiki/Development-Workflow#cloning-your-repository)
-* [Working in Branches](https://github.com/nanolebrero/lio/wiki/Development-Workflow#working-in-branches)
-* [Updating Changes](https://github.com/nanolebrero/lio/wiki/Development-Workflow#updating-changes)
-* [Sending your work](https://github.com/nanolebrero/lio/wiki/Development-Workflow#sending-your-work)
+* [Cloning your repository](https://github.com/MALBECC/lio/wiki/Development-Workflow#cloning-your-repository)
+* [Working in Branches](https://github.com/MALBECC/lio/wiki/Development-Workflow#working-in-branches)
+* [Updating Changes](https://github.com/MALBECC/lio/wiki/Development-Workflow#updating-changes)
+* [Sending your work](https://github.com/MALBECC/lio/wiki/Development-Workflow#sending-your-work)
 
 <br><br>
 ## Cloning your repository
@@ -35,7 +35,7 @@ This will set up a `local_repo` folder in your current location and download the
 3) Finally we will set up a special remote that points to the original repository. You won't be able to push here, but I will be useful for pulling data. If you want to know more about remotes you can check out this [link](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes). For now, you simply need to run the following command:
 
 ```
-$ git remote add upstream git@github.com:nanolebrero/lio
+$ git remote add upstream git@github.com:MALBECC/lio
 ```
 
 <br><a href="#top">Back to the top</a><br>
@@ -121,7 +121,7 @@ Never forget that this rebasing is effectively a re-write of the history of the 
 
 When you are done with a block of changes and you wish us to incorporate it to our official distribution, you need to ask for a pull request. In order to do so, first make sure that you have rebased your branch with the latest modifications in `develop` and that you have pushed it to your github repository. Please, also make sure you have read and complied with the guidelines uploaded to this wiki regarding code style, organization, testing, etc.
 
-Now go to the online page of your repository and click on the "New pull request" button in the upper left corner, right next to the branch selection list. The base fork should be `nanolebrero/lio` and the base branch should be develop, whereas the head fork should be your own and the head branch your feature branch. Notice that you request a pull directly from your branch in your fork to `develop` in the original repository without passing through your own copy of `develop`. As explained earlier, it is important that your forked copy of `develop` should only be modified by fast-forwarding changes made to the original.
+Now go to the online page of your repository and click on the "New pull request" button in the upper left corner, right next to the branch selection list. The base fork should be `MALBECC/lio` and the base branch should be develop, whereas the head fork should be your own and the head branch your feature branch. Notice that you request a pull directly from your branch in your fork to `develop` in the original repository without passing through your own copy of `develop`. As explained earlier, it is important that your forked copy of `develop` should only be modified by fast-forwarding changes made to the original.
 
 Now that you have sent your changes, all that is left is that someone reviews them and decides whether to incorporate them or ask you to make any modifications. If other incorporations are made before yours is approved, you might be asked to rebase your work again before it can be accepted. As long as the pull request is open, any commit or change you make in your branch will be updated in the request. Please pay attention to the comments and interactions in the pull request. Denials are also a possibility, so to dramatically reduce that chance it helps a lot to check with us before starting to add a feature without us knowing about it. Collaboration is communication.
 
