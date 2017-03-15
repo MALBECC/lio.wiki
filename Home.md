@@ -1,6 +1,6 @@
 Welcome to the lio wiki! Thank you for your interest in our code.
 
-If you are going to use or develop for LIO, it is highly advisable that you do so by using git. You will need to install and configure the program and then clone the repository. [This page](https://help.github.com/articles/set-up-git/) may help you through the process of getting git. You don't need to have an account in github for using the code, but you will need one for contributing. More information on how to clone (download) a copy of LIO can be found [here](https://github.com/nanolebrero/lio/wiki/Clone-and-Compile-LIO).
+If you are going to use or develop for LIO, it is highly advisable that you do so by using git. You will need to install and configure the program and then clone the repository. [This page](https://help.github.com/articles/set-up-git/) may help you through the process of getting git. You don't need to have an account in github for using the code, but you will need one for contributing. More information on how to clone (download) a copy of LIO can be found [here](https://github.com/MALBECC/lio/wiki/Clone-and-Compile-LIO).
 
 This wiki is currently under construction.
 
@@ -10,7 +10,7 @@ This wiki is currently under construction.
 
 The easiest way to get a copy of LIO is to clone it using the https protocol. You don't need a github account for downloading content this way (cloning and pulling), so it is specially useful for users. The following command will create a folder named "local_lio" and will download there the code (you can change that name). Whenever you wish to update it, just run `$ git pull` from anywhere inside that folder.
 
->$ git clone https://github.com/nanolebrero/lio local_lio
+>$ git clone https://github.com/MALBECC/lio local_lio
 
 Those two commands are the only git commands you need to know for using our production code (the master branch).
 
