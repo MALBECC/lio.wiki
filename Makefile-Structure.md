@@ -2,10 +2,10 @@ This page describes how the compilation instructions for each part of the progra
 
 We also include a last section with more concise and short instructions on how to do the most simple modifications to this structure.
 
-* /Makefile
-* /lioamber/Makefile
-* /g2g/Makefile
-* Summary
+* [/Makefile]()
+* [/lioamber/Makefile]()
+* [/g2g/Makefile]()
+* [Summary]()
 
 ## /Makefile
 
