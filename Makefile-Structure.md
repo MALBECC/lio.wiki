@@ -2,10 +2,10 @@ This page describes how the compilation instructions for each part of the progra
 
 We also include a last section with more concise and short instructions on how to do the most simple modifications to this structure.
 
-* [/Makefile]()
-* [/lioamber/Makefile]()
-* [/g2g/Makefile]()
-* [Summary]()
+* [/Makefile](https://github.com/MALBECC/lio/wiki/Makefile-Structure#makefile)
+* [/lioamber/Makefile](https://github.com/MALBECC/lio/wiki/Makefile-Structure#lioambermakefile)
+* [/g2g/Makefile](https://github.com/MALBECC/lio/wiki/Makefile-Structure#g2gmakefile)
+* [Summary](https://github.com/MALBECC/lio/wiki/Makefile-Structure#summary-how-to-use-the-makefiles)
 
 ## /Makefile
 
