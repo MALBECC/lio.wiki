@@ -90,7 +90,7 @@ We also include a last section with more concise and short instructions on how t
 #    3 = Detailed debugging information is enabled.
 ```
 
-### Makefile.optchk
+### Makefile.optchck
 ```
 # The following makefile is a companion to the "Makefile.options": it records
 # the options used during the current compilation in two places. The first is
