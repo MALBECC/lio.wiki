@@ -6,6 +6,7 @@ We also include a last section with more concise and short instructions on how t
 * [/lioamber/Makefile](https://github.com/MALBECC/lio/wiki/Makefile-Structure#lioambermakefile)
 * [/g2g/Makefile](https://github.com/MALBECC/lio/wiki/Makefile-Structure#g2gmakefile)
 * [Summary](https://github.com/MALBECC/lio/wiki/Makefile-Structure#summary-how-to-use-the-makefiles)
+* [Sources](https://github.com/MALBECC/lio/wiki/Makefile-Structure#sources)
 
 ## /Makefile
 
@@ -105,3 +106,7 @@ We also include a last section with more concise and short instructions on how t
 ## /g2g/Makefile
 
 ## Summary: How to use the Makefiles
+
+
+## Sources
+* [Linker options](http://stackoverflow.com/questions/6562403/i-dont-understand-wl-rpath-wl) (-Wl,xxx)
