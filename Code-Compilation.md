@@ -1,0 +1,1 @@
+[Linking](https://serverfault.com/questions/279068/cant-find-so-in-the-same-directory-as-the-executable)
