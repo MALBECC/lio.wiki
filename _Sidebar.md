@@ -8,3 +8,6 @@
 * [Git Usage](https://github.com/MALBECC/lio/wiki/Git-Usage)
 * [Managing Commits](https://github.com/MALBECC/lio/wiki/Managing-Commits)
 * [Managing Branches](https://github.com/MALBECC/lio/wiki/Managing-Branches)
+
+## Subjects of interest
+* [Compilation and Linkeage]()
