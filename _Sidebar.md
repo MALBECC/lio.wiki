@@ -10,4 +10,4 @@
 * [Managing Branches](https://github.com/MALBECC/lio/wiki/Managing-Branches)
 
 ## Subjects of interest
-* [Compilation and Linkeage]()
+* [Compilation Process]()
