@@ -1,5 +1,11 @@
 This page contains links to other web-pages with useful information on how to work with git. We will be trying to process this information and incorporate in a more natural way into the wiki in the future.
 
+
+### Other Codes & Libraries
+* [BigDFT](https://en.wikipedia.org/wiki/BigDFT)
+* [JDFTx](http://jdftx.org/)
+* [MADNESS](https://en.wikipedia.org/wiki/MADNESS)
+
 ### General Reference
 * https://git-scm.com/documentation
 * https://guides.github.com/
