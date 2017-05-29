@@ -135,7 +135,7 @@ $ git reset --hard upstream/develop
 $ git push -f origin branch_name
 ```
 
-After you are completely finished, please do keep in touch in case a problem is later detected in your code modifications (or related to). If you wish to delete your branch you can do so using the following commands: the first one will delete your local branch, whereas the second one will ask github to delete the one in your online repository. Make sure this is what you want before proceeding.
+After you are completely finished, please do keep in touch in case a problem is later detected in your code modifications (or related to). If you wish to delete your branch you can do so using the following commands: the first one will delete your local branch, whereas the second one will ask github to delete the one in your online repository. Make sure this is what you want before proceeding. You can also [archive](https://stackoverflow.com/questions/1307114/how-can-i-archive-git-branches) the branch to keep a cleaner repository.
 
 ```
 git branch -d branch_name
