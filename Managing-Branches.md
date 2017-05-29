@@ -18,6 +18,13 @@ The most common configuration is that each local branch will be “conected” t
 
 # FUENTES
 
+* [Deleting Branches](https://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote)
+* [Archiving Branches](https://stackoverflow.com/questions/1307114/how-can-i-archive-git-branches)
+* [Pushing tags](https://stackoverflow.com/questions/5195859/push-a-tag-to-a-remote-repository-using-git)
+* [Where are tags in github](https://help.github.com/articles/working-with-tags/)
+* [Listing tags](https://stackoverflow.com/questions/1064499/how-to-list-all-git-tags)
+* [Refreshing the list of tags](https://stackoverflow.com/questions/36358265/when-does-git-refresh-the-list-of-remote-branches)
+
 http://www.benjaminlhaas.com/blog/locally-and-remotely-renaming-branch-git
 
 http://stackoverflow.com/questions/4753888/git-renaming-branches-remotely
