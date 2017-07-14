@@ -3,6 +3,7 @@ Work in process.
 ## Fortran Specifics
 
 * Use the `implicit none` statement in all program units: main programs, loose subroutines and module scope; procedures inside modules will automatically inherit it (exception: procedure specifications defined within interface blocks).
+* No matter how tempting, try to avoid initializing variables when declaring them. Ok for shared unique variables in modules only (data); inside subroutines it can get messy with recursive calls...
 
 "When a project reaches the point at which no one completely understands the impact that code changes in one area will have on other areas, progress grinds to a halt" - Code Complete
 
