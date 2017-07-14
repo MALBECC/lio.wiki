@@ -36,6 +36,7 @@ Developers will always need an account for pushing content, and when using this 
 ***
 ### Sources
 
+* How to prevent username request with https ([second answer by Sean](https://stackoverflow.com/questions/10909221/why-is-github-asking-for-username-password-when-following-the-instructions-on-sc) )
 * https://gist.github.com/grawity/4392747
 * http://stackoverflow.com/questions/29297154/git-invalid-username-or-password
 * http://stackoverflow.com/questions/20913962/github-authentication-failing-over-https-returning-wrong-email-address/21374369#21374369
