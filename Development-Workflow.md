@@ -35,7 +35,7 @@ This will set up a `local_repo` folder in your current location and download the
 3) Finally we will set up a special remote that points to the original repository. You won't be able to push here, but I will be useful for pulling data. If you want to know more about remotes you can check out this [link](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes). For now, you simply need to run the following command:
 
 ```
-$ git remote add upstream git@github.com:MALBECC/lio
+$ git remote add upstream username@github.com/MALBECC/lio
 ```
 
 <br><a href="#top">Back to the top</a><br>
