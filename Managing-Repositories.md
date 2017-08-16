@@ -7,6 +7,7 @@ A repository is a complete copy of the code, its current branches and all its hi
 ## Summary
 
 Cloning using https or ssh:
+
 	git branch
 	git branch -r
 	git branch -a
