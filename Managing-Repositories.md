@@ -23,7 +23,7 @@ You can check the remote repositories that your local one sees, and add new ones
 
 ### Linked branches:
 
-You can list your local branches, your remote branches (or both at once). You can also see which remote branches are linked to your local branches and change their setup. How you do this last part may vary according to which version of git you have.
+You can list your local branches and your remote branches (or both at once). You can also see which remote branches are linked to your local branches and change their setup. How you do this last part may vary according to which version of git you have.
 
     git branch
     git branch -r
