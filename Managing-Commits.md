@@ -29,7 +29,11 @@ http://stackoverflow.com/questions/1186535/how-to-modify-a-specified-commit-in-g
 http://stackoverflow.com/questions/3926768/amend-a-commit-that-wasnt-the-previous-commit/3926832#3926832
 
 
-## Sources: 
+## Sources:
+
+TOADD: LIO remote repositories on github are sacred; you should never rewrite its history or play with its configuration. What you do in your local repository, however, is up to you and you alone; but always remember, for as it is yours the freedom to do as you please with your repository, it is yours as well the responsibility to then make it comply with our standards when presenting your work back in our shared repository. At the end of the day, however you get there, what you have locally will have to agree with what there is in github or you won't be allowed to push (and you should never force a push that was not allowed).
+
+
 * [Deleting Branches](https://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote)
 * [Archiving Branches](https://stackoverflow.com/questions/1307114/how-can-i-archive-git-branches)
 * [Pushing tags](https://stackoverflow.com/questions/5195859/push-a-tag-to-a-remote-repository-using-git)
