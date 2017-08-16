@@ -2,6 +2,21 @@ LIO remote repositories on github are sacred; you should never rewrite its histo
 
 Here are some tools you may find useful in handling the "conections" of your local branches; use them with care.
 
+(START)
+
+If you want to contribute to our code, the first step is creating a github account ([sign up here](https://github.com/join?source=header-home)) and forking this repository (click "Fork" on the upper right corner of this page). The following sections contain basic descriptions on the 4 most important processes you will need to perform. Basic knowledge on how to use git is required (such as how to merge or push) and further knowledge on how git and github work is encouraged, but this should cover the basic idea.
+
+* [Cloning your repository](https://github.com/MALBECC/lio/wiki/Development-Workflow#cloning-your-repository)
+* [Working in Branches](https://github.com/MALBECC/lio/wiki/Development-Workflow#working-in-branches)
+* [Updating Changes](https://github.com/MALBECC/lio/wiki/Development-Workflow#updating-changes)
+* [Sending your work](https://github.com/MALBECC/lio/wiki/Development-Workflow#sending-your-work)
+
+<br><br>
+## Cloning your repository
+
+When you clone your repository, you make a local copy in your computer of all the information on your remote repository. This local copy is "linked" to the repository hosted in github so as to let you easily update changes in one or the other. This way you can not only keep those two synced, but also all your cloned copies in all your workstations.
+
+(END)
 
 ## Your Tracking configuration
 
