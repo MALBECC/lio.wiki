@@ -8,8 +8,9 @@ A repository is a complete copy of the code, its current branches and all its hi
 
 ### Cloning:
 
-    git clone https://**username**@github.com/**usersrc**/lio local_lio
 
+    git clone https://**user_name**@github.com/**MALBECC**/lio **local_name**
+    git clone git@github.com:**MALBECC**/lio.git **local_name**
 
 
 
