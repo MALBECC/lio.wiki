@@ -10,15 +10,15 @@ A repository is a complete copy of the code, its current branches and all its hi
 
 You can clone repositories using https or ssh (you will need to set up the public key first). Replace the user_name, the local_name and the source path (MALBECC) as appropriate.
 
-    git clone https://user_name@github.com/MALBECC/lio local_name
-    git clone git@github.com:MALBECC/lio.git local_name
+    git clone https://[USER_NAME]@github.com/MALBECC/lio [LOCAL_NAME]
+    git clone git@github.com:MALBECC/lio.git [LOCAL_NAME]
 
 ### Known remotes:
 
 You can check the remotes that your local repository sees and add new ones or change existing ones (change their name, change their address or delete them). Again, you can set things using https (example below) or ssh.
 
-    git remote -vv
-    git remote add upstream https://github.com/MALBECC/lio.git
+    git remote -v
+    git remote add upstream https://user_name@github.com/MALBECC/lio.git
     git clone git@github.com:MALBECC/lio.git local_name
 
 
