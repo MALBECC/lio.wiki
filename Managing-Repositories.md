@@ -23,6 +23,13 @@ You can check the remotes that your local repository sees and add new ones or ch
     git remote set-url upstream git@github.com:MALBECC/lio.git
     git remote rm [REMOTE_NAME]
 
+### Linked branches:
+
+You can check which remote branches are linked to your local branches and change their setup. How you do this last part may vary according to which version of git you have.
+
+    git branch -vv
+    git branch --set-upstream local_branch remote_repo/remote_branch
+    git branch local_branch --set-upstream-to remote_repo/remote_branch
 
 
 (START)
