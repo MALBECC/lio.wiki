@@ -1,5 +1,12 @@
 A repository is a complete copy of the code, its current branches and all its history. The main repository of LIO is the github repository hosted here (MALBECC/lio): it has a minimal number of branches and their history should always be linear. Developers will generally have their own github **forked** repositories (USER/lio) that will act as mediators when sending changes to the official code (as well as online backups and sharing tool). They will also have many local copies of their online repository in their workstations, so it is important to know how to keep all copies organized and in sync.
 
+Your github repository will be a fork of the official one. Github will remember this relationship and will make it easier to 
+* [Relationships](https://github.com/MALBECC/lio/wiki/Development-Workflow#cloning-your-repository)
+* [Syncing](https://github.com/MALBECC/lio/wiki/Development-Workflow#working-in-branches)
+* [Commands Summary](https://github.com/MALBECC/lio/wiki/Development-Workflow#updating-changes)
+
+
+[ THIS SHOULD GO TO COMMITS]
 LIO remote repositories on github are sacred; you should never rewrite its history or play with its configuration. What you do in your local repository, however, is up to you and you alone; but always remember, for as it is yours the freedom to do as you please with your repository, it is yours as well the responsibility to then make it comply with our standards when presenting your work back in our shared repository. At the end of the day, however you get there, what you have locally will have to agree with what there is in github or you won't be allowed to push (and you should never force a push that was not allowed).
 
 Here are some tools you may find useful in handling the "conections" of your local branches; use them with care.
