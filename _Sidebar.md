@@ -7,7 +7,7 @@
 * [Coding Style Conventions](https://github.com/MALBECC/lio/wiki/Coding-Style-Conventions)
 * [Git Usage](https://github.com/MALBECC/lio/wiki/Git-Usage)
 * [Managing Commits](https://github.com/MALBECC/lio/wiki/Managing-Commits)
-* [Managing Branches](https://github.com/MALBECC/lio/wiki/Managing-Branches)
+* [Managing Repositories](https://github.com/MALBECC/lio/wiki/Managing-Repositories)
 
 ## General Information
 * [Code Compilation](https://github.com/MALBECC/lio/wiki/Code-Compilation)
