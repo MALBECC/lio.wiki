@@ -8,10 +8,10 @@ A repository is a complete copy of the code, its current branches and all its hi
 
 ### Cloning:
 
-You can clone repositories using https or ssh (you will need to set up the public key first). Replace the words in italics as appropriate.
+You can clone repositories using https or ssh (you will need to set up the public key first). Replace the user_name, the local_name and the source path (MALBECC) as appropriate.
 
-    git clone https://*user_name*@github.com/*MALBECC*/lio *local_name*
-    git clone git@github.com:*MALBECC*/lio.git *local_name*
+    git clone https://user_name@github.com/MALBECC/lio local_name
+    git clone git@github.com:MALBECC/lio.git local_name
 
 
 
