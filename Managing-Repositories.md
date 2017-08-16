@@ -32,6 +32,9 @@ You can check which remote branches are linked to your local branches and change
     git branch [LOCAL_BRANCH] --set-upstream-to=[REMOTE_REPO]/[REMOTE_BRANCH]
     git branch --unset-upstream [LOCAL_BRANCH]
 
+### Update changes:
+
+
 (START)
 
 If you want to contribute to our code, the first step is creating a github account ([sign up here](https://github.com/join?source=header-home)) and forking this repository (click "Fork" on the upper right corner of this page). The following sections contain basic descriptions on the 4 most important processes you will need to perform. Basic knowledge on how to use git is required (such as how to merge or push) and further knowledge on how git and github work is encouraged, but this should cover the basic idea.
