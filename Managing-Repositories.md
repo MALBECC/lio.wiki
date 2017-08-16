@@ -35,7 +35,7 @@ You can list your local branches, your remote branches (or both at once). You ca
 
 ### Update changes:
 
-To safely update the references to your remotes, it is recommended **not to pull** directly (which may overwrite your local branches) but to **use fetch** instead. Then check those changes and only then update the branch. Always try first to fast forward; if you can't, double check changes before forcing a reset. You shouldn't be merging into new commits when updating changes like this.
+To safely update the references to your remotes, it is recommended **not to pull** directly (which may overwrite your local branches) but to **use fetch** instead. Then check those changes and only then update the branch. **Always try first to fast forward**; if you can't, double check changes before forcing a reset. You shouldn't be merging into new commits when updating changes like this.
 
     git fetch -p
     git diff [LOCAL_BRANCH] [REMOTE_REPO]/[REMOTE_BRANCH]
