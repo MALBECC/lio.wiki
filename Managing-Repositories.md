@@ -8,7 +8,10 @@ A repository is a complete copy of the code, its current branches and all its hi
 
 You can clone repositories using https or ssh (you will need to set up the public key first). Replace the user_name, the local_name and the source path (MALBECC) as appropriate.
 
+    # using https
     git clone https://[USER_NAME]@github.com/MALBECC/lio [LOCAL_NAME]
+    
+    # using ssh
     git clone git@github.com:MALBECC/lio.git [LOCAL_NAME]
 
 ### Known remotes:
