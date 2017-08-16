@@ -29,4 +29,11 @@ http://stackoverflow.com/questions/1186535/how-to-modify-a-specified-commit-in-g
 http://stackoverflow.com/questions/3926768/amend-a-commit-that-wasnt-the-previous-commit/3926832#3926832
 
 
-source: 
+## Sources: 
+* [Deleting Branches](https://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote)
+* [Archiving Branches](https://stackoverflow.com/questions/1307114/how-can-i-archive-git-branches)
+* [Pushing tags](https://stackoverflow.com/questions/5195859/push-a-tag-to-a-remote-repository-using-git)
+* [Where are tags in github](https://help.github.com/articles/working-with-tags/)
+* [Listing tags](https://stackoverflow.com/questions/1064499/how-to-list-all-git-tags)
+* [Refreshing the list of tags](https://stackoverflow.com/questions/36358265/when-does-git-refresh-the-list-of-remote-branches)
+* http://stackoverflow.com/questions/6089294/why-do-i-need-to-do-set-upstream-all-the-time
