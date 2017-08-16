@@ -1,4 +1,4 @@
-(go to [command summary](https://github.com/MALBECC/lio/wiki/Managing-Repositories#command_summary))
+(go to [command summary](https://github.com/MALBECC/lio/wiki/Managing-Repositories#command-summary))
 
 A repository is a complete copy of the code, its current branches and all its history. The main online repository of LIO is the github repository hosted here (MALBECC/lio), and developers will generally have their own github forks (USER/lio). These forks will basically act as mediators when sending changes to the official code (as well as online backups and sharing tool), but they will also have many local copies of their online repository in their workstations, so it is important to know how to keep all copies organized and in sync.
 
