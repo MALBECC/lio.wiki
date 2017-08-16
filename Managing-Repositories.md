@@ -13,6 +13,14 @@ You can clone repositories using https or ssh (you will need to set up the publi
     git clone https://user_name@github.com/MALBECC/lio local_name
     git clone git@github.com:MALBECC/lio.git local_name
 
+### Known remotes:
+
+You can check the remotes that your local repository sees and add new ones or change existing ones (change their name, change their address or delete them). Again, you can set things using https (example below) or ssh.
+
+    git remote -vv
+    git remote add upstream https://github.com/MALBECC/lio.git
+    git clone git@github.com:MALBECC/lio.git local_name
+
 
 
 (START)
