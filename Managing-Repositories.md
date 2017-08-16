@@ -20,7 +20,7 @@ You can check the remotes that your local repository sees and add new ones or ch
     git remote -v
     git remote add upstream https://[USER_NAME]@github.com/MALBECC/lio.git
     git remote rename [OLD_NAME] [NEW_NAME]
-    git remote set-url [REMOTE_NAME] git@github.com:MALBECC/lio.git
+    git remote set-url upstream git@github.com:MALBECC/lio.git
     git remote rm [REMOTE_NAME]
 
 
