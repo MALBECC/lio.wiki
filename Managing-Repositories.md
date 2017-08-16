@@ -2,7 +2,7 @@ A repository is a complete copy of the code, its current branches and all its hi
 
 * [Recipes](https://github.com/MALBECC/lio/wiki/Development-Workflow#cloning-your-repository)
 * [Syncing](https://github.com/MALBECC/lio/wiki/Development-Workflow#working-in-branches)
-* [Commands Summary](https://github.com/MALBECC/lio/wiki/Development-Workflow#updating-changes)
+* [Summary](https://github.com/MALBECC/lio/wiki/Development-Workflow#updating-changes)
 
 
 [ THIS SHOULD GO TO COMMITS]
