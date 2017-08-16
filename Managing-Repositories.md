@@ -1,8 +1,6 @@
-A repository is a complete copy of the code, its current branches and all its history. The main online repository of LIO is the github repository hosted here (MALBECC/lio), and developers will generally have their own github forks (USER/lio). These forks will basically act as mediators when sending changes to the official code (as well as online backups and sharing tool), but they will also have many local copies of their online repository in their workstations, so it is important to know how to keep all copies organized and in sync.
+(go to [Summary](https://github.com/MALBECC/lio/wiki/Managing-Repositories#summary))
 
-* [Recipes](https://github.com/MALBECC/lio/wiki/Development-Workflow#cloning-your-repository)
-* [Syncing](https://github.com/MALBECC/lio/wiki/Development-Workflow#working-in-branches)
-* [Summary](https://github.com/MALBECC/lio/wiki/Managing-Repositories#summary)
+A repository is a complete copy of the code, its current branches and all its history. The main online repository of LIO is the github repository hosted here (MALBECC/lio), and developers will generally have their own github forks (USER/lio). These forks will basically act as mediators when sending changes to the official code (as well as online backups and sharing tool), but they will also have many local copies of their online repository in their workstations, so it is important to know how to keep all copies organized and in sync.
 
 ## Summary
 
