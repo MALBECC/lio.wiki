@@ -32,6 +32,13 @@ You can check which remote branches are linked to your local branches and change
 
 ### Update changes:
 
+To safely update your remote tracking, it is recommended not to pull directly but to fetch instead. Then checkout to any branch that was changed, check those changes and only then update the branch. Always try first to fast forward; if you can't, double check changes before using a harder option. You shouldn't be merging into new commits when updating changes here.
+
+    git fetch -p
+    git diff [LOCAL_BRANCH] [REMOTE_REPO]/[REMOTE_BRANCH]
+    git checkout [LOCAL_BRANCH]
+    git merge -ff-only [REMOTE_REPO]/[REMOTE_BRANCH]
+    git reset --hard [REMOTE_REPO]/[REMOTE_BRANCH]
 
 (START)
 
