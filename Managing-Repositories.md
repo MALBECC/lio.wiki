@@ -44,13 +44,7 @@ To safely update your remote tracking, it is recommended not to pull directly bu
     git reset --hard [REMOTE_REPO]/[REMOTE_BRANCH]
 
 
-[ THIS SHOULD GO TO COMMITS]
-LIO remote repositories on github are sacred; you should never rewrite its history or play with its configuration. What you do in your local repository, however, is up to you and you alone; but always remember, for as it is yours the freedom to do as you please with your repository, it is yours as well the responsibility to then make it comply with our standards when presenting your work back in our shared repository. At the end of the day, however you get there, what you have locally will have to agree with what there is in github or you won't be allowed to push (and you should never force a push that was not allowed).
-
-Here are some tools you may find useful in handling the "conections" of your local branches; use them with care.
-
-
-## Sources
+## Relevant Sources
 
 http://www.benjaminlhaas.com/blog/locally-and-remotely-renaming-branch-git
 
