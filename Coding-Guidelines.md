@@ -1,16 +1,15 @@
+"When a project reaches the point at which no one completely understands the impact that code changes in one area will have on other areas, progress grinds to a halt" - Code Complete
+
 Work in process.
 
 # Fortran Code
 
 * Use the `implicit none` statement in all program units: main programs, loose subroutines and module scope; procedures inside modules will automatically inherit it (exception: procedure specifications defined within interface blocks).
 * No matter how tempting, try to avoid initializing variables when declaring them. Ok for shared unique variables in modules only (data); inside subroutines it can get messy with recursive calls...
+* Dealing with complex numbers:
 
-"When a project reaches the point at which no one completely understands the impact that code changes in one area will have on other areas, progress grinds to a halt" - Code Complete
-
-Dealing with complex numbers:
-
-* znum = complex( rpart, ipart ) ! will have the same kind as rpart and ipart
-* rpart = real( znum, kind=2 ) ! will have the kind specified
+    znum = complex( rpart, ipart ) ! will have the same kind as rpart and ipart
+    rpart = real( znum, kind=2 ) ! will have the kind specified
 
 REMEMBER:
 * Fortran has a column major order (it stores in memory first the array of the first index, then the second, etc)
