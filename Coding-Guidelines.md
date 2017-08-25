@@ -9,6 +9,7 @@ Work in process.
 * Dealing with complex numbers:
 
 `znum = complex( rpart, ipart ) ! will have the same kind as rpart and ipart`
+
 `rpart = real( znum, kind=2 ) ! will have the kind specified`
 
 REMEMBER:
