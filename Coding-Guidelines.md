@@ -15,7 +15,7 @@
 * **In general, comments should have the same indentation as the section referred to.** The commenting symbol should, however, be kept at the start of the line.
 * **In general, preprocessor commands should be treated as regular code for indentation purposes.** So, for example, an `#ifdef` section should cause the contained code to have an additional indentation level. Correspondingly, if the `#ifdef` is inside a loop, it should be indented accordingly (the # symbol remains in the first line).
 * **Spacing should be use to improve readability whenever possible:** in mathematical and logical expresions separating variables/operators (`num1 = num2 * ( num3 + num4 )`); in lists separating variables (`call subrout( var1, var2, var3 )`).
-* **Indentation/spacing may be used more liberally when it improves readability:** for example, in line continuations, when similar expresions/declarations are being used consecutively.
+* **Indentation/spacing may be used more liberally when it improves readability:** in line continuations, when similar expresions/declarations are being used consecutively.
 
 ### Naming Conventions
 * Try to **use descriptive names**, specially for variables/procedures that will be used in different sections.
