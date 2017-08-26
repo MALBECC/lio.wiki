@@ -16,6 +16,7 @@
 # Fortran Code
 
 * **Use the `implicit none` statement in all program units:** main programs, loose subroutines and module scope. Procedures inside modules will automatically inherit it (exception: procedure specifications defined within interface blocks).
+* **Always specify which variables/procedures of a module you are using with the `only:` statemnt.** Sometimes it can be useful to rename variables when importing them from a module: `use modname, only: new_varname => old_varname`.
 * **Avoid initializing internal subroutine variables when declaring them** because they will have the save attribute and it can get messy with, for example, recursive calls. It is ok to do so for setting default values in data-only modules.
 * **Fortran matrices have a column major order:** it stores in memory first the array of the first index, then the second, etc. That means that if you need to sweep through a matrix, it is usually more efficiently to do so having the innermost loops run though the first index.
 * **Every distinct feature should have it(s) own separated module(s):** if your feature needs to affect variables in another feature, it should do so through subroutines stored inside a `feature_subs` module. If your feature needs to store data/information, it should do so inside a separate `feature_data` module.
