@@ -10,7 +10,7 @@
 # General Considerations
 
 ### Indentation
-* **Always use 3 space indentation.** Don't use tabs: (1) these are special characters with special functions (see how makefiles work) and (2) can be interpreted and shown differently depending on text processor configuration.
+* **Always use 3 space indentation.** Don't use tabs since (1) these are special characters with special functions (see how makefiles work) and (2) can be interpreted and shown differently depending on text processor configuration.
 
 ### Naming Variables
 * Try to use **descriptive names**, specially for variables that will be used in different sections. 
