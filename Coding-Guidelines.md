@@ -31,6 +31,7 @@ _"When a project reaches the point at which no one completely understands the im
 * **Fortran matrices have a column major order:** it stores in memory first the array of the first index, then the second, etc. That means that if you need to sweep through a matrix, it is usually more efficiently to do so having the innermost loops run though the first index.
 * **Every distinct feature should have it(s) own separated module(s):** if your feature needs to affect variables in another feature, it should do so through subroutines stored inside a `feature_subs` module. If your feature needs to store data/information, it should do so inside a separate `feature_data` module.
 * **Subroutines inside `feature_subs` should only use data from its own `feature_data` module**. If a feature needs to use data from another module, it should use it through its data module (in which case you may want to rename the variable to make it clear it is not from your module): `use feature0_mod, only: ext_var => var` in `feature_data` and `use feature_data, only: ext_var` in the subroutine.
+* **Variables inside `feature_data` should not be modified directly but via `feature_subs` subroutines.**
 
 
 * Dealing with complex numbers:
