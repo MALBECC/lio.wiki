@@ -9,8 +9,8 @@
 
 # Fortran Code
 
-* Use the `implicit none` statement in all program units: main programs, loose subroutines and module scope; procedures inside modules will automatically inherit it (exception: procedure specifications defined within interface blocks).
-* No matter how tempting, try to avoid initializing variables when declaring them. Ok for shared unique variables in modules only (data); inside subroutines it can get messy with recursive calls...
+* **Use the `implicit none` statement in all program units**: main programs, loose subroutines and module scope. Procedures inside modules will automatically inherit it (exception: procedure specifications defined within interface blocks).
+* No matter how tempting, try to **avoid initializing variables when declaring them** because they will have the save attribute. Ok for shared unique variables in modules only (data) but it can get messy with, for example, recursive calls...
 * Dealing with complex numbers:
 
 `znum = complex( rpart, ipart ) ! will have the same kind as rpart and ipart`
