@@ -14,11 +14,13 @@
 * **Indent at every change of scope and loop/conditional construct.** If you loop through two or more indeces consecutively, you may advance indentation only once for the contained code (as long as there is no commands being executed in between loops). The same applies when checking for different conditions, but try not to do it when mixing loops and conditions.
 * **In general, comments should have the same indentation as the section referred to.** The commenting symbol should, however, be kept at the start of the line.
 * **In general, preprocessor commands should be treated as regular code for indentation purposes.** So, for example, an `#ifdef` section should cause the contained code to have an additional indentation level. Correspondingly, if the `#ifdef` is inside a loop, it should be indented accordingly (the # symbol remains in the first line).
-* **Indentation/spacing may be used more liberally when it improves readability:** for example, in line continuations 
+* **Spacing should be use to improve readability whenever possible:** in mathematical and logical expresions separating variables and operators (`num1 = num2 * ( num3 + num4 )`); in lists separating variables (`call subrout( var1, var2, var3 )`).
+* **Indentation/spacing may be used more liberally when it improves readability:** for example, in line continuations, when similar expresions/declarations are being used consecutively.
 
-### Naming Variables
-* Try to use **descriptive names**, specially for variables that will be used in different sections. 
-* Try to consistently use lower case `snake_case` rather than `CamelCase`.
+### Naming Conventions
+* Try to **use descriptive names**, specially for variables/procedures that will be used in different sections. 
+* Try to consistently use `snake_case` rather than `CamelCase`.
+* Try to use all lower case for variables (`number = number_matrix(ii,jj)`), all upper case for constants (`circle_perim = CONST_PI * circle_diam`), and verb capitalization for procedures (`number = Sum_integers(ii,jj)`).
 
 # Fortran Code
 
