@@ -9,6 +9,10 @@
 
 # General Considerations
 
+### Naming Variables
+* Try to use **descriptive names**, specially for variables that will be used in different sections. 
+* Try to consistently use lower case `snake_case` rather than `CamelCase`.
+
 # Fortran Code
 
 * **Use the `implicit none` statement in all program units:** main programs, loose subroutines and module scope. Procedures inside modules will automatically inherit it (exception: procedure specifications defined within interface blocks).
