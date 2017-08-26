@@ -18,7 +18,8 @@
 * **Indentation/spacing may be used more liberally when it improves readability:** for example, in line continuations, when similar expresions/declarations are being used consecutively.
 
 ### Naming Conventions
-* Try to **use descriptive names**, specially for variables/procedures that will be used in different sections. 
+* Try to **use descriptive names**, specially for variables/procedures that will be used in different sections.
+* Try not to use single letter variables in long code sections, not even for indeces. Searching for `ii` instead of simply `i` makes it much easier to find all instances of looping, for example.
 * Try to consistently use `snake_case` rather than `CamelCase`.
 * Try to use all lower case for variables (`number = number_matrix(ii,jj)`), all upper case for constants (`circle_perim = CONST_PI * circle_diam`), and verb capitalization for procedures (`number = Sum_integers(ii,jj)`).
 
