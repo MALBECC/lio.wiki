@@ -9,8 +9,12 @@
 
 # General Considerations
 
-### Indentation
+### Indentation and spacing
 * **Always use 3 space indentation.** Don't use tabs since (1) these are special characters with special functions (see how makefiles work) and (2) can be interpreted and shown differently depending on text processor configuration.
+* **Indent at every change of scope and loop/conditional construct.** If you loop through two or more indeces consecutively, you may advance indentation only once for the contained code (as long as there is no commands being executed in between loops). The same applies when checking for different conditions, but try not to do it when mixing loops and conditions.
+* **In general, comments should have the same indentation as the section referred to.** The commenting symbol should, however, be kept at the start of the line.
+* **In general, preprocessor commands should be treated as regular code for indentation purposes.** So, for example, an `#ifdef` section should cause the contained code to have an additional indentation level. Correspondingly, if the `#ifdef` is inside a loop, it should be indented accordingly (the # symbol remains in the first line).
+* **Indentation/spacing may be used more liberally when it improves readability:** for example, in line continuations 
 
 ### Naming Variables
 * Try to use **descriptive names**, specially for variables that will be used in different sections. 
