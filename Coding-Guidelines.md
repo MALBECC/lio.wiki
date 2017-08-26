@@ -2,9 +2,9 @@
 
 \- Code Complete
 
-* Fortran Code
-* C and CPP Code
-* Makefiles
+* [Fortran Code](https://github.com/MALBECC/lio/wiki/Coding-Guidelines#fortran-code)
+* [C and CPP Code](https://github.com/MALBECC/lio/wiki/Coding-Guidelines#c-and-cpp-code)
+* [Makefiles](https://github.com/MALBECC/lio/wiki/Coding-Guidelines#makefiles)
 
 
 # Fortran Code
