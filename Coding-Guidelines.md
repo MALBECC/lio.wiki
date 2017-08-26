@@ -2,10 +2,12 @@
 
 \- Code Complete
 
+* [General Considerations](https://github.com/MALBECC/lio/wiki/Coding-Guidelines#general-considerations)
 * [Fortran Code](https://github.com/MALBECC/lio/wiki/Coding-Guidelines#fortran-code)
 * [C and CPP Code](https://github.com/MALBECC/lio/wiki/Coding-Guidelines#c-and-cpp-code)
 * [Makefiles](https://github.com/MALBECC/lio/wiki/Coding-Guidelines#makefiles)
 
+# General Considerations
 
 # Fortran Code
 
