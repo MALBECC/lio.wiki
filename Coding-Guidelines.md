@@ -1,4 +1,4 @@
-"When a project reaches the point at which no one completely understands the impact that code changes in one area will have on other areas, progress grinds to a halt."
+_"When a project reaches the point at which no one completely understands the impact that code changes in one area will have on other areas, progress grinds to a halt."_
 
 \- Code Complete
 
