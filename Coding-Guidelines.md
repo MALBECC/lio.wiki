@@ -10,15 +10,15 @@
 # Fortran Code
 
 * **Use the `implicit none` statement in all program units**: main programs, loose subroutines and module scope. Procedures inside modules will automatically inherit it (exception: procedure specifications defined within interface blocks).
-* **Avoid initializing variables when declaring them** because they will have the save attribute. Ok for shared unique variables in modules only (data) but it can get messy with, for example, recursive calls...
+* **Avoid initializing variables when declaring them** because they will have the save attribute. Ok for shared unique variables in modules only (data) but it can get messy with, for example, recursive calls.
+* **Fortran matrices have a column major order: it stores in memory first the array of the first index, then the second, etc. That means that if you need to sweep through a matrix, it is usually more efficiently to do so having the innermost loops run though the first index.
+
+
 * Dealing with complex numbers:
 
 `znum = complex( rpart, ipart ) ! will have the same kind as rpart and ipart`
 
 `rpart = real( znum, kind=2 ) ! will have the kind specified`
-
-REMEMBER:
-* Fortran has a column major order (it stores in memory first the array of the first index, then the second, etc)
 
 # C and CPP Code
 
