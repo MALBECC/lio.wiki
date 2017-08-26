@@ -1,6 +1,8 @@
-"When a project reaches the point at which no one completely understands the impact that code changes in one area will have on other areas, progress grinds to a halt" - Code Complete
+"When a project reaches the point at which no one completely understands the impact that code changes in one area will have on other areas, progress grinds to a halt"
 
-Work in process.
+- Code Complete
+
+
 
 # Fortran Code
 
