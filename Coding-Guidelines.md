@@ -1,6 +1,6 @@
 _"When a project reaches the point at which no one completely understands the impact that code changes in one area will have on other areas, progress grinds to a halt."_
 
-\- Code Complete
+\- Steve McConell, Code Complete
 
 * [General Considerations](https://github.com/MALBECC/lio/wiki/Coding-Guidelines#general-considerations)
 * [Fortran Code](https://github.com/MALBECC/lio/wiki/Coding-Guidelines#fortran-code)
