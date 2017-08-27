@@ -21,7 +21,7 @@ _"When a project reaches the point at which no one completely understands the im
 * Try to **use descriptive names**, specially for variables/procedures that will be used in different sections.
 * Try not to use single letter variables in long code sections, not even for indeces. Searching for `ii` instead of simply `i` makes it much easier to find all instances of looping, for example.
 * Try to consistently use `snake_case` rather than `CamelCase`.
-* Try to use all lower case for variables (`number = number_matrix(ii,jj)`), all upper case for constants (`circle_perim = CONST_PI * circle_diam`), and verb capitalization for procedures (`number = Sum_integers(ii,jj)`).
+* Try to use all lower case for variables (`number = number_matrix(ii,jj)`), all upper case for constants (`circle_perim = CONST_PI * circle_diam`), and consider using verb capitalization for procedures (`number = Sum_integers(ii,jj)`; may be relevant to diferentiate it from an array).
 
 # Fortran Code
 
