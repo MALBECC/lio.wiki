@@ -32,7 +32,7 @@ _"When a project reaches the point at which no one completely understands the im
 * **Every distinct feature should have its own separated module(s):** if your feature needs to affect variables in another feature, it should do so through subroutines stored inside a `feature_subs` module. If your feature needs to store data/information, it should do so inside a separate `feature_data` module. Try to balance out minimizing modifications needed in external sections to use the feature and maximizing flexibility in how the feature can be used.
 * **Subroutines inside `feature_subs` should only use data from its own `feature_data` module**. If a feature needs to use data from another module, it should use it through its data module (in which case you may want to rename the variable to make it clear it is not from your module): `use feature0_mod, only: ext_var => var` in `feature_data` and `use feature_data, only: ext_var` in the subroutine.
 * **Variables inside `feature_data` should not be modified directly but via `feature_subs` subroutines.** Be mindful and put some thought into what is the best way and where the best location to set this variables up (using init/setup subroutines, keeping internal logical status variables, etc).
-
+* **Store many-files modules inside a `feature_subs` folder:** there you can have a `feature_subs.f90` file that has the module that includes all other relevant files, and a `feature_subs.mk` that specifies the dependency for all those included files.
 
 * Dealing with complex numbers:
 
