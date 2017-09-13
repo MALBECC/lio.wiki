@@ -29,10 +29,10 @@ _"When a project reaches the point at which no one completely understands the im
 * **Always use the `only:` statement to specify which variables/procedures of a module you are using.** Sometimes it can be useful to rename variables when importing them from a module: `use modname, only: new_varname => old_varname`.
 * **Avoid initializing internal subroutine variables when declaring them** because they will have the save attribute and it can get messy with, for example, recursive calls. It is ok to do so for setting default values in data-only modules.
 * **Fortran matrices have a column major order:** it stores in memory first the array of the first index, then the second, etc. That means that if you need to sweep through a matrix, it is usually more efficiently to do so having the innermost loops run though the first index.
-* Dealing with complex numbers:
+* **Dealing with complex numbers:**
 ```
 znum = complex( rpart, ipart ) ! will have the same kind as rpart and ipart
-rpart = real( znum, kind=2 ) ! will have the kind specified
+rpart = real( znum, kind=8 ) ! will have the kind specified
 ```
 
 ### Module structures
@@ -42,7 +42,7 @@ rpart = real( znum, kind=2 ) ! will have the kind specified
 * **Store many-files modules inside a `feature_subs` folder.** There you can have a `feature_subs.f90` file that has the module that includes all other relevant files, and a `feature_subs.mk` that specifies the dependency for all those included files.
 
 ### Type structures
-* **Store many-files modules inside a `feature_subs` folder.** There you can have a `feature_subs.f90` file that has the module that includes all other relevant files, and a `feature_subs.mk` that specifies the dependency for all those included files.
+* **Use customized types to create useful data structures.** DISCUSION: How should we use procedures and types? `setup(typeobj,data)` VS `typeobj%setup(data)`: how do we keep the implementation of the type hidden?
 
 
 # C and CPP Code
