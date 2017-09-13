@@ -43,6 +43,7 @@ rpart = real( znum, kind=8 ) ! will have the kind specified
 
 ### Type structures
 * **Use customized types to create useful data structures.** DISCUSION: How should we use procedures and types? `setup(typeobj,data)` VS `typeobj%setup(data)`: how do we keep the implementation of the type hidden?
+* **Naming conventions:** `NEW_typename` functions for creators, `KILL_typename` subroutines for destroyers.
 
 
 # C and CPP Code
