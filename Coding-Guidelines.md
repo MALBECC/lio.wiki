@@ -53,7 +53,7 @@ integer              INT(expr , KIND = KIND (variable))
 real                 REAL(expr , KIND = KIND (variable))
 complex              CMPLX(expr , KIND = KIND (variable))
 ```
-[Source](https://stackoverflow.com/questions/30758529/how-does-automatic-typecasting-type-conversion-work-in-fortran)
+Note that these work as functions that return the corresponding value ([Source](https://stackoverflow.com/questions/30758529/how-does-automatic-typecasting-type-conversion-work-in-fortran))
 
 # C and CPP Code
 
