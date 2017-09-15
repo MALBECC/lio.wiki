@@ -46,6 +46,14 @@ rpart = real( znum, kind=8 ) ! will have the kind specified
 * **Use customized types to create useful data structures.** DISCUSION: How should we use procedures and types? `setup(typeobj,data)` VS `typeobj%setup(data)`: how do we keep the implementation of the type hidden?
 * **Naming conventions:** `NEW_typename` functions for creators, `KILL_typename` subroutines for destroyers.
 
+### Type casting
+```
+Type of variable     Value Assigned
+integer              INT(expr , KIND = KIND (variable))
+real                 REAL(expr , KIND = KIND (variable))
+complex              CMPLX(expr , KIND = KIND (variable))
+```
+[Source](https://stackoverflow.com/questions/30758529/how-does-automatic-typecasting-type-conversion-work-in-fortran)
 
 # C and CPP Code
 
