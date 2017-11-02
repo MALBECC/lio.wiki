@@ -43,4 +43,5 @@ Developers will always need an account for pushing content, and when using this 
 * https://gist.github.com/grawity/4392747
 * http://stackoverflow.com/questions/29297154/git-invalid-username-or-password
 * http://stackoverflow.com/questions/20913962/github-authentication-failing-over-https-returning-wrong-email-address/21374369#21374369
+* [Another Git scheme/advice](https://advancedweb.hu/2017/08/22/git-commit/) to check out.
 
