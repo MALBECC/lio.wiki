@@ -10,3 +10,5 @@ git checkout [branch_name]
 git merge [remote_name]/[branch_name]
 ```
 https://stackoverflow.com/questions/5751582/fetch-from-origin-with-deleted-remote-branches
+
+https://robots.thoughtbot.com/git-interactive-rebase-squash-amend-rewriting-history
