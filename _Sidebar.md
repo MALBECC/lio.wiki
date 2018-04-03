@@ -2,8 +2,8 @@
 
 ## Developer Guidelines
 * [General Overview](https://github.com/MALBECC/lio/wiki/General-Overview)
-* [Code Overview: g2g]()
-* [Code Overview: liblio g2g]()
+* [Code Overview: g2g](https://github.com/MALBECC/lio/wiki/Code-Overview:-g2g)
+* [Code Overview: liblio g2g](https://github.com/MALBECC/lio/wiki/Code-Overview:-liblio-g2g)
 * [Development Workflow](https://github.com/MALBECC/lio/wiki/Development-Workflow)
 * [Releases and Hotfixes](https://github.com/MALBECC/lio/wiki/Fixing-Bugs)
 * [Coding Guidelines](https://github.com/MALBECC/lio/wiki/Coding-Guidelines)
