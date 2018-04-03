@@ -7,6 +7,7 @@ It contains the following service subroutines:
 * g2g_timer_sum_start
 * g2g_timer_sum_stop
 
+
 * g2g_parameter_init
 * g2g_set_options
 * g2g_init
@@ -14,6 +15,7 @@ It contains the following service subroutines:
 * g2g_reload_atom_positions
 * g2g_solve_groups
 * g2g_new_grid
+
 
 * aint_deinit
 * aint_parameter_init
