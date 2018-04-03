@@ -1,4 +1,4 @@
-The library g2g is contains code written in C++ and CUDA.
+The library g2g consists of code written in C++ and CUDA.
 
 ### Timer subroutines:
 * g2g_timer_start
