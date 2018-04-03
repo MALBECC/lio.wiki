@@ -1,13 +1,12 @@
 The library g2g is contains code written in C++ and CUDA.
 
-It contains the following service subroutines:
-
+### Timer subroutines:
 * g2g_timer_start
 * g2g_timer_stop
 * g2g_timer_sum_start
 * g2g_timer_sum_stop
 
-
+### XC subroutines:
 * g2g_parameter_init
 * g2g_set_options
 * g2g_init
@@ -16,7 +15,7 @@ It contains the following service subroutines:
 * g2g_solve_groups
 * g2g_new_grid
 
-
+### Analytic subroutines:
 * aint_deinit
 * aint_parameter_init
 * aint_new_step
