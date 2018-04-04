@@ -1,12 +1,15 @@
 The library g2g consists of code written in C++ and CUDA.
 
-### Timer subroutines:
+### Timer Subroutines
 * g2g_timer_start
 * g2g_timer_stop
 * g2g_timer_sum_start
 * g2g_timer_sum_stop
 
-### XC subroutines:
+### Numeric Integrals Subroutines
+
+G2G calculates the exchange-correlation numeric integrals.
+
 * g2g_parameter_init
 * g2g_set_options
 * g2g_init
@@ -15,7 +18,10 @@ The library g2g consists of code written in C++ and CUDA.
 * g2g_solve_groups
 * g2g_new_grid
 
-### Analytic subroutines:
+### Analytic Integral Subroutines
+
+Aint calculates the QMMM and coulomb integrals.
+
 * aint_deinit
 * aint_parameter_init
 * aint_new_step
