@@ -88,7 +88,7 @@ The initialization of the GPU version of the _LibxcProxy_ component is similar t
 ```
 In this case, the identifiers of the functionals are different. You can also create the component with `floats` or` doubles` as needed.
 
-### 3. Functional's computation
+### 3. Functional's calculation
 
 #### 3.1 CPU version
 Let's see now how we should use the component _LibxcProxy_ when we want to make calls to the functions that perform the functional calculation when we want to run simulations in CPU.
