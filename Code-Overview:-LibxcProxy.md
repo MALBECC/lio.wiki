@@ -13,7 +13,7 @@ Now, we'll explain how to use the _LibxcProxy_ component from Lio.
 ### 1. Compiler directives
 The code that uses the _LibxcProxy_ component within Lio must be enclosed using some compiler directives.
 
-This is because the _LibxcProxy_ component only works when Lio is compiled with support for Libxc ([see] (https://github.com/eduarditoperez/lio/tree/rc#installation-with-libxc)).
+This is because the _LibxcProxy_ component only works when Lio is compiled with support for Libxc ([see](https://github.com/eduarditoperez/lio/tree/rc#installation-with-libxc)).
 
 The compiler directives are group in two categories
 * CPU directives
