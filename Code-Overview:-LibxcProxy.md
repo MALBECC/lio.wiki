@@ -3,17 +3,13 @@ In this section we'll explain how to modify the source code of Lio to use the Li
 ## Clase LibxcProxy.h
 In `g2g/libxc` you'll find the class LibxcProxy.h, the objective of this class is to provide a simple interface to perform the communication between Lio and Libxc. The idea is that all the calls to Libxc go through this class.
 
-The component (or class) that carries out the communication between Lio and Libxc is called _LibxcProxy_, and through him we will make the calls to the Libxc's functionals.
-
-The _LibxcProxy_ component supports the use of templates to be compatible with any scalar data type of the C language (`floats`,` double`).
+The component (or class) that carries out the communication between Lio and Libxc is called _LibxcProxy_, and through him we will make the calls to the Libxc's functionals. The _LibxcProxy_ component supports the use of templates to be compatible with any scalar data type of the C language (`floats`,` double`).
 
 ## Use cases _LibxcProxy_
 Now, we'll explain how to use the _LibxcProxy_ component from Lio.
 
 ### 1. Compiler directives
-The code that uses the _LibxcProxy_ component within Lio must be enclosed using some compiler directives.
-
-This is because the _LibxcProxy_ component only works when Lio is compiled with support for Libxc ([see](https://github.com/eduarditoperez/lio/tree/rc#installation-with-libxc)).
+The code that uses the _LibxcProxy_ component within Lio must be enclosed using some compiler directives. This is because the _LibxcProxy_ component only works when Lio is compiled with support for Libxc ([see](https://github.com/eduarditoperez/lio/tree/rc#installation-with-libxc)).
 
 The compiler directives are group in two categories
 * CPU directives
@@ -64,7 +60,7 @@ In case you want to use the _LibxcProxy_ with doubles, you simply change `float`
 ```C
 #if USE_LIBXC
 #if LIBXC_CPU
-    // Seteo de parametros
+    // Define the configuration parameters
     int nspin = 1;                     // 1 - closed shell | 2 - open shell.
     int functionalExchange = 101;      // Libxc exchange identifier.
     int functionalCorrelation = 130;   // Libxc correlation identifier.
@@ -96,7 +92,7 @@ Let's see now how we should use the component _LibxcProxy_ when we want to make 
 ```C
 #if USE_LIBXC
 #if LIBXC_CPU
-    // Proxy parameters
+    // Proxy parameters.
     int nspin = 1;
     int functionalExchange = 101;
     int functionalCorrelation = 130;
@@ -111,7 +107,7 @@ Let's see now how we should use the component _LibxcProxy_ when we want to make 
     const G2G::vec_type <float, 3> dd2(0,0,0);
     float densidad = 0.1;
 
-    // We use the function that performs the 
+    // We use the function that performs the
     // calculation of functional GGA family.
     libxcProxy.doGGA (densidad, dxyz, dd1, dd2, exc, corr, y2a);
 
