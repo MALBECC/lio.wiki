@@ -41,3 +41,4 @@ TOADD: LIO remote repositories on github are sacred; you should never rewrite it
 * [Listing tags](https://stackoverflow.com/questions/1064499/how-to-list-all-git-tags)
 * [Refreshing the list of tags](https://stackoverflow.com/questions/36358265/when-does-git-refresh-the-list-of-remote-branches)
 * http://stackoverflow.com/questions/6089294/why-do-i-need-to-do-set-upstream-all-the-time
+* https://github.com/isaacs/github/issues/386
