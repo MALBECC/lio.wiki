@@ -23,7 +23,7 @@ Here's the list of the functional id's to be configured in the Lio test files.
 *  XC_LDA_X_2D          -           **19**   Exchange in 2D                                                         
 *  XC_LDA_XC_TETER93    -           **20**   Teter 93 parametrization                                               
 *  XC_LDA_X_1D          -           **21**   Exchange in 1D                                                         
-*  XC_LDA_C_ML1         -           **22  ** Modified LSD (version 1) of Proynov and Salahub                        
+*  XC_LDA_C_ML1         -           **22** Modified LSD (version 1) of Proynov and Salahub                        
 *  XC_LDA_C_ML2         -           **23**   Modified LSD (version 2) of Proynov and Salahub                        
 *  XC_LDA_C_GOMBAS      -           **24**   Gombas parametrization                                                 
 *  XC_LDA_C_PW_RPA      -           **25**   Perdew & Wang fit of the RPA                                           
@@ -55,8 +55,8 @@ Here's the list of the functional id's to be configured in the Lio test files.
 *  XC_LDA_C_OW            -        **574**   Optimized Wigner                                                       
 *  XC_LDA_XC_GDSMFB       -        **577**   Groth et al. parametrization                                           
 *  XC_LDA_C_GK72          -        **578**   Gordon and Kim 1972                                                    
-*  XC_LDA_C_KARASIEV      -       ** 579**   Karasiev reparameterization of Chachiyo                                
-*  XC_LDA_K_LP96          -        **580 **  Liu-Parr kinetic                                                       
+*  XC_LDA_C_KARASIEV      -       **579**   Karasiev reparameterization of Chachiyo                                
+*  XC_LDA_K_LP96          -        **580**  Liu-Parr kinetic                                                       
 
 ### GGA family
 *  XC_GGA_X_GAM           -         **32**   GAM functional from Minnesota                                          
