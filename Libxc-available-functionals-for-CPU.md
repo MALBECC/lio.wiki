@@ -240,209 +240,209 @@ Here's the list of the functional id's to be configured in the Lio test files.
 *  XC_GGA_X_LAMBDA_CH_N    -       **44**    lambda_CH(N) version of PBE                                           
 *  XC_GGA_X_LAMBDA_LO_N    -       **45**    lambda_LO(N) version of PBE                                           
 *  XC_GGA_X_PBE_MOL        -      **49**    Del Campo, Gazquez, Trickey and Vela (PBE-like)                       
-*  XC_GGA_K_REVAPBE        -      1055    revised APBE                                                          
-*  XC_GGA_X_PBE_TCA        -       1059    PBE revised by Tognetti et al                                         
-*  XC_GGA_C_PBEINT         -       1062    PBE for hybrid interfaces                                             
-*  XC_GGA_C_SPBE           -       1089    PBE correlation to be used with the SSB exchange                      
-*  XC_GGA_X_PBE            -       1101    Perdew, Burke & Ernzerhof exchange                                    
-*  XC_GGA_X_PBE_R          -       1102    Perdew, Burke & Ernzerhof exchange (revised)                          
-*  XC_GGA_X_PBE_SOL        -       1116    Perdew, Burke & Ernzerhof exchange (solids)                           
-*  XC_GGA_X_XPBE           -       1123    xPBE reparametrization by Xu & Goddard                                
-*  XC_GGA_X_PBE_JSJR       -      1126    JSJR reparametrization by Pedroza, Silva & Capelle                    
-*  XC_GGA_C_PBE            -      1130    Perdew, Burke & Ernzerhof correlation                                 
-*  XC_GGA_C_PBE_SOL        -      1133    Perdew, Burke & Ernzerhof correlation SOL                             
-*  XC_GGA_C_XPBE           -       1136    xPBE reparametrization by Xu & Goddard                                
-*  XC_GGA_C_PBE_JRGX       -       1138    JRGX reparametrization by Pedroza, Silva & Capelle                    
-*  XC_GGA_X_PBEK1_VDW      -       1140    PBE reparametrization for vdW                                         
-*  XC_GGA_C_RGE2           -       1143    Regularized PBE                                                       
-*  XC_GGA_X_APBE           -       1184    mu fixed from the semiclassical neutral atom                          
-*  XC_GGA_K_APBE           -       1185    mu fixed from the semiclassical neutral atom                          
-*  XC_GGA_C_APBE           -       1186    mu fixed from the semiclassical neutral atom                          
-*  XC_GGA_K_TW1            -       1187    Tran and Wesolowski set 1 (Table II)                                  
-*  XC_GGA_K_TW2            -       1188    Tran and Wesolowski set 2 (Table II)                                  
-*  XC_GGA_K_TW3            -       1189    Tran and Wesolowski set 3 (Table II)                                  
-*  XC_GGA_K_TW4            -      1190    Tran and Wesolowski set 4 (Table II)                                  
-*  XC_GGA_C_PBEFE          -      1258    PBE for formation energies                                            
-*  XC_GGA_X_PBEFE          -       1265    PBE for formation energies                                            
-*  XC_GGA_C_PBE_MOL        -       1272    Del Campo, Gazquez, Trickey and Vela (PBE-like)                       
-*  XC_GGA_C_TM_PBE         -       1560    Thakkar and McCarthy reparametrization                                
+*  XC_GGA_K_REVAPBE        -      **55**    revised APBE                                                          
+*  XC_GGA_X_PBE_TCA        -       **59**    PBE revised by Tognetti et al                                         
+*  XC_GGA_C_PBEINT         -       **62**   PBE for hybrid interfaces                                             
+*  XC_GGA_C_SPBE           -       **89**    PBE correlation to be used with the SSB exchange                      
+*  XC_GGA_X_PBE            -       **101**    Perdew, Burke & Ernzerhof exchange                                    
+*  XC_GGA_X_PBE_R          -       **102**    Perdew, Burke & Ernzerhof exchange (revised)                          
+*  XC_GGA_X_PBE_SOL        -       **116**    Perdew, Burke & Ernzerhof exchange (solids)                           
+*  XC_GGA_X_XPBE           -       **123**    xPBE reparametrization by Xu & Goddard                                
+*  XC_GGA_X_PBE_JSJR       -      **126**    JSJR reparametrization by Pedroza, Silva & Capelle                    
+*  XC_GGA_C_PBE            -      **130**    Perdew, Burke & Ernzerhof correlation                                 
+*  XC_GGA_C_PBE_SOL        -      **133**    Perdew, Burke & Ernzerhof correlation SOL                             
+*  XC_GGA_C_XPBE           -       **136**    xPBE reparametrization by Xu & Goddard                                
+*  XC_GGA_C_PBE_JRGX       -       **138**    JRGX reparametrization by Pedroza, Silva & Capelle                    
+*  XC_GGA_X_PBEK1_VDW      -       **140**    PBE reparametrization for vdW                                         
+*  XC_GGA_C_RGE2           -       **143**    Regularized PBE                                                       
+*  XC_GGA_X_APBE           -       **184**    mu fixed from the semiclassical neutral atom                          
+*  XC_GGA_K_APBE           -       **185**    mu fixed from the semiclassical neutral atom                          
+*  XC_GGA_C_APBE           -       **186**    mu fixed from the semiclassical neutral atom                          
+*  XC_GGA_K_TW1            -       **187**    Tran and Wesolowski set 1 (Table II)                                  
+*  XC_GGA_K_TW2            -       **188**    Tran and Wesolowski set 2 (Table II)                                  
+*  XC_GGA_K_TW3            -       **189**    Tran and Wesolowski set 3 (Table II)                                  
+*  XC_GGA_K_TW4            -       **190**    Tran and Wesolowski set 4 (Table II)                                  
+*  XC_GGA_C_PBEFE          -       **258**    PBE for formation energies                                            
+*  XC_GGA_X_PBEFE          -       **265**    PBE for formation energies                                            
+*  XC_GGA_C_PBE_MOL        -       **272**   Del Campo, Gazquez, Trickey and Vela (PBE-like)                       
+*  XC_GGA_C_TM_PBE         -       **560**    Thakkar and McCarthy reparametrization                                
 
 ### HYB GGA family
-*  XC_HYB_GGA_X_N12_SX     -        81   N12-SX functional from Minnesota                                       
-*  XC_HYB_GGA_XC_B97_1p    -       266   version of B97 by Cohen and Handy                                      
-*  XC_HYB_GGA_XC_PBE_MOL0  -       273   PBEmol0                                                                
-*  XC_HYB_GGA_XC_PBE_SOL0  -       274   PBEsol0                                                                
-*  XC_HYB_GGA_XC_PBEB0     -       275   PBEbeta0                                                               
-*  XC_HYB_GGA_XC_PBE_MOLB0 -      276   PBEmolbeta0                                                            
-*  XC_HYB_GGA_XC_PBE50     -       290   PBE0 with 50% exx                                                      
-*  XC_HYB_GGA_XC_B3PW91    -       401   The original (ACM) hybrid of Becke                                     
-*  XC_HYB_GGA_XC_B3LYP     -       402   The (in)famous B3LYP                                                   
-*  XC_HYB_GGA_XC_B3P86     -       403   Perdew 86 hybrid similar to B3PW91                                     
-*  XC_HYB_GGA_XC_O3LYP     -      404   hybrid using the optx functional                                       
-*  XC_HYB_GGA_XC_MPW1K     -       405   mixture of mPW91 and PW91 optimized for kinetics                       
-*  XC_HYB_GGA_XC_PBEH      -       406   aka PBE0 or PBE1PBE                                                    
-*  XC_HYB_GGA_XC_B97       -       407   Becke 97                                                               
-*  XC_HYB_GGA_XC_B97_1     -       408   Becke 97-1                                                             
-*  XC_HYB_GGA_XC_B97_2     -       410   Becke 97-2                                                             
-*  XC_HYB_GGA_XC_X3LYP     -       411   hybrid by Xu and Goddard                                               
-*  XC_HYB_GGA_XC_B1WC      -       412   Becke 1-parameter mixture of WC and PBE                                
-*  XC_HYB_GGA_XC_B97_K     -       413   Boese-Martin for Kinetics                                              
-*  XC_HYB_GGA_XC_B97_3     -       414   Becke 97-3                                                             
-*  XC_HYB_GGA_XC_MPW3PW    -       415   mixture with the mPW functional                                        
-*  XC_HYB_GGA_XC_B1LYP     -       416   Becke 1-parameter mixture of B88 and LYP                               
-*  XC_HYB_GGA_XC_B1PW91    -       417   Becke 1-parameter mixture of B88 and PW91                              
-*  XC_HYB_GGA_XC_MPW1PW    -      418   Becke 1-parameter mixture of mPW91 and PW91                            
-*  XC_HYB_GGA_XC_MPW3LYP   -       419   mixture of mPW and LYP                                                 
-*  XC_HYB_GGA_XC_SB98_1a   -       420   Schmider-Becke 98 parameterization 1a                                  
-*  XC_HYB_GGA_XC_SB98_1b   -       421   Schmider-Becke 98 parameterization 1b                                  
-*  XC_HYB_GGA_XC_SB98_1c   -       422   Schmider-Becke 98 parameterization 1c                                  
-*  XC_HYB_GGA_XC_SB98_2a   -       423   Schmider-Becke 98 parameterization 2a                                  
-*  XC_HYB_GGA_XC_SB98_2b   -       424   Schmider-Becke 98 parameterization 2b                                  
-*  XC_HYB_GGA_XC_SB98_2c   -       425   Schmider-Becke 98 parameterization 2c                                  
-*  XC_HYB_GGA_X_SOGGA11_X  -       426   Hybrid based on SOGGA11 form                                           
-*  XC_HYB_GGA_XC_HSE03     -       427   the 2003 version of the screened hybrid HSE                            
-*  XC_HYB_GGA_XC_HSE06     -       428   the 2006 version of the screened hybrid HSE                            
-*  XC_HYB_GGA_XC_HJS_PBE   -       429   HJS hybrid screened exchange PBE version                               
-*  XC_HYB_GGA_XC_HJS_PBE_SOL -     430   HJS hybrid screened exchange PBE_SOL version                           
-*  XC_HYB_GGA_XC_HJS_B88   -       431   HJS hybrid screened exchange B88 version                               
-*  XC_HYB_GGA_XC_HJS_B97X  -       432   HJS hybrid screened exchange B97x version                              
-*  XC_HYB_GGA_XC_CAM_B3LYP -       433   CAM version of B3LYP                                                   
-*  XC_HYB_GGA_XC_TUNED_CAM_B3LYP - 434   CAM version of B3LYP tuned for excitations                             
-*  XC_HYB_GGA_XC_BHANDH    -       435   Becke half-and-half                                                    
-*  XC_HYB_GGA_XC_BHANDHLYP -       436   Becke half-and-half with B88 exchange                                  
-*  XC_HYB_GGA_XC_MB3LYP_RC04 -     437   B3LYP with RC04 LDA                                                    
-*  XC_HYB_GGA_XC_MPWLYP1M    -     453   MPW with 1 par. for metals/LYP                                         
-*  XC_HYB_GGA_XC_REVB3LYP    -     454   Revised B3LYP                                                          
-*  XC_HYB_GGA_XC_CAMY_BLYP   -     455   BLYP with yukawa screening                                             
-*  XC_HYB_GGA_XC_PBE0_13     -     456   PBE0-1/3                                                               
-*  XC_HYB_GGA_XC_B3LYPs      -     459   B3LYP* functional                                                      
-*  XC_HYB_GGA_XC_WB97        -     463   Chai and Head-Gordon                                                   
-*  XC_HYB_GGA_XC_WB97X       -     464   Chai and Head-Gordon                                                   
-*  XC_HYB_GGA_XC_LRC_WPBEH   -     465   Long-range corrected functional by Rorhdanz et al                      
-*  XC_HYB_GGA_XC_WB97X_V     -     466   Mardirossian and Head-Gordon                                           
-*  XC_HYB_GGA_XC_LCY_PBE     -     467   PBE with yukawa screening                                              
-*  XC_HYB_GGA_XC_LCY_BLYP    -     468   BLYP with yukawa screening                                             
-*  XC_HYB_GGA_XC_LC_VV10     -    469   Vydrov and Van Voorhis                                                 
-*  XC_HYB_GGA_XC_CAMY_B3LYP  -    470   B3LYP with Yukawa screening                                            
-*  XC_HYB_GGA_XC_WB97X_D     -     471   Chai and Head-Gordon                                                   
-*  XC_HYB_GGA_XC_HPBEINT     -     472   hPBEint                                                                
-*  XC_HYB_GGA_XC_LRC_WPBE    -     473   Long-range corrected functional by Rorhdanz et al                      
-*  XC_HYB_GGA_XC_B3LYP5      -     475   B3LYP with VWN functional 5 instead of RPA                             
-*  XC_HYB_GGA_XC_EDF2        -     476   Empirical functional from Lin, George and Gill                         
-*  XC_HYB_GGA_XC_CAP0        -     477   Correct Asymptotic Potential hybrid                                    
-*  XC_HYB_GGA_XC_LC_WPBE     -     478   Long-range corrected functional by Vydrov and Scuseria                 
-*  XC_HYB_GGA_XC_HSE12       -     479   HSE12 by Moussa, Schultz and Chelikowsky                               
-*  XC_HYB_GGA_XC_HSE12S      -     480   Short-range HSE12 by Moussa, Schultz, and Chelikowsky                  
-*  XC_HYB_GGA_XC_HSE_SOL     -     481   HSEsol functional by Schimka, Harl, and Kresse                         
-*  XC_HYB_GGA_XC_CAM_QTP_01  -     482   CAM-QTP(01): CAM-B3LYP retuned using ionization potentials of water    
-*  XC_HYB_GGA_XC_MPW1LYP     -     483   Becke 1-parameter mixture of mPW91 and LYP                             
-*  XC_HYB_GGA_XC_MPW1PBE     -     484   Becke 1-parameter mixture of mPW91 and PBE                             
-*  XC_HYB_GGA_XC_KMLYP       -     485   Kang-Musgrave hybrid                                                   
-*  XC_HYB_GGA_XC_B5050LYP    -     572   Like B3LYP but more exact exchange                                     
+*  XC_HYB_GGA_X_N12_SX     -        **81**   N12-SX functional from Minnesota                                       
+*  XC_HYB_GGA_XC_B97_1p    -       **266**   version of B97 by Cohen and Handy                                      
+*  XC_HYB_GGA_XC_PBE_MOL0  -       **273**   PBEmol0                                                                
+*  XC_HYB_GGA_XC_PBE_SOL0  -       **274**   PBEsol0                                                                
+*  XC_HYB_GGA_XC_PBEB0     -       **275**   PBEbeta0                                                               
+*  XC_HYB_GGA_XC_PBE_MOLB0 -       **276**   PBEmolbeta0                                                            
+*  XC_HYB_GGA_XC_PBE50     -       **290**  PBE0 with 50% exx                                                      
+*  XC_HYB_GGA_XC_B3PW91    -       **401**   The original (ACM) hybrid of Becke                                     
+*  XC_HYB_GGA_XC_B3LYP     -       **402**   The (in)famous B3LYP                                                   
+*  XC_HYB_GGA_XC_B3P86     -       **403**   Perdew 86 hybrid similar to B3PW91                                     
+*  XC_HYB_GGA_XC_O3LYP     -       **404**   hybrid using the optx functional                                       
+*  XC_HYB_GGA_XC_MPW1K     -       **405**   mixture of mPW91 and PW91 optimized for kinetics                       
+*  XC_HYB_GGA_XC_PBEH      -       **406**   aka PBE0 or PBE1PBE                                                    
+*  XC_HYB_GGA_XC_B97       -       **407**   Becke 97                                                               
+*  XC_HYB_GGA_XC_B97_1     -       **408**   Becke 97-1                                                             
+*  XC_HYB_GGA_XC_B97_2     -       **410**   Becke 97-2                                                             
+*  XC_HYB_GGA_XC_X3LYP     -       **411**   hybrid by Xu and Goddard                                               
+*  XC_HYB_GGA_XC_B1WC      -       **412**   Becke 1-parameter mixture of WC and PBE                                
+*  XC_HYB_GGA_XC_B97_K     -       **413**   Boese-Martin for Kinetics                                              
+*  XC_HYB_GGA_XC_B97_3     -       **414**   Becke 97-3                                                             
+*  XC_HYB_GGA_XC_MPW3PW    -       **415**   mixture with the mPW functional                                        
+*  XC_HYB_GGA_XC_B1LYP     -       **416**   Becke 1-parameter mixture of B88 and LYP                               
+*  XC_HYB_GGA_XC_B1PW91    -       **417**   Becke 1-parameter mixture of B88 and PW91                              
+*  XC_HYB_GGA_XC_MPW1PW    -       **418**   Becke 1-parameter mixture of mPW91 and PW91                            
+*  XC_HYB_GGA_XC_MPW3LYP   -       **419**   mixture of mPW and LYP                                                 
+*  XC_HYB_GGA_XC_SB98_1a   -       **420**   Schmider-Becke 98 parameterization 1a                                  
+*  XC_HYB_GGA_XC_SB98_1b   -       **421**   Schmider-Becke 98 parameterization 1b                                  
+*  XC_HYB_GGA_XC_SB98_1c   -       **422**   Schmider-Becke 98 parameterization 1c                                  
+*  XC_HYB_GGA_XC_SB98_2a   -       **423**   Schmider-Becke 98 parameterization 2a                                  
+*  XC_HYB_GGA_XC_SB98_2b   -       **424**   Schmider-Becke 98 parameterization 2b                                  
+*  XC_HYB_GGA_XC_SB98_2c   -       **425**   Schmider-Becke 98 parameterization 2c                                  
+*  XC_HYB_GGA_X_SOGGA11_X  -       **426**   Hybrid based on SOGGA11 form                                           
+*  XC_HYB_GGA_XC_HSE03     -       **427**   the 2003 version of the screened hybrid HSE                            
+*  XC_HYB_GGA_XC_HSE06     -       **428**   the 2006 version of the screened hybrid HSE                            
+*  XC_HYB_GGA_XC_HJS_PBE   -       **429**   HJS hybrid screened exchange PBE version                               
+*  XC_HYB_GGA_XC_HJS_PBE_SOL -     **430**   HJS hybrid screened exchange PBE_SOL version                           
+*  XC_HYB_GGA_XC_HJS_B88   -       **431**   HJS hybrid screened exchange B88 version                               
+*  XC_HYB_GGA_XC_HJS_B97X  -       **432**   HJS hybrid screened exchange B97x version                              
+*  XC_HYB_GGA_XC_CAM_B3LYP -       **433**   CAM version of B3LYP                                                   
+*  XC_HYB_GGA_XC_TUNED_CAM_B3LYP - **434**   CAM version of B3LYP tuned for excitations                             
+*  XC_HYB_GGA_XC_BHANDH    -       **435**   Becke half-and-half                                                    
+*  XC_HYB_GGA_XC_BHANDHLYP -       **436**   Becke half-and-half with B88 exchange                                  
+*  XC_HYB_GGA_XC_MB3LYP_RC04 -     **437**   B3LYP with RC04 LDA                                                    
+*  XC_HYB_GGA_XC_MPWLYP1M    -     **453**   MPW with 1 par. for metals/LYP                                         
+*  XC_HYB_GGA_XC_REVB3LYP    -     **454**   Revised B3LYP                                                          
+*  XC_HYB_GGA_XC_CAMY_BLYP   -     **455**   BLYP with yukawa screening                                             
+*  XC_HYB_GGA_XC_PBE0_13     -     **456**   PBE0-1/3                                                               
+*  XC_HYB_GGA_XC_B3LYPs      -     **459**   B3LYP* functional                                                      
+*  XC_HYB_GGA_XC_WB97        -     **463**   Chai and Head-Gordon                                                   
+*  XC_HYB_GGA_XC_WB97X       -     **464**   Chai and Head-Gordon                                                   
+*  XC_HYB_GGA_XC_LRC_WPBEH   -     **465**   Long-range corrected functional by Rorhdanz et al                      
+*  XC_HYB_GGA_XC_WB97X_V     -     **466**   Mardirossian and Head-Gordon                                           
+*  XC_HYB_GGA_XC_LCY_PBE     -     **467**   PBE with yukawa screening                                              
+*  XC_HYB_GGA_XC_LCY_BLYP    -     **468**   BLYP with yukawa screening                                             
+*  XC_HYB_GGA_XC_LC_VV10     -     **469**   Vydrov and Van Voorhis                                                 
+*  XC_HYB_GGA_XC_CAMY_B3LYP  -     **470**   B3LYP with Yukawa screening                                            
+*  XC_HYB_GGA_XC_WB97X_D     -     **471**   Chai and Head-Gordon                                                   
+*  XC_HYB_GGA_XC_HPBEINT     -     **472**   hPBEint                                                                
+*  XC_HYB_GGA_XC_LRC_WPBE    -     **473**   Long-range corrected functional by Rorhdanz et al                      
+*  XC_HYB_GGA_XC_B3LYP5      -     **475**   B3LYP with VWN functional 5 instead of RPA                             
+*  XC_HYB_GGA_XC_EDF2        -     **476**   Empirical functional from Lin, George and Gill                         
+*  XC_HYB_GGA_XC_CAP0        -     **477**   Correct Asymptotic Potential hybrid                                    
+*  XC_HYB_GGA_XC_LC_WPBE     -     **478**   Long-range corrected functional by Vydrov and Scuseria                 
+*  XC_HYB_GGA_XC_HSE12       -     **479**   HSE12 by Moussa, Schultz and Chelikowsky                               
+*  XC_HYB_GGA_XC_HSE12S      -     **480**   Short-range HSE12 by Moussa, Schultz, and Chelikowsky                  
+*  XC_HYB_GGA_XC_HSE_SOL     -     **481**   HSEsol functional by Schimka, Harl, and Kresse                         
+*  XC_HYB_GGA_XC_CAM_QTP_01  -     **482**   CAM-QTP(01): CAM-B3LYP retuned using ionization potentials of water    
+*  XC_HYB_GGA_XC_MPW1LYP     -     **483**   Becke 1-parameter mixture of mPW91 and LYP                             
+*  XC_HYB_GGA_XC_MPW1PBE     -     **484**   Becke 1-parameter mixture of mPW91 and PBE                             
+*  XC_HYB_GGA_XC_KMLYP       -     **485**   Kang-Musgrave hybrid                                                   
+*  XC_HYB_GGA_XC_B5050LYP    -     **572**   Like B3LYP but more exact exchange                                     
 
 ### MGGAfamily
-*  XC_MGGA_C_DLDF            -      37   Dispersionless Density Functional                                      
-*  XC_MGGA_XC_ZLP            -      42   Zhao, Levy & Parr, Eq. (21)                                            
-*  XC_MGGA_XC_OTPSS_D        -      64   oTPSS_D functional of Goerigk and Grimme                               
-*  XC_MGGA_C_CS              -      72   Colle and Salvetti                                                     
-*  XC_MGGA_C_MN12_SX         -      73   MN12-SX correlation functional from Minnesota                          
-*  XC_MGGA_C_MN12_L          -      74   MN12-L correlation functional from Minnesota                           
-*  XC_MGGA_C_M11_L           -      75   M11-L correlation functional from Minnesota                            
-*  XC_MGGA_C_M11             -      76   M11 correlation functional from Minnesota                              
-*  XC_MGGA_C_M08_SO          -      77   M08-SO correlation functional from Minnesota                           
-*  XC_MGGA_C_M08_HX             -   78   M08-HX correlation functional from Minnesota                           
-*  XC_MGGA_X_LTA                -  201   Local tau approximation of Ernzerhof & Scuseria                        
-*  XC_MGGA_X_TPSS               -  1202   Tao, Perdew, Staroverov & Scuseria exchange                            
-*  XC_MGGA_X_M06_L              -  203   M06-L exchange functional from Minnesota                               
-*  XC_MGGA_X_GVT4               -  204   GVT4 from Van Voorhis and Scuseria                                     
-*  XC_MGGA_X_TAU_HCTH           -  205   tau-HCTH from Boese and Handy                                          
-*  XC_MGGA_X_BR89               -  206   Becke-Roussel 89                                                       
-*  XC_MGGA_X_BJ06               -  207   Becke & Johnson correction to Becke-Roussel 89                         
-*  XC_MGGA_X_TB09               -  208   Tran & Blaha correction to Becke & Johnson                             
-*  XC_MGGA_X_RPP09              -  209   Rasanen, Pittalis, and Proetto correction to Becke & Johnson           
-*  XC_MGGA_X_2D_PRHG07          -  210   Pittalis, Rasanen, Helbig, Gross Exchange Functional                   
-*  XC_MGGA_X_2D_PRHG07_PRP10    - 211   PRGH07 with PRP10 correction                                           
-*  XC_MGGA_X_REVTPSS            -  1212   revised Tao, Perdew, Staroverov & Scuseria exchange                    
-*  XC_MGGA_X_PKZB               -  213   Perdew, Kurth, Zupan, and Blaha                                        
-*  XC_MGGA_X_MS0                -  221   MS exchange of Sun, Xiao, and Ruzsinszky                               
-*  XC_MGGA_X_MS1                -  222   MS1 exchange of Sun, et al                                             
-*  XC_MGGA_X_MS2                -  223   MS2 exchange of Sun, et al                                             
-*  XC_MGGA_X_M11_L              -  226   M11-L exchange functional from Minnesota                               
-*  XC_MGGA_X_MN12_L             -  227   MN12-L exchange functional from Minnesota                              
-*  XC_MGGA_XC_CC06              -  229   Cancio and Chou 2006                                                   
-*  XC_MGGA_X_MK00               -  230   Exchange for accurate virtual orbital energies                         
-*  XC_MGGA_C_TPSS               -  231   Tao, Perdew, Staroverov & Scuseria correlation                         
-*  XC_MGGA_C_VSXC               -  232   VSxc from Van Voorhis and Scuseria (correlation part)                  
-*  XC_MGGA_C_M06_L              -  233   M06-L correlation functional from Minnesota                            
-*  XC_MGGA_C_M06_HF             -  234   M06-HF correlation functional from Minnesota                           
-*  XC_MGGA_C_M06                -  235   M06 correlation functional from Minnesota                              
-*  XC_MGGA_C_M06_2X             -  236   M06-2X correlation functional from Minnesota                           
-*  XC_MGGA_C_M05                -  237   M05 correlation functional from Minnesota                              
-*  XC_MGGA_C_M05_2X             -  238   M05-2X correlation functional from Minnesota                           
-*  XC_MGGA_C_PKZB               -  239   Perdew, Kurth, Zupan, and Blaha                                        
-*  XC_MGGA_C_BC95               -  1240   Becke correlation 95                                                   
-*  XC_MGGA_C_REVTPSS            -  241   revised TPSS correlation                                               
-*  XC_MGGA_XC_TPSSLYP1W         -  242   Functionals fitted for water                                           
-*  XC_MGGA_X_MK00B              -  243   Exchange for accurate virtual orbital energies (v. B)                  
-*  XC_MGGA_X_BLOC               -  1244   functional with balanced localization                                  
-*  XC_MGGA_X_MODTPSS            -  1245   Modified Tao, Perdew, Staroverov & Scuseria exchange                   
-*  XC_MGGA_C_TPSSLOC            -  247   Semilocal dynamical correlation                                        
-*  XC_MGGA_X_MBEEF              -  249   mBEEF exchange                                                         
-*  XC_MGGA_X_MBEEFVDW           -  250   mBEEF-vdW exchange                                                     
-*  XC_MGGA_XC_B97M_V            -  254   Mardirossian and Head-Gordon                                           
-*  XC_MGGA_X_MVS                -  257   MVS exchange of Sun, Perdew, and Ruzsinszky                            
-*  XC_MGGA_X_MN15_L             -  260   MN15-L exhange functional from Minnesota                               
-*  XC_MGGA_C_MN15_L             -  261   MN15-L correlation functional from Minnesota                           
-*  XC_MGGA_X_SCAN               -  263   SCAN exchange of Sun, Ruzsinszky, and Perdew                           
-*  XC_MGGA_C_SCAN               -  267   SCAN correlation                                                       
-*  XC_MGGA_C_MN15               -  269   MN15 correlation functional from Minnesota                             
-*  XC_MGGA_X_B00                -  284   Becke 2000                                                             
-*  XC_MGGA_XC_HLE17             -  288   high local exchange 2017                                               
-*  XC_MGGA_C_SCAN_RVV10         -  292   SCAN correlation + rVV10 correlation                                   
-*  XC_MGGA_X_REVM06_L           -  293   revised M06-L exchange functional from Minnesota                       
-*  XC_MGGA_C_REVM06_L           -  294   Revised M06-L correlation functional from Minnesota                    
-*  XC_MGGA_X_TM                 -  540   Tao and Mo 2016                                                        
-*  XC_MGGA_X_VT84               -  541   meta-GGA version of VT{8,4} GGA                                        
-*  XC_MGGA_X_SA_TPSS            -  542   TPSS with correct surface asymptotics                                  
-*  XC_MGGA_K_PC07               -  543   Perdew and Constantin 2007                                             
-*  XC_MGGA_C_KCIS               -  562   Krieger, Chen, Iafrate, and Savin                                      
-*  XC_MGGA_XC_LP90              -  564   Lee & Parr, Eq. (56)                                                   
-*  XC_MGGA_C_B88                -  571   Meta-GGA correlation by Becke                                          
-*  XC_MGGA_X_GX                 -  575   GX functional of Loos                                                  
-*  XC_MGGA_X_PBE_GX             -  576   PBE-GX functional of Loos    
+*  XC_MGGA_C_DLDF            -      **37**   Dispersionless Density Functional                                      
+*  XC_MGGA_XC_ZLP            -      **42**   Zhao, Levy & Parr, Eq. (21)                                            
+*  XC_MGGA_XC_OTPSS_D        -      **64**   oTPSS_D functional of Goerigk and Grimme                               
+*  XC_MGGA_C_CS              -      **72**   Colle and Salvetti                                                     
+*  XC_MGGA_C_MN12_SX         -      **73**   MN12-SX correlation functional from Minnesota                          
+*  XC_MGGA_C_MN12_L          -      **74**   MN12-L correlation functional from Minnesota                           
+*  XC_MGGA_C_M11_L           -      **75**   M11-L correlation functional from Minnesota                            
+*  XC_MGGA_C_M11             -      **76**   M11 correlation functional from Minnesota                              
+*  XC_MGGA_C_M08_SO          -      **77**   M08-SO correlation functional from Minnesota                           
+*  XC_MGGA_C_M08_HX             -  **78**   M08-HX correlation functional from Minnesota                           
+*  XC_MGGA_X_LTA                -  **201**   Local tau approximation of Ernzerhof & Scuseria                        
+*  XC_MGGA_X_TPSS               -  **202**   Tao, Perdew, Staroverov & Scuseria exchange                            
+*  XC_MGGA_X_M06_L              -  **203**   M06-L exchange functional from Minnesota                               
+*  XC_MGGA_X_GVT4               -  **204**   GVT4 from Van Voorhis and Scuseria                                     
+*  XC_MGGA_X_TAU_HCTH           -  **205**   tau-HCTH from Boese and Handy                                          
+*  XC_MGGA_X_BR89               -  **206**   Becke-Roussel 89                                                       
+*  XC_MGGA_X_BJ06               -  **207**   Becke & Johnson correction to Becke-Roussel 89                         
+*  XC_MGGA_X_TB09               -  **208**   Tran & Blaha correction to Becke & Johnson                             
+*  XC_MGGA_X_RPP09              -  **209**   Rasanen, Pittalis, and Proetto correction to Becke & Johnson           
+*  XC_MGGA_X_2D_PRHG07          -  **210**   Pittalis, Rasanen, Helbig, Gross Exchange Functional                   
+*  XC_MGGA_X_2D_PRHG07_PRP10    -  **211**   PRGH07 with PRP10 correction                                           
+*  XC_MGGA_X_REVTPSS            -  **212**   revised Tao, Perdew, Staroverov & Scuseria exchange                    
+*  XC_MGGA_X_PKZB               -  **213**   Perdew, Kurth, Zupan, and Blaha                                        
+*  XC_MGGA_X_MS0                -  **221**   MS exchange of Sun, Xiao, and Ruzsinszky                               
+*  XC_MGGA_X_MS1                -  **222**   MS1 exchange of Sun, et al                                             
+*  XC_MGGA_X_MS2                -  **223**   MS2 exchange of Sun, et al                                             
+*  XC_MGGA_X_M11_L              -  **226**   M11-L exchange functional from Minnesota                               
+*  XC_MGGA_X_MN12_L             -  **227**   MN12-L exchange functional from Minnesota                              
+*  XC_MGGA_XC_CC06              -  **229**   Cancio and Chou 2006                                                   
+*  XC_MGGA_X_MK00               -  **230**   Exchange for accurate virtual orbital energies                         
+*  XC_MGGA_C_TPSS               -  **231**   Tao, Perdew, Staroverov & Scuseria correlation                         
+*  XC_MGGA_C_VSXC               -  **232**   VSxc from Van Voorhis and Scuseria (correlation part)                  
+*  XC_MGGA_C_M06_L              -  **233**   M06-L correlation functional from Minnesota                            
+*  XC_MGGA_C_M06_HF             -  **234**   M06-HF correlation functional from Minnesota                           
+*  XC_MGGA_C_M06                -  **235**   M06 correlation functional from Minnesota                              
+*  XC_MGGA_C_M06_2X             -  **236**   M06-2X correlation functional from Minnesota                           
+*  XC_MGGA_C_M05                -  **237**   M05 correlation functional from Minnesota                              
+*  XC_MGGA_C_M05_2X             -  **238**  M05-2X correlation functional from Minnesota                           
+*  XC_MGGA_C_PKZB               -  **239**   Perdew, Kurth, Zupan, and Blaha                                        
+*  XC_MGGA_C_BC95               -  **240**   Becke correlation 95                                                   
+*  XC_MGGA_C_REVTPSS            -  **241**   revised TPSS correlation                                               
+*  XC_MGGA_XC_TPSSLYP1W         -  **242**   Functionals fitted for water                                           
+*  XC_MGGA_X_MK00B              -  **243**   Exchange for accurate virtual orbital energies (v. B)                  
+*  XC_MGGA_X_BLOC               -  **244**   functional with balanced localization                                  
+*  XC_MGGA_X_MODTPSS            -  **245**   Modified Tao, Perdew, Staroverov & Scuseria exchange                   
+*  XC_MGGA_C_TPSSLOC            -  **247**   Semilocal dynamical correlation                                        
+*  XC_MGGA_X_MBEEF              -  **249**   mBEEF exchange                                                         
+*  XC_MGGA_X_MBEEFVDW           -  **250**   mBEEF-vdW exchange                                                     
+*  XC_MGGA_XC_B97M_V            -  **254**   Mardirossian and Head-Gordon                                           
+*  XC_MGGA_X_MVS                -  **257**   MVS exchange of Sun, Perdew, and Ruzsinszky                            
+*  XC_MGGA_X_MN15_L             -  **260**   MN15-L exhange functional from Minnesota                               
+*  XC_MGGA_C_MN15_L             -  **261**   MN15-L correlation functional from Minnesota                           
+*  XC_MGGA_X_SCAN               -  **263**   SCAN exchange of Sun, Ruzsinszky, and Perdew                           
+*  XC_MGGA_C_SCAN               -  **267**   SCAN correlation                                                       
+*  XC_MGGA_C_MN15               -  **269**   MN15 correlation functional from Minnesota                             
+*  XC_MGGA_X_B00                -  **284**   Becke 2000                                                             
+*  XC_MGGA_XC_HLE17             -  **288**   high local exchange 2017                                               
+*  XC_MGGA_C_SCAN_RVV10         -  **292**   SCAN correlation + rVV10 correlation                                   
+*  XC_MGGA_X_REVM06_L           -  **293**   revised M06-L exchange functional from Minnesota                       
+*  XC_MGGA_C_REVM06_L           -  **294**   Revised M06-L correlation functional from Minnesota                    
+*  XC_MGGA_X_TM                 -  **540**   Tao and Mo 2016                                                        
+*  XC_MGGA_X_VT84               -  **541**   meta-GGA version of VT{8,4} GGA                                        
+*  XC_MGGA_X_SA_TPSS            -  **542**   TPSS with correct surface asymptotics                                  
+*  XC_MGGA_K_PC07               -  **543**   Perdew and Constantin 2007                                             
+*  XC_MGGA_C_KCIS               -  **562**   Krieger, Chen, Iafrate, and Savin                                      
+*  XC_MGGA_XC_LP90              -  **564**   Lee & Parr, Eq. (56)                                                   
+*  XC_MGGA_C_B88                -  **571**   Meta-GGA correlation by Becke                                          
+*  XC_MGGA_X_GX                 -  **575**   GX functional of Loos                                                  
+*  XC_MGGA_X_PBE_GX             -  **576**   PBE-GX functional of Loos    
 
 ### HYB MGGA family                                          
-*  XC_HYB_MGGA_X_DLDF           -   36   Dispersionless Density Functional                                      
-*  XC_HYB_MGGA_X_MS2H           -  224   MS2 hybrid exchange of Sun, et al                                      
-*  XC_HYB_MGGA_X_MN12_SX        -  248   MN12-SX hybrid exchange functional from Minnesota                      
-*  XC_HYB_MGGA_X_SCAN0          -  264   SCAN hybrid exchange                                                   
-*  XC_HYB_MGGA_X_MN15           -  268   MN15 hybrid exchange functional from Minnesota                         
-*  XC_HYB_MGGA_X_BMK            -  279   Boese-Martin for kinetics                                              
-*  XC_HYB_MGGA_X_TAU_HCTH       -  282   Hybrid version of tau-HCTH                                             
-*  XC_HYB_MGGA_X_M08_HX         -  295   M08-HX exchange functional from Minnesota                              
-*  XC_HYB_MGGA_X_M08_SO         -  296   M08-SO exchange functional from Minnesota                              
-*  XC_HYB_MGGA_X_M11            -  297   M11 hybrid exchange functional from Minnesota                          
-*  XC_HYB_MGGA_X_M05             - 438   M05 hybrid exchange functional from Minnesota                          
-*  XC_HYB_MGGA_X_M05_2X         -  439   M05-2X hybrid exchange functional from Minnesota                       
-*  XC_HYB_MGGA_XC_B88B95        -  440   Mixture of B88 with BC95 (B1B95)                                       
-*  XC_HYB_MGGA_XC_B86B95        -  441   Mixture of B86 with BC95                                               
-*  XC_HYB_MGGA_XC_PW86B95      -   442   Mixture of PW86 with BC95                                              
-*  XC_HYB_MGGA_XC_BB1K         -   443   Mixture of B88 with BC95 from Zhao and Truhlar                         
-*  XC_HYB_MGGA_X_M06_HF        -   444   M06-HF hybrid exchange functional from Minnesota                       
-*  XC_HYB_MGGA_XC_MPW1B95      -   445   Mixture of mPW91 with BC95 from Zhao and Truhlar                       
-*  XC_HYB_MGGA_XC_MPWB1K       -   446   Mixture of mPW91 with BC95 for kinetics                                
-*  XC_HYB_MGGA_XC_X1B95        -   447   Mixture of X with BC95                                                 
-*  XC_HYB_MGGA_XC_XB1K         -   448   Mixture of X with BC95 for kinetics                                    
-*  XC_HYB_MGGA_X_M06           -   449   M06 hybrid exchange functional from Minnesota                          
-*  XC_HYB_MGGA_X_M06_2X        -   450   M06-2X hybrid exchange functional from Minnesota                       
-*  XC_HYB_MGGA_XC_PW6B95       -   451   Mixture of PW91 with BC95 from Zhao and Truhlar                        
-*  XC_HYB_MGGA_XC_PWB6K        -   452   Mixture of PW91 with BC95 from Zhao and Truhlar for kinetics           
-*  XC_HYB_MGGA_XC_TPSSH        -   457   TPSS hybrid                                                            
-*  XC_HYB_MGGA_XC_REVTPSSH     -   458   revTPSS hybrid                                                         
-*  XC_HYB_MGGA_X_MVSH          - 474   MVSh hybrid                                                            
-*  XC_HYB_MGGA_XC_WB97M_V      -   531   Mardirossian and Head-Gordon                                           
-*  XC_HYB_MGGA_XC_B0KCIS       -   563   Hybrid based on KCIS                                                   
-*  XC_HYB_MGGA_XC_MPW1KCIS     -   566   Modified Perdew-Wang + KCIS hybrid                                     
-*  XC_HYB_MGGA_XC_MPWKCIS1K    -   567   Modified Perdew-Wang + KCIS hybrid with more exact exchange            
-*  XC_HYB_MGGA_XC_PBE1KCIS     -   568   Perdew-Burke-Ernzerhof + KCIS hybrid                                   
-*  XC_HYB_MGGA_XC_TPSS1KCIS    -   569   TPSS hybrid with KCIS correlation     
+*  XC_HYB_MGGA_X_DLDF           -   **36**   Dispersionless Density Functional                                      
+*  XC_HYB_MGGA_X_MS2H           -  **224**   MS2 hybrid exchange of Sun, et al                                      
+*  XC_HYB_MGGA_X_MN12_SX        -  **248**   MN12-SX hybrid exchange functional from Minnesota                      
+*  XC_HYB_MGGA_X_SCAN0          -  **264**   SCAN hybrid exchange                                                   
+*  XC_HYB_MGGA_X_MN15           -  **268**   MN15 hybrid exchange functional from Minnesota                         
+*  XC_HYB_MGGA_X_BMK            -  **279**   Boese-Martin for kinetics                                              
+*  XC_HYB_MGGA_X_TAU_HCTH       -  **282**   Hybrid version of tau-HCTH                                             
+*  XC_HYB_MGGA_X_M08_HX         -  **295**   M08-HX exchange functional from Minnesota                              
+*  XC_HYB_MGGA_X_M08_SO         -  **296**   M08-SO exchange functional from Minnesota                              
+*  XC_HYB_MGGA_X_M11            -  **297**   M11 hybrid exchange functional from Minnesota                          
+*  XC_HYB_MGGA_X_M05             - **438**   M05 hybrid exchange functional from Minnesota                          
+*  XC_HYB_MGGA_X_M05_2X         -  **439**   M05-2X hybrid exchange functional from Minnesota                       
+*  XC_HYB_MGGA_XC_B88B95        -  **440**   Mixture of B88 with BC95 (B1B95)                                       
+*  XC_HYB_MGGA_XC_B86B95        -  **441**   Mixture of B86 with BC95                                               
+*  XC_HYB_MGGA_XC_PW86B95      -   **442**   Mixture of PW86 with BC95                                              
+*  XC_HYB_MGGA_XC_BB1K         -   **443**   Mixture of B88 with BC95 from Zhao and Truhlar                         
+*  XC_HYB_MGGA_X_M06_HF        -   **444**   M06-HF hybrid exchange functional from Minnesota                       
+*  XC_HYB_MGGA_XC_MPW1B95      -   **445**   Mixture of mPW91 with BC95 from Zhao and Truhlar                       
+*  XC_HYB_MGGA_XC_MPWB1K       -   **446**   Mixture of mPW91 with BC95 for kinetics                                
+*  XC_HYB_MGGA_XC_X1B95        -   **447**   Mixture of X with BC95                                                 
+*  XC_HYB_MGGA_XC_XB1K         -   **448**   Mixture of X with BC95 for kinetics                                    
+*  XC_HYB_MGGA_X_M06           -   **449**   M06 hybrid exchange functional from Minnesota                          
+*  XC_HYB_MGGA_X_M06_2X        -   **450**   M06-2X hybrid exchange functional from Minnesota                       
+*  XC_HYB_MGGA_XC_PW6B95       -   **451**   Mixture of PW91 with BC95 from Zhao and Truhlar                        
+*  XC_HYB_MGGA_XC_PWB6K        -   **452**   Mixture of PW91 with BC95 from Zhao and Truhlar for kinetics           
+*  XC_HYB_MGGA_XC_TPSSH        -   **457**   TPSS hybrid                                                            
+*  XC_HYB_MGGA_XC_REVTPSSH     -   **458**   revTPSS hybrid                                                         
+*  XC_HYB_MGGA_X_MVSH          -   **474**   MVSh hybrid                                                            
+*  XC_HYB_MGGA_XC_WB97M_V      -   **531**   Mardirossian and Head-Gordon                                           
+*  XC_HYB_MGGA_XC_B0KCIS       -   **563**   Hybrid based on KCIS                                                   
+*  XC_HYB_MGGA_XC_MPW1KCIS     -   **566**   Modified Perdew-Wang + KCIS hybrid                                     
+*  XC_HYB_MGGA_XC_MPWKCIS1K    -   **567**   Modified Perdew-Wang + KCIS hybrid with more exact exchange            
+*  XC_HYB_MGGA_XC_PBE1KCIS     -   **568**   Perdew-Burke-Ernzerhof + KCIS hybrid                                   
+*  XC_HYB_MGGA_XC_TPSS1KCIS    -   **569**   TPSS hybrid with KCIS correlation     
