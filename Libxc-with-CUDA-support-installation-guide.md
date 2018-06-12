@@ -1,6 +1,6 @@
 ## Instalation guide
 
-The purpose of this document is to provide a guide to successfully install the version of the Libxc library wich has support for CUDA devices.
+The purpose of this document is to provide a guide to successfully install the version of the Libxc library wich has support for CUDA devices. Once the install is complete, you can then compile Lio with Libxc support.
 
 1. Clone the library from gitlab (you'll need to have an account).
 ```
