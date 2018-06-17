@@ -1,6 +1,6 @@
 In this section we'll explain how to modify the source code of Lio to use the Libxc functionalities.
 
-## Clase LibxcProxy.h
+## Class LibxcProxy.h
 In `g2g/libxc` you'll find the class LibxcProxy.h, the objective of this class is to provide a simple interface to perform the communication between Lio and Libxc. The idea is that all the calls to Libxc go through this class.
 
 The component (or class) that carries out the communication between Lio and Libxc is called _LibxcProxy_, and through him we will make the calls to the Libxc's functionals. The _LibxcProxy_ component supports the use of templates to be compatible with any scalar data type of the C language (`floats`,` double`).
