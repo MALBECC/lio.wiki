@@ -2,6 +2,12 @@
 
 The purpose of this document is to provide a guide to successfully install the version of the Libxc library wich has support for CUDA devices. Once the install is complete, you can then compile Lio with Libxc support.
 
+### Requirements
+1. Cuda Toolkit v8.0 or above [download page](https://developer.nvidia.com/cuda-downloads).
+2. CMake v9.0 or above [download page](https://cmake.org/download/).
+
+### Libxc installation
+
 1. Clone the library from gitlab (you'll need to have an account).
 ```
 git clone git@gitlab.com:eduarditoperez/libxc.git
