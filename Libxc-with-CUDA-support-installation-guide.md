@@ -4,7 +4,7 @@ The purpose of this document is to provide a guide to successfully install the v
 
 ### Requirements
 1. Cuda Toolkit v8.0 or above [download page](https://developer.nvidia.com/cuda-downloads).
-2. CMake v9.0 or above [download page](https://cmake.org/download/).
+2. CMake v3.9.0 or above [download page](https://cmake.org/download/).
 
 ### Libxc installation
 
