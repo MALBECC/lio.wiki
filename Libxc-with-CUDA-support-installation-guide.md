@@ -40,3 +40,11 @@ work_mgga_c test:  0
 work_mgga_x test:  0
 ```
 The `0` after each test means that the test is ok.
+
+### Compile Lio with Libxc
+Once Libxc is successfuly installed, you can compile Lio with Libxc support. Here are all the possible compilations modes for Lio with Libxc,
+* make cuda=0 cpu=1 libxc=0 - Lio cpu version without Libxc.
+* make cuda=0 cpu=1 libxc=1 - Lio cpu version with Libxc cpu version.
+* make cuda=1 cpu=0 libxc=0 - Lio gpu version without Libxc.
+* make cuda=1 cpu=0 libxc=1 - Lio gpu version with Libxc cpu version.
+* make cuda=1 cpu=0 libxc=2 - Lio gpu version with Libxc gpu version.
