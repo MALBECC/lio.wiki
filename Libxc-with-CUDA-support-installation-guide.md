@@ -29,8 +29,11 @@ cd objdir
 ```
 make
 ```
-6. Install the `libxc_cuda.so` in you libraries folder.
-7. To run the test, go to the `unit-test` folder located in `libxc/testsuite/unit_test` and run the command `make`. After the script has finished you should see the test results.
+6. Copy the `xc_version.h` file located in `objdir` to the parent folder. This file is generated as the result of the step 5 and is needed to run the test.
+
+7. Install the `libxc_cuda.so` in you libraries folder.
+
+8. To run the test, go to the `unit-test` folder located in `libxc/testsuite/unit_test` and run the command `make`. After the script has finished you should see the test results.
 ```
 Running gpu test...
 work_gga_c test:  0
