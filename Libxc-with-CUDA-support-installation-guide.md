@@ -33,7 +33,13 @@ make
 
 7. Install the `libxc_cuda.so` in you libraries folder.
 
-8. To run the test, go to the `unit-test` folder located in `libxc/testsuite/unit_test` and run the command `make`. After the script has finished you should see the test results.
+8. Create and export two environment variables in LD_LIBRARY_PATH,
+```
+LIBXC_LIBS=points to the path where the libxc libaries where installed in the file system.
+LIBXC_INCLUDES=points to the path where the libxc include files where installed in the file system.
+```
+
+9. To run the test, go to the `unit-test` folder located in `libxc/testsuite/unit_test` and run the command `make`. After the script has finished you should see the test results.
 ```
 Running gpu test...
 work_gga_c test:  0
