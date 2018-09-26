@@ -21,6 +21,17 @@ You can check the exact link to use as source by going to the page of your fork 
 
 ## Working flow
 
+It's advisable that any modification you wish to make on the code should be through a separate branch. So first you need to create that branch from the source branch you wish to use as starting point (usually develop):
+
+    $ git checkout develop
+    $ git checkout -b [work_branch]
+    $ git branch -vv
+    develop          ae24a00 [origin/develop] Description of last commit in develop.
+    master           ae12c12 [origin/master] Description of last commit in master.
+    [work_branch]    ab04b15 Description of last commit in develop.
+
+
+
 ## Collaborative aspects
 
 ### INDEX
