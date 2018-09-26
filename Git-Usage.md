@@ -21,16 +21,20 @@ You can check the exact link to use as source by going to the page of your fork 
 
 ## Working flow
 
-It's advisable that any modification you wish to make on the code should be through a separate branch. So first you need to create that branch from the source branch you wish to use as starting point (usually develop):
+It's advisable that any modification you wish to make on the code should be through a separate branch. So first you need to create that branch from the source branch you wish to use as starting point (usually `develop`):
 
     $ git checkout develop
     $ git checkout -b [work_branch]
     $ git branch -vv
-    develop          ae24a00 [origin/develop] Description of last commit in develop.
-    master           ae12c12 [origin/master] Description of last commit in master.
-    [work_branch]    ab04b15 Description of last commit in develop.
+    develop          ae24a00  [origin/develop] Description of last commit in develop.
+    master           ae12c12  [origin/master] Description of last commit in master.
+    [work_branch]    ab04b15  Description of last commit in develop.
 
+You may notice that the `develop` and `master` branches are linked to the branches that exist in your git repository, but your new branch is not (in particular, because there is no `work_branch` only exists in your local repository). To create that branch in your git repository and link it to your local one, run:
 
+    $ git push -u origin [work_branch]
+
+You are now ready to start working in your branch. You will make modification to the code and then 
 
 ## Collaborative aspects
 
