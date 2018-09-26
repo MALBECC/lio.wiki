@@ -6,7 +6,7 @@
 ## Developer Guidelines
 * [General Overview](https://github.com/MALBECC/lio/wiki/General-Overview)
 * [Code Structure](https://github.com/MALBECC/lio/wiki/Code-Structure)
-* [Code Guidelines](https://github.com/MALBECC/lio/wiki/Coding-Guidelines)
+* [Code Guidelines](https://github.com/MALBECC/lio/wiki/Code-Guidelines)
 * [Workflow](https://github.com/MALBECC/lio/wiki/Development-Workflow)
 * [Releases and Hotfixes](https://github.com/MALBECC/lio/wiki/Fixing-Bugs)
 * [Git Usage](https://github.com/MALBECC/lio/wiki/Git-Usage)
