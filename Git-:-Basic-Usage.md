@@ -35,7 +35,9 @@ You may notice that the `develop` and `master` branches are linked to the branch
 
     $ git push -u origin [work_branch]
 
-You are now ready to start working in your branch. You will now make modifications on your copy of the code. You can check files you changed with `git status`. You will add all modified files that your wish to keep running `git add [file_name]`, and once you have a status you wish to keep, you can run `git commit` to save them. You will be asked to provide a description for the commit.
+You are now ready to start working in your branch.
+
+You can now start making modifications on your copy of the code. You can check files you changed with `git status`. You can add all modified files that your wish to keep running `git add [file_name]`, and once you have a status you wish to keep, you can run `git commit` to save them (you will be asked to provide a description for the commit). Try not to make trivial commits or gigantic ones; use them to save significant modifications. For more detailed on how to work with git, you can check the other sections we have here.
 
 ### Updating your branch
 
