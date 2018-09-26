@@ -2,6 +2,7 @@
 
 ## General Information
 * [Code Compilation](https://github.com/MALBECC/lio/wiki/Code-Compilation)
+* [Libxc]()
 
 ## Developer Guidelines
 * [General Overview](https://github.com/MALBECC/lio/wiki/General-Overview)
