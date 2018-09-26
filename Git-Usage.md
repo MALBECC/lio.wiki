@@ -2,9 +2,9 @@ This section will briefly describe the most important tools that the git softwar
 
 * [Repository setup](https://github.com/MALBECC/lio/wiki/Git-Usage#repository-setup)
 * [Branch setup](https://github.com/MALBECC/lio/wiki/Git-Usage#branch-setup)
-* [Working flow](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
-* [Updating your branch](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
-* [Sending your work](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
+* [Working flow](https://github.com/MALBECC/lio/wiki/Git-Usage#working-flow)
+* [Updating your branch](https://github.com/MALBECC/lio/wiki/Git-Usage#updating-your-branch)
+* [Sending your work](https://github.com/MALBECC/lio/wiki/Git-Usage#sending-your-work)
 
 ### Repository setup
 
