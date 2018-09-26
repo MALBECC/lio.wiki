@@ -1,5 +1,24 @@
 This section will briefly describe the most important tools that the git software provide to developers and how we recommend using them.
 
+* [Initial Setup](https://github.com/nanolebrero/lio/wiki/Git-Usage#avoid-asking-username-https-connection)
+* [Working ](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
+* [Incorporating Changes](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
+
+## Initial Setup
+
+You will first need to create your own fork (a repository hosted on github) of the code by clicking in the "Fork" button that appears in the upper right corner of the screen. Then you need to clone that repository in your working machine by running:
+
+    $ git clone https://github.com/[your_username]/lio.git [workdir_name]
+
+You can check the exact link to use as source by going to the page of your fork and clicking in the green button that says "Clone or Download". Then, you should set up a remote that points to the original distribution: enter the working directory you just created and run:
+
+    $ git remote add upstream https://github.com/MALBECC/lio.git
+    $ git remote -vv
+    origin      https://github.com/[your_username]/lio.git (fetch)
+    origin      https://github.com/[your_username]/lio.git (push)
+    upstream    https://github.com/MALBECC/lio.git (fetch)
+    upstream    https://github.com/MALBECC/lio.git (push)
+
 
 
 ### INDEX
