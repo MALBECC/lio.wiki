@@ -3,6 +3,9 @@
 * [Avoid asking username](https://github.com/nanolebrero/lio/wiki/Git-Usage#avoid-asking-username-https-connection)
 * [Overwrite branches](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
+## Section 0
+([Back to top]())
+
 ### Avoid asking username (HTTPS connection)
 
 As a default, git will always ask for your username and password if you have your connection set up for an HTTPS connection. [Storing your credential](https://git-scm.com/book/es/v2/Git-Tools-Credential-Storage) is usually not a safe practice, but storing your username should not be so terrible and reduces in half the hassle in your pushes. 
