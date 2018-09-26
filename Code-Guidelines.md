@@ -23,6 +23,9 @@ _"When a project reaches the point at which no one completely understands the im
 * Try to consistently use `snake_case` rather than `CamelCase`.
 * Try to use all lower case for variables (`number = number_matrix(ii,jj)`), all upper case for constants (`circle_perim = CONST_PI * circle_diam`), and consider using verb capitalization for procedures (`number = Sum_integers(ii,jj)`; may be relevant to diferentiate it from an array).
 
+### Unit Tests
+* [Fortran Framework Reference](https://sourceforge.net/projects/fortranxunit/) and [blogpost](https://www.software.ac.uk/blog/2016-09-28-look-fortran-unit-test-frameworks) about it. And [another one](http://jblevins.org/log/funit)
+
 # Fortran Code
 
 * **Use the `implicit none` statement in all program units:** main programs, loose subroutines and module scope. Procedures inside modules will automatically inherit it (exception: procedure specifications defined within interface blocks).
