@@ -42,6 +42,21 @@ You are now ready to start working in your branch.
 
 ### Updating your branch
 
+As you are working on your contributions, others will be doing so as well. When they incorporate their changes in the official fork, you will need to update your own copy. First you need to get the last up to date version of `develop`. You can also update the develop copy in your remote fork as well.
+
+    $ git checkout develop
+    $ git pull --ff-only upstream develop
+    $ git push origin develop
+
+Now you will need to rebase your work over the updated `develop`. For this, you will run:
+
+    $ git checkout [work_branch]
+    $ git rebase develop
+
+You may need to resolve some conflicts as git tries to apply your modifications over the updated base branch. Once you do, you should update the copy of your branch that exists on your github fork, but since you just basically "re-wrote"  all your work, you will need to force the changes. Always do forced operations with caution.
+
+    $ git push -f origin [work_branch]
+
 ### Sending your work
 
 ### INDEX
