@@ -11,4 +11,3 @@
 * [Releases and Hotfixes](https://github.com/MALBECC/lio/wiki/Fixing-Bugs)
 * [Git : Basic Usage](https://github.com/MALBECC/lio/wiki/Git-:-Basic-Usage)
 * [Git : Advanced Topics](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics)
-* [Managing Repositories](https://github.com/MALBECC/lio/wiki/Managing-Repositories)
