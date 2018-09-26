@@ -22,6 +22,8 @@ Developers will always need an account for pushing content, and when using this 
 ***
 ### Compiling LIO
 
+About [Linking](https://serverfault.com/questions/279068/cant-find-so-in-the-same-directory-as-the-executable)
+
 ***
 ### Compiling AMBER with LIO
 
