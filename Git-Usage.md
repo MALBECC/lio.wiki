@@ -6,11 +6,11 @@ This section will briefly describe the most important tools that the git softwar
 
 ## Initial Setup
 
-You will first need to create your own fork (a repository hosted on github) of the code by clicking in the "Fork" button that appears in the upper right corner of the screen. Then you need to clone that repository in your working machine by running:
+You will first need to create your own fork (a repository hosted on github) of the code by clicking in the "Fork" button that appears in the upper right corner of the screen. Then you need to **clone that repository** in your working machine by running:
 
     $ git clone https://github.com/[your_username]/lio.git [workdir_name]
 
-You can check the exact link to use as source by going to the page of your fork and clicking in the green button that says "Clone or Download". Then, you should set up a remote that points to the original distribution. Enter the working directory you just created and run:
+You can check the exact link to use as source by going to the page of your fork and clicking in the green button that says "Clone or Download". Then, you should **set up a remote** that points to the original distribution. Enter the working directory you just created and run:
 
     $ git remote add upstream https://github.com/MALBECC/lio.git
     $ git remote -vv
@@ -19,7 +19,7 @@ You can check the exact link to use as source by going to the page of your fork 
     upstream    https://github.com/MALBECC/lio.git (fetch)
     upstream    https://github.com/MALBECC/lio.git (push)
 
-It's advisable that any modification you wish to make on the code should be through a separate branch. So first you need to create that branch from the source branch you wish to use as starting point (usually `develop`):
+It's advisable that any modification you wish to make on the code should be through a separate branch. So first you need to **create that local branch** from the source branch you wish to use as starting point (usually `develop`):
 
     $ git checkout develop
     $ git checkout -b [work_branch]
@@ -28,7 +28,7 @@ It's advisable that any modification you wish to make on the code should be thro
     master           ae12c12  [origin/master] Description of last commit in master.
     [work_branch]    ab04b15  Description of last commit in develop.
 
-You may notice that the `develop` and `master` branches are linked to the branches that exist in your git repository, but your new branch is not (in particular, because there is no `work_branch` only exists in your local repository). To create that branch in your git repository and link it to your local one, run:
+You may notice that the `develop` and `master` branches are linked to the branches that exist in your git repository, but your new branch is not (in particular, because there is no `work_branch` only exists in your local repository). To **create that remote branch** in your git repository and link it to your local one, run:
 
     $ git push -u origin [work_branch]
 
