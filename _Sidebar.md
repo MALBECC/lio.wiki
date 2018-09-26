@@ -1,5 +1,7 @@
 ## [Home](https://github.com/MALBECC/lio/wiki)
 
+## User Information
+
 ## Developer Guidelines
 * [General Overview](https://github.com/MALBECC/lio/wiki/General-Overview)
 * [Code Overview: g2g](https://github.com/MALBECC/lio/wiki/Code-Overview:-g2g)
