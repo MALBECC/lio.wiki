@@ -1,6 +1,7 @@
 ## [Home](https://github.com/MALBECC/lio/wiki)
 
-## User Information
+## General Information
+* [Code Compilation](https://github.com/MALBECC/lio/wiki/Code-Compilation)
 
 ## Developer Guidelines
 * [General Overview](https://github.com/MALBECC/lio/wiki/General-Overview)
@@ -12,6 +13,3 @@
 * [Git Usage](https://github.com/MALBECC/lio/wiki/Git-Usage)
 * [Managing Commits](https://github.com/MALBECC/lio/wiki/Managing-Commits)
 * [Managing Repositories](https://github.com/MALBECC/lio/wiki/Managing-Repositories)
-
-## General Information
-* [Code Compilation](https://github.com/MALBECC/lio/wiki/Code-Compilation)
