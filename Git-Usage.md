@@ -1,11 +1,11 @@
 This section will briefly describe the most important tools that the git software provide to developers and how we recommend using them.
 
 * [Repository Setup](https://github.com/MALBECC/lio/wiki/Git-Usage#repository-setup)
-* [Branch Setup](https://github.com/nanolebrero/lio/wiki/Git-Usage#avoid-asking-username-https-connection)
+* [Branch Setup](https://github.com/MALBECC/lio/wiki/Git-Usage#branch-setup)
 * [Working flow](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 * [Collaborative aspects](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
-## Repository Setup
+### Repository Setup
 
 You will first need to create your own fork (a repository hosted on github) of the code by clicking in the "Fork" button that appears in the upper right corner of the screen. Then you need to **clone that repository** in your working machine by running:
 
@@ -20,7 +20,7 @@ You can check the exact link to use as source by going to the page of your fork 
     upstream    https://github.com/MALBECC/lio.git (fetch)
     upstream    https://github.com/MALBECC/lio.git (push)
 
-## Branch Setup
+### Branch Setup
 
 It's advisable that any modification you wish to make on the code should be through a separate branch. So first you need to **create that local branch** from the source branch you wish to use as starting point (usually `develop`):
 
