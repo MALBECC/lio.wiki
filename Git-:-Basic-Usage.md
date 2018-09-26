@@ -2,7 +2,6 @@ This section will briefly describe the most important tools that the git softwar
 
 * [Repository setup](https://github.com/MALBECC/lio/wiki/Git-Usage#repository-setup)
 * [Branch setup](https://github.com/MALBECC/lio/wiki/Git-Usage#branch-setup)
-* [Working flow](https://github.com/MALBECC/lio/wiki/Git-Usage#working-flow)
 * [Updating your branch](https://github.com/MALBECC/lio/wiki/Git-Usage#updating-your-branch)
 * [Sending your work](https://github.com/MALBECC/lio/wiki/Git-Usage#sending-your-work)
 
@@ -36,9 +35,7 @@ You may notice that the `develop` and `master` branches are linked to the branch
 
     $ git push -u origin [work_branch]
 
-You are now ready to start working in your branch.
-
-### Working flow
+You are now ready to start working in your branch. You will now make modifications on your copy of the code. You can check files you changed with `git status`. You will add all modified files that your wish to keep running `git add [file_name]`, and once you have a status you wish to keep, you can run `git commit` to save them. You will be asked to provide a description for the commit.
 
 ### Updating your branch
 
