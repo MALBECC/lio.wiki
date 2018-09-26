@@ -44,3 +44,5 @@ git merge --no-ff release-v2.1
 ## Fixing master
 
 If there is some urgent change that needs to be done to master, a new branch must be created from it.
+
+* [Mastering Issues](https://guides.github.com/features/issues/)
