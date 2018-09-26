@@ -36,7 +36,7 @@ You can now start making modifications on your copy of the code. You can check f
 
 ### Updating changes
 
-As you are working on your contributions, others will be doing so as well. When they incorporate their changes in the official fork, you will need to update your own copy. First you need to get the last up to date version of `develop`. You can also update the develop copy in your remote fork as well.
+As you are working on your contributions, others will be doing so as well. When they incorporate their changes in the official fork, you will need to update your own copy. First you need to get the last up to date version of `develop`. You can also update the `develop` copy in your remote fork as well.
 
     $ git checkout develop
     $ git pull --ff-only upstream develop
