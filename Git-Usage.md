@@ -1,3 +1,7 @@
+This section will briefly describe the most important tools that the git software provide to developers and how we recommend using them.
+
+
+
 ### INDEX
 * [Avoid asking username](https://github.com/nanolebrero/lio/wiki/Git-Usage#avoid-asking-username-https-connection)
 * [Overwrite branches](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
