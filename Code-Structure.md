@@ -1,4 +1,14 @@
-The library g2g consists of code written in C++ and CUDA.
+The library liblio-g2g consists of the following external services:
+
+External subroutines:
+* SCF_in
+* SCF_gro
+* SCF_hyb
+* ehren_in
+* init_lio_amber
+* init_lio_gromacs
+
+The library uses another internal library called g2g, which consists of code written in C++ and CUDA and has the following external services:
 
 ### Timer Subroutines
 * g2g_timer_start
