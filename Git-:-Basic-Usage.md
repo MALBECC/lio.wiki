@@ -1,4 +1,4 @@
-This section will briefly describe the most important tools that the git software provide to developers and how we recommend using them. For further tools and customizations, check the other sections dedicated to the usage of git.
+This section will briefly describe the most important tools that the git software provide to developers and how we recommend using them. For further tools and customizations, check the sidebar for other sections dedicated to the usage of git.
 
 ### Repository setup
 
