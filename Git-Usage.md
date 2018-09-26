@@ -19,8 +19,6 @@ You can check the exact link to use as source by going to the page of your fork 
     upstream    https://github.com/MALBECC/lio.git (fetch)
     upstream    https://github.com/MALBECC/lio.git (push)
 
-## Working flow
-
 It's advisable that any modification you wish to make on the code should be through a separate branch. So first you need to create that branch from the source branch you wish to use as starting point (usually `develop`):
 
     $ git checkout develop
@@ -34,7 +32,9 @@ You may notice that the `develop` and `master` branches are linked to the branch
 
     $ git push -u origin [work_branch]
 
-You are now ready to start working in your branch. You will make modification to the code and then 
+You are now ready to start working in your branch.
+
+## Working flow
 
 ## Collaborative aspects
 
