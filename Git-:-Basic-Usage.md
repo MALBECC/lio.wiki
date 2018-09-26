@@ -1,8 +1,4 @@
-This section will briefly describe the most important tools that the git software provide to developers and how we recommend using them.
-
-* [Repository setup](https://github.com/MALBECC/lio/wiki/Git-Usage#repository-setup)
-* [Branch setup](https://github.com/MALBECC/lio/wiki/Git-Usage#branch-setup)
-* [Updating changes](https://github.com/MALBECC/lio/wiki/Git-Usage#updating-changes)
+This section will briefly describe the most important tools that the git software provide to developers and how we recommend using them. For further tools and customizations, check the other sections dedicated to the usage of git.
 
 ### Repository setup
 
