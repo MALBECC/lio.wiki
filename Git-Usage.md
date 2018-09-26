@@ -1,8 +1,8 @@
 This section will briefly describe the most important tools that the git software provide to developers and how we recommend using them.
 
 * [Initial Setup](https://github.com/nanolebrero/lio/wiki/Git-Usage#avoid-asking-username-https-connection)
-* [Working ](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
-* [Incorporating Changes](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
+* [Working flow](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
+* [Collaborative aspects](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
 ## Initial Setup
 
