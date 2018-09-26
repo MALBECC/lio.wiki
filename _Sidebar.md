@@ -9,6 +9,6 @@
 * [Code Guidelines](https://github.com/MALBECC/lio/wiki/Code-Guidelines)
 * [Workflow](https://github.com/MALBECC/lio/wiki/Development-Workflow)
 * [Releases and Hotfixes](https://github.com/MALBECC/lio/wiki/Fixing-Bugs)
-* [Basic Git Usage](https://github.com/MALBECC/lio/wiki/Basic-git-usage)
+* [Basic Git Usage](https://github.com/MALBECC/lio/wiki/Basic-Git-Usage)
 * [Managing Commits](https://github.com/MALBECC/lio/wiki/Managing-Commits)
 * [Managing Repositories](https://github.com/MALBECC/lio/wiki/Managing-Repositories)
