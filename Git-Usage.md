@@ -19,7 +19,9 @@ You can check the exact link to use as source by going to the page of your fork 
     upstream    https://github.com/MALBECC/lio.git (fetch)
     upstream    https://github.com/MALBECC/lio.git (push)
 
+## Working flow
 
+## Collaborative aspects
 
 ### INDEX
 * [Avoid asking username](https://github.com/nanolebrero/lio/wiki/Git-Usage#avoid-asking-username-https-connection)
