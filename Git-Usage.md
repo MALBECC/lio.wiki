@@ -10,7 +10,7 @@ You will first need to create your own fork (a repository hosted on github) of t
 
     $ git clone https://github.com/[your_username]/lio.git [workdir_name]
 
-You can check the exact link to use as source by going to the page of your fork and clicking in the green button that says "Clone or Download". Then, you should set up a remote that points to the original distribution: enter the working directory you just created and run:
+You can check the exact link to use as source by going to the page of your fork and clicking in the green button that says "Clone or Download". Then, you should set up a remote that points to the original distribution. Enter the working directory you just created and run:
 
     $ git remote add upstream https://github.com/MALBECC/lio.git
     $ git remote -vv
