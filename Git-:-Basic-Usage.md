@@ -2,8 +2,7 @@ This section will briefly describe the most important tools that the git softwar
 
 * [Repository setup](https://github.com/MALBECC/lio/wiki/Git-Usage#repository-setup)
 * [Branch setup](https://github.com/MALBECC/lio/wiki/Git-Usage#branch-setup)
-* [Updating your branch](https://github.com/MALBECC/lio/wiki/Git-Usage#updating-your-branch)
-* [Sending your work](https://github.com/MALBECC/lio/wiki/Git-Usage#sending-your-work)
+* [Updating changes](https://github.com/MALBECC/lio/wiki/Git-Usage#updating-changes)
 
 ### Repository setup
 
@@ -39,7 +38,7 @@ You are now ready to start working in your branch.
 
 You can now start making modifications on your copy of the code. You can check files you changed with `git status`. You can add all modified files that your wish to keep with `git add [file_name]`, and once you have a status you wish to keep, you can run `git commit` to save them (you will be asked to provide a description for the commit). Try not to make trivial commits or gigantic ones; use them to save significant modifications. For more detailed on how to work with git, you can check the other sections we have here.
 
-### Updating your branch
+### Updating changes
 
 As you are working on your contributions, others will be doing so as well. When they incorporate their changes in the official fork, you will need to update your own copy. First you need to get the last up to date version of `develop`. You can also update the develop copy in your remote fork as well.
 
