@@ -4,7 +4,7 @@
 * [Overwrite branches](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
 ## Section 0
-([Back to top]())
+([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
 ### Avoid asking username (HTTPS connection)
 
