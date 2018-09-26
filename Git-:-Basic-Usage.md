@@ -56,4 +56,4 @@ You may need to resolve some conflicts as git tries to apply your modifications 
 
     $ git push -f origin [work_branch]
 
-### Sending your work
+Once you have finished, and as long as your modifications are based on the most up-to-date version of develop, you can request that your changes be incorporated on the official code by performing a pull request from github. Go to your fork, click on the "New Pull Request" button and set up the appropriate repositories/branches. Be aware that once this is open, any modifications you push to the branch in the github repository will be included in the pull request (you might actually be requested to make some changes this way).
