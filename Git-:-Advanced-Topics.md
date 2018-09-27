@@ -1,6 +1,9 @@
 
-### INDEX
-* [Avoid asking username](https://github.com/nanolebrero/lio/wiki/Git-Usage#avoid-asking-username-https-connection)
+## INDEX
+
+### [Section 1: Setups](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#section-1---setups)
+* Avoid asking username (HTTPS connection)
+* Setting up an ssh connection
 * [Overwrite branches](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
 ## Section 1 - Setups
