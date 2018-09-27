@@ -10,6 +10,8 @@
 * Differences in your working copy
 * [Overwrite branches](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
+### [Section 3 - Management Tools]()
+
 ## Section 1 - Setups
 
 ### Avoid asking username (HTTPS connection)
@@ -55,6 +57,14 @@ Your working copy is the your current status, which may have files that are modi
 
 ([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
+## Section 1 - Management tools
+
+## Stashing
+
+[Stashing](https://git-scm.com/book/no-nb/v1/Git-Tools-Stashing) is a useful tool for when you want to save some changes you are currently working on without actually *committing* them to the history. This is useful in a variety of situations: if you need to change branches for a second to check something out, or rebase your current branch without actually commiting your current changes, etc.
+
+Simply running `git stash` will **create a new local stash** into your stack and clean your current directory. To **see all the available stashes**, you can run `git stash list`. To reload a stash in your stack into the current commit, you can use `git stash apply stash@{n}` (where n is the stash number id shown when listing). The commit where you apply the stash needs not be the same in which the stash was created (though if it's not, conflicts might need to be resolved). Note that the stash will not be automatically removed when re-applied, it will be kept at the list unless you manually remove it by using `git stash drop stash@{n}`; keep your stack clean and don't let stashes accumulate!
+
 ### Overwrite branches (**dangerous**)
 
 To overwrite a local branch with the content of a remote branch, checkout that branch and run `git reset --hard <remote>/<branch>`. To overwrite the branch in a remote repository with the current commit, run `git push -f <remote> <branch>`. Be careful with this last one, the history of other people sharing this repository will conflict with the new one, and if they have any local commits after the point of change they will become invalid.
@@ -75,11 +85,6 @@ This is not to say that *commits* are not allowed until the feature is completed
 Adhering to this guideline can be difficult, specially when you need to switch branches and git won't let you if you haven't *commited*, or if you need to save your changes **now** for any reason but you don't really want them to be a *commit* yet. Here are some tools that may help you in that respect; but if it ever comes to it, it is not terrible to do **one** "bad" *commit* once in a while, as long as you keep the good habits.
 
 
-## Stashing
-
-[Stashing](https://git-scm.com/book/no-nb/v1/Git-Tools-Stashing) is a useful tool for when you want to switch branches without *committing* the accumulated changes. Simply running `git stash` will create a new **local** stash into your stack and clean your current directory, allowing you to freely change branches now.
-
-Once you are done and back on the original branch, you can then see all stashes in your stack (and their respective numbers id) by using `git stash list` and then reapply them by using `git stash apply stash@{n}` (where n is the stash number id). Note that the stash will be kept at the list unless you manually remove it by using `git stash drop stash@{n}`; keep your stack clean and don't let stashes accumulate!
 
 
 ## Ammending
