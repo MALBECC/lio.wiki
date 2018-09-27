@@ -1,9 +1,13 @@
 
 ## INDEX
 
-### [Section 1: Setups](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#section-1---setups)
+### [Section 1 - Setups](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#section-1---setups)
 * Avoid asking username (HTTPS connection)
 * Setting up an ssh connection
+
+[Section 2 - Analysis Tools](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#section-2---comparing)
+* Differences between commits
+* Differences in your working copy
 * [Overwrite branches](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
 ## Section 1 - Setups
