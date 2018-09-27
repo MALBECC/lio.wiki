@@ -11,11 +11,11 @@
 
 When comparing two commits, it is usually a good idea to start by just checking which files have been modified. To do this, run the following command (you can substitute the branches name instead of the SHAs):
 
-    $ git diff --name-status [SHA1] [SHA2]
+    $ git diff --name-status [SHA_i] [SHA_f]
 
 You may run `--name-only` instead of `--name-status`, but this last one will give you the extra piece of information of whether the file has been added, modified, or deleted. Once you have this list, you may check the differences file by file by running:
 
-    $ git diff [SHA1] [SHA2] -- [path/to/file.ext]
+    $ git diff [SHA_i] [SHA_f] -- [path/to/file.ext]
 
 ### Avoid asking username (HTTPS connection)
 
