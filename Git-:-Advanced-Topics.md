@@ -7,7 +7,6 @@
 * [Overwrite branches](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
 ## Section 1 - Setups
-([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
 ### Avoid asking username (HTTPS connection)
 
@@ -24,6 +23,9 @@ You can clone repositories using https or ssh (you will need to set up the publi
     
     # using ssh
     git clone git@github.com:MALBECC/lio.git [LOCAL_NAME]
+
+
+([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
 ## Section 2 - Comparing
 ([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
@@ -47,6 +49,8 @@ Your working copy is the your current status, which may have files that are modi
     $ (list of files)
     $ git diff [SHA_0] -- [path/to/file_0.ext]
 
+
+([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
 ### Overwrite branches (**dangerous**)
 
