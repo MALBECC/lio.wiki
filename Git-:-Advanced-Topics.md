@@ -59,11 +59,22 @@ Your working copy is the your current status, which may have files that are modi
 
 ## Section 1 - Management tools
 
-## Stashing
+### Stashing
 
 [Stashing](https://git-scm.com/book/no-nb/v1/Git-Tools-Stashing) is a useful tool for when you want to save some changes you are currently working on without actually *committing* them to the history. This is useful in a variety of situations: if you need to change branches for a second to check something out, or rebase your current branch without actually commiting your current changes, etc.
 
 Simply running `git stash` will **create a new local stash** into your stack and clean your current directory. To **see all the available stashes**, you can run `git stash list`. To reload a stash in your stack into the current commit, you can use `git stash apply stash@{n}` (where n is the stash number id shown when listing). The commit where you apply the stash needs not be the same in which the stash was created (though if it's not, conflicts might need to be resolved). Note that the stash will not be automatically removed when re-applied, it will be kept at the list unless you manually remove it by using `git stash drop stash@{n}`; keep your stack clean and don't let stashes accumulate!
+
+
+### Ammending
+
+What if you have *committed* something and immediately realize there was some minor detail missing? You can then run `git commit --amend` to overwrite your last *commit*.
+
+Please note that when you do this you are in fact overwriting history; this will probably be fine at a local level and with such "recent" history, but **never ever** rewrite a *commit* that has already been pushed to github. This may create all sort of compatibility problems if the other users have already included said commit to their own history and their own work.
+
+If you do, by mistake, amend commit you have just pushed, a simple solution to this is to simply pull from the remote repository, which will overwrite your amend and you will be again in sync. Usually you don't have to worry about rewriting the history in github because git won't allow you to push if that is the case. That is, unless you explicitly force the pull: as a general rule, **never force anything**.
+
+### Squashing
 
 ### Overwrite branches (**dangerous**)
 
@@ -83,21 +94,6 @@ For (almost) every *commit* you do, git will save a snapshot of the code at that
 This is not to say that *commits* are not allowed until the feature is completed and debugged, but it if you are simply debugging a portion of the code, *committing* after each word corrected is probably not a good idea either. A good criteria is that every *commit* should be a useful reference point, distinct from the previous one at least in some sense. Going back to the debug example, it probably could be a good idea to commit after each major advancement in the debug (if you manage to get NaN's from a code that was dumping cores, or later if you get wrong numbers from a code that was returning NaN's, etc.) or after major modifications of the code itself.
 
 Adhering to this guideline can be difficult, specially when you need to switch branches and git won't let you if you haven't *commited*, or if you need to save your changes **now** for any reason but you don't really want them to be a *commit* yet. Here are some tools that may help you in that respect; but if it ever comes to it, it is not terrible to do **one** "bad" *commit* once in a while, as long as you keep the good habits.
-
-
-
-
-## Ammending
-
-What if you have *committed* something and immediately realize there was some minor detail missing? You can then run `git commit --amend` to overwrite your last *commit*.
-
-Please note that when you do this you are in fact overwriting history; this will probably be fine at a local level and with such "recent" history, but **never ever** rewrite a *commit* that has already been pushed to github. This may create all sort of compatibility problems if the other users have already included said commit to their own history and their own work.
-
-If you do, by mistake, amend commit you have just pushed, a simple solution to this is to simply pull from the remote repository, which will overwrite your amend and you will be again in sync. Usually you don't have to worry about rewriting the history in github because git won't allow you to push if that is the case. That is, unless you explicitly force the pull: as a general rule, **never force anything**.
-
-## Squashing
-
-
 
 ## Rebasing
 http://stackoverflow.com/questions/1186535/how-to-modify-a-specified-commit-in-git
