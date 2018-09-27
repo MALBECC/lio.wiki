@@ -22,7 +22,7 @@ When comparing two commits, it is usually a good idea to start by just checking/
     $ git diff --name-status [SHA_i] [SHA_f]
     $ git diff [SHA_i] [SHA_f] -- [path/to/file.ext]
 
-You may run `--name-only` instead of `--name-status`, but this last one will give you the extra piece of information of whether the file has been added, modified, or deleted. You may also use other pointers to the commits others than the SHAs, such as the branch names (if you want to compare the last commits of two branches). Lastly, if you want to compare two different files (maybe because you changed the name but the content should be the same), you can run:
+You may run `--name-only` instead of `--name-status`, but this last one will give you the extra piece of information of whether the file has been added, modified, or deleted. You may also use other pointers to the commits others than the SHAs, such as the branch names (if you want to compare the last commits of two branches). Lastly, if you want to compare **two different files** (maybe because you changed the name but the content should be the same), you can run:
 
     $ git diff [SHA_i]:[path/to/file_i.ext] [SHA_f]:[path/to/file_f.ext]
 
@@ -30,23 +30,9 @@ You may run `--name-only` instead of `--name-status`, but this last one will giv
 
 Your working copy is the your current status, which may have files that are modified but not yet commited. If you want to see the differences between that and the files in another branch, you can use the following commands:
 
-    $ git diff --name-status [branch_1]
+    $ git diff --name-status [SHA_0]
     $ (list of files)
-    $ git diff [branch_1] -- [path/to/file]
-
-If you want to compare with a previous commit of the branch you are in, you can do this with the same commands, but replacing "branch_n" with the SHA1s:
-
-    $ git diff --name-status [commit_n]
-    $ (list of files)
-    $ git diff [commit_n] -- [path/to/file]
-
-For reference, a general way of using the tool is:
-
-    $ git diff [--options] <commit> <commit> [--] [<path>...]
-
-You can use "--name-status" in the place for "--options" (and path is where the path to the file goes). Lastly, if you wish to compare two different files in two different commits, you can use the following:
-
-    $ git diff <revision_1>:<file_1> <revision_2>:<file_2>
+    $ git diff [SHA_0] -- [path/to/file_0.ext]
 
 
 ### Overwrite branches (**dangerous**)
