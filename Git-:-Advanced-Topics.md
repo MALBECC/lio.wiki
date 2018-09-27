@@ -28,7 +28,6 @@ You can clone repositories using https or ssh (you will need to set up the publi
 ([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
 ## Section 2 - Comparing
-([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
 ### Differences between commits
 
