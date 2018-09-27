@@ -6,6 +6,12 @@
 ## Section 1 - Setups
 ([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
+### Avoid asking username (HTTPS connection)
+
+As a default, git will always ask for your username and password if you have your connection set up for an HTTPS connection. [Storing your credential](https://git-scm.com/book/es/v2/Git-Tools-Credential-Storage) is usually not a safe practice, but storing your username should not be so terrible and reduces in half the hassle in your pushes. 
+
+Check the `.git/config` file and add your username in the "url" section of the desired remote. For example, it should read something like `url = https://username@repository-url.com`.
+
 ## Section 2 - Comparing
 ([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
@@ -16,12 +22,6 @@ When comparing two commits, it is usually a good idea to start by just checking 
 You may run `--name-only` instead of `--name-status`, but this last one will give you the extra piece of information of whether the file has been added, modified, or deleted. Once you have this list, you may check the differences file by file by running:
 
     $ git diff [SHA_i] [SHA_f] -- [path/to/file.ext]
-
-### Avoid asking username (HTTPS connection)
-
-As a default, git will always ask for your username and password if you have your connection set up for an HTTPS connection. [Storing your credential](https://git-scm.com/book/es/v2/Git-Tools-Credential-Storage) is usually not a safe practice, but storing your username should not be so terrible and reduces in half the hassle in your pushes. 
-
-Check the `.git/config` file and add your username in the "url" section of the desired remote. For example, it should read something like `url = https://username@repository-url.com`.
 
 
 ### Overwrite branches (**dangerous**)
