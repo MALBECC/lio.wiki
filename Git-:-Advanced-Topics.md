@@ -54,6 +54,14 @@ Your working copy is the your current status, which may have files that are modi
     $ (list of files)
     $ git diff [SHA_0] -- [path/to/file_0.ext]
 
+### Newest common ancestor
+
+```
+$ git merge-base [SHA_0] [SHA_1]
+$ (SHA_OF_ANCESTOR)
+$ git log (--pretty=oneline) [SHA_OF_ANCESTOR]..[SHA_1]
+```
+
 
 ([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
