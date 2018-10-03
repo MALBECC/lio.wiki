@@ -10,7 +10,7 @@
 * Differences in your working copy
 * [Overwrite branches](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
-### [Section 3 - Management Tools]()
+### [Section 3 - Management Tools](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#section-3---management-tools-1)
 
 ## Section 1 - Setups
 
@@ -58,6 +58,12 @@ Your working copy is the your current status, which may have files that are modi
 ([Back to index](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#index))
 
 ## Section 3 - Management tools
+
+### Loading branches already in remotes
+
+````
+git branch [local_branch_name] [remote_name]/[branch_name]
+````
 
 ### Stashing
 
