@@ -35,6 +35,12 @@ You can clone repositories using https or ssh (you will need to set up the publi
 
 ## Section 2 - Comparing
 
+### Get sha and small-sha
+
+```
+$ git rev-parse (--short) [LONG_SHA/or/BRANCH_NAME]
+```
+
 ### Differences between commits
 
 When comparing two commits, it is usually a good idea to start by just checking/listing which files have been modified, and then see the differences in each one of them. To do this, run the following commands respectively:
