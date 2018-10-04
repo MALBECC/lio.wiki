@@ -73,6 +73,14 @@ $ git log (--pretty=oneline) [SHA_OF_ANCESTOR]..[SHA_1]
 
 ## Section 3 - Management tools
 
+### Deleting/Renaming branches
+
+```
+git branch -d the_local_branch
+git push origin :the_remote_branch
+git branch -m <oldname> <newname>
+```
+
 ### Loading branches already in remotes
 
 ````
