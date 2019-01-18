@@ -11,6 +11,7 @@
 * [Overwrite branches](https://github.com/nanolebrero/lio/wiki/Git-Usage#overwrite-branches-dangerous)
 
 ### [Section 3 - Management Tools](https://github.com/MALBECC/lio/wiki/Git-:-Advanced-Topics#section-3---management-tools-1)
+* [Crafting atomic commits](https://curiousprogrammer.io/blog/how-to-craft-your-changes-into-small-atomic-commits-using-git).
 
 ## Section 1 - Setups
 
