@@ -4,6 +4,11 @@ If you are going to use or develop for LIO, it is highly advisable that you do s
 
 This wiki is currently under construction.
 
+### INDEX
+
+* [Installing LIO]()
+* [Running LIO]()
+* [Developing for LIO]()
 
 
 ### Cloning LIO
