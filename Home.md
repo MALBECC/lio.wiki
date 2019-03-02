@@ -6,12 +6,12 @@ This wiki is currently under construction.
 
 ### INDEX
 
-* [Installing LIO]()
+* [Obtaining LIO]()
 * [Running LIO]()
 * [Developing for LIO]()
 
 
-### Cloning LIO
+## Obtaining LIO
 
 The easiest way to get a copy of LIO is to clone it using the https protocol. You don't need a github account for downloading content this way (cloning and pulling), so it is specially useful for users. The following command will create a folder named "local_lio" and will download there the code (you can change that name). Whenever you wish to update it, just run `$ git pull` from anywhere inside that folder.
 
@@ -41,6 +41,10 @@ About [Linking](https://serverfault.com/questions/279068/cant-find-so-in-the-sam
 > $ make clean
 
 > $ make install
+
+## Running LIO
+
+## Developing for LIO
 
 
 ***
