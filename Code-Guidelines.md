@@ -26,6 +26,10 @@ _"When a project reaches the point at which no one completely understands the im
 ### Unit Tests
 * [Fortran Framework Reference](https://sourceforge.net/projects/fortranxunit/) and [blogpost](https://www.software.ac.uk/blog/2016-09-28-look-fortran-unit-test-frameworks) about it. And [another one](http://jblevins.org/log/funit)
 
+### Others
+* **Try to apply the concept of single responsability principle.** Check [this wikipedia article](https://en.wikipedia.org/wiki/Single_responsibility_principle).
+
+
 # Fortran Code
 
 * **Use the `implicit none` statement in all program units:** main programs, loose subroutines and module scope. Procedures inside modules will automatically inherit it (exception: procedure specifications defined within interface blocks).
