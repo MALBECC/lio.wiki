@@ -11,17 +11,18 @@ In order to run LIO as a standalone, at least two files are needed:
 ```
 
 * One containing the input options in an &lio namelist, for example:
-
-    `&lio`
-    `natom       = 3`
-    `open        = f`
-    `charge      = 0`
-    `nunp        = 0`
-    `writeforces = t`
-    `mulliken    = t`
-    `dipole      = t`
-    `fukui       = t`
-    `&end`
+```
+    &lio
+    natom       = 3
+    open        = f
+    charge      = 0
+    nunp        = 0
+    writeforces = t
+    mulliken    = t
+    dipole      = t
+    fukui       = t
+    &end
+```
 
 Please be aware that the XYZ file should contain _atomic numbers_(8,1,6) and not _atom names_(O,H,C). Then, after sourcing liohome.sh (`$ source /LIODIR/liohome.sh`), LIO can be used via liosolo program:
 
