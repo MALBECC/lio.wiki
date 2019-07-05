@@ -2,6 +2,7 @@
 
 ## General Information
 * [Code Compilation](https://github.com/MALBECC/lio/wiki/Code-Compilation)
+* [Running LIO](https://github.com/MALBECC/lio/wiki/Running-LIO)
 * [External Libraries](https://github.com/MALBECC/lio/wiki/External-Libraries)
 
 ## Developer Guidelines
