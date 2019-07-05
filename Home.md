@@ -7,7 +7,6 @@ This wiki is currently under construction.
 ### INDEX
 
 * [Obtaining LIO]()
-* [Running LIO]()
 * [Developing for LIO]()
 
 ***
