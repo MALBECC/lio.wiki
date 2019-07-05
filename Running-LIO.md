@@ -1,11 +1,11 @@
 # LIO as a standalone.
 In order to run LIO as a standalone, at least two files are needed:
 * One containing atomic coordinates in XYZ format, for example:
-`3`
-`Water Molecule`
-`8   71.762448    35.512769     96.172805`
-`1   70.885172    36.746272     95.119946`
-`1   73.544272    35.969662     96.043066`
+`3
+Water Molecule
+8   71.762448    35.512769     96.172805
+1   70.885172    36.746272     95.119946
+1   73.544272    35.969662     96.043066`
 
 * One containing the input options in an &lio namelist, for example:
 `&lio`
