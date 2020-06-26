@@ -80,13 +80,11 @@ This is the last step before attempting a LIO compilation, and it is only necess
 This final step is identical to a normal LIO compilation, but additional flags should be added and more environment variables are needed.
 For a CPU-only compilation, execute the following lines:
 
-`
-export LIBINT_HOME=PATH/TO/LIBINT
+`export LIBINT_HOME=PATH/TO/LIBINT
 export LIBXC_HOME_CPU=PATH/TO/LIBXC
 export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:PATH/TO/EIGEN3
 
-make cuda=0 libint=1 libxc=1
-`
+make cuda=0 libint=1 libxc=1`
 
 Where PATH/TO/LIBINT is the installation path for LIBXC (the default for 2.6 is /usr/local/libint/2.6.0), PATH/TO/LIBXC is the installation path of LIBXC (as specified in the previous steps), and PATH/TO/EIGEN3 is the location of the Eigen3 include files (usually /usr/include/eigen3).
 
