@@ -66,10 +66,10 @@ Where LIBINTFOLDER is the downloaded libint folder (extracted or otherwise). You
 You can get the latest version of LIBXC [here](https://www.tddft.org/programs/libxc/download/). At the time of writing, version 5.0 works well with LIO. You should also create a destination folder for LIBXC installation files other than the standard, since for the GPU version you need both LIBXC in CPU *and* GPU.
 Extract the downloaded files, and go to the downloaded libxc folder. Then execute the following lines:
 
-`cmake -H. -Bobjdir -DCMAKE_INSTALL_PREFIX=/PATH/TO/LIBXC
-cd objdir && make
-make install
-`
+    `cmake -H. -Bobjdir -DCMAKE_INSTALL_PREFIX=/PATH/TO/LIBXC
+    cd objdir && make
+    make install
+    `
 
 Where PATH/TO/LIBXC refers to the folder which will contain the compiled files, libraries and such. If this is different from the downloaded folder, you may delete the downloaded files after installation.
 
@@ -80,11 +80,13 @@ This is the last step before attempting a LIO compilation, and it is only necess
 This final step is identical to a normal LIO compilation, but additional flags should be added and more environment variables are needed.
 For a CPU-only compilation, execute the following lines:
 
-`export LIBINT_HOME=PATH/TO/LIBINT
-export LIBXC_HOME_CPU=PATH/TO/LIBXC
-export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:PATH/TO/EIGEN3
-
-make cuda=0 libint=1 libxc=1`
+    `
+    export LIBINT_HOME=PATH/TO/LIBINT
+    export LIBXC_HOME_CPU=PATH/TO/LIBXC
+    export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:PATH/TO/EIGEN3
+    
+    make cuda=0 libint=1 libxc=1
+    `
 
 Where PATH/TO/LIBINT is the installation path for LIBXC (the default for 2.6 is /usr/local/libint/2.6.0), PATH/TO/LIBXC is the installation path of LIBXC (as specified in the previous steps), and PATH/TO/EIGEN3 is the location of the Eigen3 include files (usually /usr/include/eigen3).
 
