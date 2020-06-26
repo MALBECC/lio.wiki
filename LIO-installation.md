@@ -83,7 +83,7 @@ For a CPU-only compilation, execute the following lines:
     export LIBXC_HOME_CPU=PATH/TO/LIBXC_CPU
     export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:PATH/TO/EIGEN3
     
-    make cuda=0 libint=1 libxc=1
+    make cuda=0 precision=1 libint=1 libxc=1
 
 Where PATH/TO/LIBINT is the installation path for LIBINT (the default for 2.6 is /usr/local/libint/2.6.0), PATH/TO/LIBXC_CPU is the installation path of LIBXC CPU version (as specified in the previous steps), and PATH/TO/EIGEN3 is the location of the Eigen3 include files (usually /usr/include/eigen3).
 
@@ -94,7 +94,7 @@ For a GPU compilation, the process is similar, with PATH/TO/LIBXC_GPU pointing t
     export LIBXC_HOME_GPU=PATH/TO/LIBXC_GPU
     export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:PATH/TO/EIGEN3
     
-    make cuda=0 libint=1 libxc=2
+    make smXX=1 precision=1 libint=1 libxc=2
 
 Don't forget to source liohome.sh or add it to .bashrc, and congratulations!
 
