@@ -1,6 +1,8 @@
 ## [Home](https://github.com/MALBECC/lio/wiki)
 
-## General Information
+## User
+* [Installing LIO](https://github.com/MALBECC/lio/wiki/LIO-installation)
+## Developer
 * [Code Compilation](https://github.com/MALBECC/lio/wiki/Code-Compilation)
 * [Running LIO](https://github.com/MALBECC/lio/wiki/Running-LIO)
 * [External Libraries](https://github.com/MALBECC/lio/wiki/External-Libraries)
