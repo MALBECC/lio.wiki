@@ -46,8 +46,18 @@ As a side note, other relevant compilation options are:
 # Installing LIO with LIBXC and LIBINT
 A LIO with LIBXC+LIBINT compilation allows you to use several different XC functionals (both pure and hybrid). This is currently supported only in the develop branch, but it will be available as a main feature in future releases. As a prerrequisite for this installation, you must of course install first LIBINT and LIBXC.
 
-## Installing LIBINT.
+## Before installation
+Check whether the following packages are installed (if not, all of them can be easily installed via apt/yum): cmake, autoconf, eigen3 (libeigen3-dev) and boost (libboost-dev).
 
+## Installing LIBINT.
+You can get the latest version of *libint* from [here](https://github.com/evaleev/libint). The latest version (2.6) is currently supported.
+Extract the downloaded package, and create a "build" directory outside the libint folder. Then execute the following lines: 
+
+`../LIBINTFOLDER/configure --enable-eri2=1 --enable-eri=1 --enable-1body=1 --with-gnu-ld --enable-shared=yes --enable-static=no
+make
+make install
+`
+Where LIBINTFOLDER is the downloaded libint folder (extracted or otherwise). You may need sudo for the make install step, or change the installation prefix (check `../LIBINTFOLDER/configure --help` for more options).
 
 
 
