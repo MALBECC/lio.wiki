@@ -42,11 +42,6 @@ About [Linking](https://serverfault.com/questions/279068/cant-find-so-in-the-sam
 
 > $ make install
 
-## Running LIO
-
-## Developing for LIO
-
-
 ***
 ### Sources
 
