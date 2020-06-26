@@ -26,7 +26,7 @@ You must first download LIO from the MALBECC repo, then go to the downloaded LIO
 For a CPU-only installation, you need only run **make** within the main LIO folder, using the following options:
 `make cuda=0`
 
-For a GPU installation, please verify first that CUDA is already installed, and that the **CUDAHOME** environment variable is properly set (usually pointing to /usr/local/cuda). Then, run make with the following options:
+For a GPU installation, please verify first that CUDA is already installed, and that the **CUDA_HOME** environment variable is properly set (usually pointing to /usr/local/cuda). Then, run make with the following options:
 
 `make smXX=1`
 
@@ -41,6 +41,7 @@ After everything is successfully compiled, it is advisable to add the following 
 As a side note, other relevant compilation options are:
 * intel=2     - when using Intel FORTRAN/C++ compilers.
 * analytics=3 - enables debug information at compilation and runtime levels.
+* precision=1 - enable double precision throughout whole code (by default, XC calculations are done in single precision).
 
 ***
 # Installing LIO with LIBXC and LIBINT
