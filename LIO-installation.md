@@ -13,7 +13,7 @@ The bare minimum requirements for LIO include:
 * [NVIDIA CUDA](https://developer.nvidia.com/cuda-downloads) libraries for a GPU installation.
 
 Optional packages (that enable the full range of XC functionals) are:
-* [LIBXC](https://www.tddft.org/programs/libxc/download/), an exchange-correlation library.
+* [LIBXC](https://www.tddft.org/programs/libxc/download/), an exchange-correlation library. Their GPU version is not currently supported by LIO, but we provide our own [LIBXC GPU](https://github.com/MALBECC/libxc-gpu) version
 * [LIBINT](https://github.com/evaleev/libint), an electron gaussian integrals library.
 
 ***
@@ -34,7 +34,20 @@ Where **XX** should be replaced with the appropriate compute capability for a gi
 
 `make sm52=1 sm61=1 sm75=1`
 
-Other relevant compilation options are:
+After everything is successfully compiled, it is advisable to add the following line to your /home/USER/.bashrc, replacing /PATH/TO/LIO to the current LIO folder. This will configure all of the LIO-specific environment variables:
+
+`source PATH_TO_LIO/liohome.sh`
+
+As a side note, other relevant compilation options are:
 * intel=2     - when using Intel FORTRAN/C++ compilers.
 * analytics=3 - enables debug information at compilation and runtime levels.
+
+***
+# Installing LIO with LIBXC and LIBINT
+A LIO with LIBXC+LIBINT compilation allows you to use several different XC functionals (both pure and hybrid). This is currently supported only in the develop branch, but it will be available as a main feature in future releases. As a prerrequisite for this installation, you must of course install first LIBINT and LIBXC.
+
+## Installing LIBINT.
+
+
+
 
