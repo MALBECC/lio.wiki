@@ -45,9 +45,11 @@ As a side note, other relevant compilation options are:
 ***
 # Installing LIO with LIBXC and LIBINT
 A LIO with LIBXC+LIBINT compilation allows you to use several different XC functionals (both pure and hybrid). This is currently supported only in the develop branch, but it will be available as a main feature in future releases. As a prerrequisite for this installation, you must of course install first LIBINT and LIBXC.
+A fair warning, this installation is very time consuming (mostly due to libint), so expect to spend a few hours compiling LIBINT and another few when compiling LIO.
 
 ## Before installation
 Check whether the following packages are installed (if not, all of them can be easily installed via apt/yum): cmake, autoconf, eigen3 (libeigen3-dev) and boost (libboost-dev).
+In case you intend to run the GPU code, you also need a newer version of CMake (at least 3.8), which can be downloaded [here](https://cmake.org/download/). After download, extract the tar file and go to the new cmake folder, then run `/bootstrap && make && make install`. You may need sudo for the `make install` step; please refer to the CMake included readme for more options. Downloaded files may be deleted after installation.
 
 ## Installing LIBINT.
 You can get the latest version of *libint* from [here](https://github.com/evaleev/libint). The latest version (2.6) is currently supported.
@@ -57,7 +59,35 @@ Extract the downloaded package, and create a "build" directory outside the libin
 make
 make install
 `
-Where LIBINTFOLDER is the downloaded libint folder (extracted or otherwise). You may need sudo for the make install step, or change the installation prefix (check `../LIBINTFOLDER/configure --help` for more options).
 
+Where LIBINTFOLDER is the downloaded libint folder (extracted or otherwise). You may need sudo for the make install step, or change the installation prefix (check `../LIBINTFOLDER/configure --help` for more options). 
+
+## Installing LIBXC CPU version
+You can get the latest version of LIBXC [here](https://www.tddft.org/programs/libxc/download/). At the time of writing, version 5.0 works well with LIO. You should also create a destination folder for LIBXC installation files other than the standard, since for the GPU version you need both LIBXC in CPU *and* GPU.
+Extract the downloaded files, and go to the downloaded libxc folder. Then execute the following lines:
+
+`cmake -H. -Bobjdir -DCMAKE_INSTALL_PREFIX=/PATH/TO/LIBXC
+cd objdir && make
+make install
+`
+
+Where PATH/TO/LIBXC refers to the folder which will contain the compiled files, libraries and such. If this is different from the downloaded folder, you may delete the downloaded files after installation.
+
+## Installing LIBXC GPU version
+This is the last step before attempting a LIO compilation, and it is only necessary if you are going to run the GPU version of LIO. You must use our own version of the GPU LIBXC library, which can be found [here](https://github.com/MALBECC/libxc-gpu). Afterwards, follow the same steps as with the CPU version, keeping in mind that the CUDA_HOME environment should be set accordingly and that compilation may fail for older versions of CMAKE (see above on how to install a newer version).
+
+## Compiling LIO
+This final step is identical to a normal LIO compilation, but additional flags should be added and more environment variables are needed.
+For a CPU-only compilation, execute the following lines:
+
+`
+export LIBINT_HOME=PATH/TO/LIBINT
+export LIBXC_HOME_CPU=PATH/TO/LIBXC
+export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:PATH/TO/EIGEN3
+
+make cuda=0 libint=1 libxc=1
+`
+
+Where PATH/TO/LIBINT is the installation path for LIBXC (the default for 2.6 is /usr/local/libint/2.6.0), PATH/TO/LIBXC is the installation path of LIBXC (as specified in the previous steps), and PATH/TO/EIGEN3 is the location of the Eigen3 include files (usually /usr/include/eigen3).
 
 
