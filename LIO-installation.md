@@ -80,7 +80,7 @@ Where PATH/TO/LIBXC refers to the folder which will contain the compiled files, 
 This is the last step before attempting a LIO compilation, and it is only necessary if you are going to run the GPU version of LIO. You must use our own version of the GPU LIBXC library, which can be found [here](https://github.com/MALBECC/libxc-gpu). Afterwards, follow the same steps as with the CPU version, keeping in mind that the CUDA_HOME environment should be set accordingly and that compilation may fail for older versions of CMAKE (see above on how to install a newer version).
 
 ### Compiling LIO
-This final step is identical to a normal LIO compilation, but additional flags should be added and more environment variables are needed.
+This final step is identical to a normal LIO compilation, but additional flags should be added and more environment variables are needed. Be aware that only a full-double precision compilation is possible for these cases (precision=1).
 For a CPU-only compilation, execute the following lines:
 
     export LIBINT_HOME=PATH/TO/LIBINT
