@@ -58,6 +58,7 @@ In case you intend to run the GPU code, you also need a newer version of CMake (
 You can get the latest version of *libint* from [here](https://github.com/evaleev/libint). The latest version (2.6) is currently supported.
 Extract the downloaded package, and within the extracted folder run the provided `autogen.sh`. Then create a "build" directory outside the libint folder, and change to that directory. Then execute the following lines: 
 
+    export CXXFLAGS='-std=c++11'
     ../LIBINTFOLDER/configure --enable-eri2=1 --enable-eri=1 --enable-1body=1 --with-gnu-ld --enable-shared=yes --enable-static=no
     make
     make install
