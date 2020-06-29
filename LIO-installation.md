@@ -50,7 +50,7 @@ A fair warning, this installation is very time consuming (mostly due to libint),
 
 ### Before installation
 Check whether the following packages are installed (if not, all of them can be easily installed via apt/yum): cmake, autoconf, eigen3 (libeigen3-dev) and boost (libboost-dev).
-In case you intend to run the GPU code, you also need a newer version of CMake (at least 3.8), which can be downloaded [here](https://cmake.org/download/). After download, extract the tar file and go to the new cmake folder, then run `/bootstrap && make && make install`. You may need sudo for the `make install` step; please refer to the CMake included readme for more options. Downloaded files may be deleted after installation.
+In case you intend to run the GPU code, you also need a newer version of CMake (at least 3.8), which can be downloaded [here](https://cmake.org/download/). After download, extract the tar file and go to the new cmake folder, then run `./bootstrap && make && make install`. You may need sudo for the `make install` step; please refer to the CMake included readme for more options. Downloaded files may be deleted after installation.
 
 ### Installing LIBINT
 You can get the latest version of *libint* from [here](https://github.com/evaleev/libint). The latest version (2.6) is currently supported.
