@@ -63,7 +63,7 @@ Extract the downloaded package, and within the extracted folder run the provided
     make
     make install
 
-> More expert users may know about the `0--with-cartgauss-ordering` option for LIBINT. Avoid this option with LIO, and leave it as *standard*.
+> More expert users may know about the `--with-cartgauss-ordering` option for LIBINT. Avoid this option with LIO, and leave it as *standard*.
 
 Where LIBINTFOLDER is the downloaded libint folder (extracted or otherwise). You may need sudo for the make install step, or change the installation prefix (check `../LIBINTFOLDER/configure --help` for more options). 
 
