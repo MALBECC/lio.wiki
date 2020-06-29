@@ -43,6 +43,8 @@ As a side note, other relevant compilation options are:
 * analytics=3 - enables debug information at compilation and runtime levels.
 * precision=1 - enable double precision throughout whole code (by default, XC calculations are done in single precision).
 
+So congratulations, you have your LIO sucessfully installed. If you want to be sure everything is in order, go to the /tests folder in LIO and run `new_tests.py`.
+
 ***
 # Installing LIO with LIBXC and LIBINT
 A LIO with LIBXC+LIBINT compilation allows you to use several different XC functionals (both pure and hybrid). This is currently supported only in the develop branch, but it will be available as a main feature in future releases. As a prerrequisite for this installation, you must of course install first LIBINT and LIBXC.
@@ -62,8 +64,6 @@ Extract the downloaded package, and within the extracted folder run the provided
 
 > More expert users may know about the `0--with-cartgauss-ordering` option for LIBINT. Avoid this option with LIO, and leave it as *standard*.
 
-
-
 Where LIBINTFOLDER is the downloaded libint folder (extracted or otherwise). You may need sudo for the make install step, or change the installation prefix (check `../LIBINTFOLDER/configure --help` for more options). 
 
 ### Installing LIBXC CPU version
@@ -80,7 +80,7 @@ Where PATH/TO/LIBXC refers to the folder which will contain the compiled files, 
 This is the last step before attempting a LIO compilation, and it is only necessary if you are going to run the GPU version of LIO. You must use our own version of the GPU LIBXC library, which can be found [here](https://github.com/MALBECC/libxc-gpu). Afterwards, follow the same steps as with the CPU version, keeping in mind that the CUDA_HOME environment should be set accordingly and that compilation may fail for older versions of CMAKE (see above on how to install a newer version).
 
 ### Compiling LIO
-This final step is identical to a normal LIO compilation, but additional flags should be added and more environment variables are needed. Be aware that only a full-double precision compilation is possible for these cases (precision=1).
+This final step is identical to a normal LIO compilation, but additional flags should be added and more environment variables are needed. Remember that, for now, this functionality is only available in the develop branch, so before attempting anything do not forget to `git checkout develop`. Be aware that only a full-double precision compilation is possible for these cases (`precision=1`).
 For a CPU-only compilation, execute the following lines:
 
     export LIBINT_HOME=PATH/TO/LIBINT
