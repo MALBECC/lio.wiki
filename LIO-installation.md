@@ -86,6 +86,7 @@ For a CPU-only compilation, execute the following lines:
 
     export LIBINT_HOME=PATH/TO/LIBINT
     export LIBXC_HOME_CPU=PATH/TO/LIBXC_CPU
+    export _D_LIBRARY_PATH=$LD_LIBRARY_PATH:$LIBINT_HOME/lib
     export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:PATH/TO/EIGEN3
     
     make cuda=0 precision=1 libint=1 libxc=1
@@ -97,6 +98,7 @@ For a GPU compilation, the process is similar, with PATH/TO/LIBXC_GPU pointing t
     export LIBINT_HOME=PATH/TO/LIBINT
     export LIBXC_HOME_CPU=PATH/TO/LIBXC_CPU
     export LIBXC_HOME_GPU=PATH/TO/LIBXC_GPU
+    export _D_LIBRARY_PATH=$LD_LIBRARY_PATH:$LIBINT_HOME/lib
     export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:PATH/TO/EIGEN3
     
     make smXX=1 precision=1 libint=1 libxc=2
