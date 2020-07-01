@@ -24,6 +24,7 @@ You must first download LIO from the MALBECC repo, then go to the downloaded LIO
 > `git checkout develop`
 
 For a CPU-only installation, you need only run **make** within the main LIO folder, using the following options:
+
 `make cuda=0`
 
 For a GPU installation, please verify first that CUDA is already installed, and that the **CUDA_HOME** environment variable is properly set (usually pointing to /usr/local/cuda). Then, run make with the following options:
@@ -98,7 +99,7 @@ For a GPU compilation, the process is similar, with PATH/TO/LIBXC_GPU pointing t
     export LIBINT_HOME=PATH/TO/LIBINT
     export LIBXC_HOME_CPU=PATH/TO/LIBXC_CPU
     export LIBXC_HOME_GPU=PATH/TO/LIBXC_GPU
-    export _D_LIBRARY_PATH=$LD_LIBRARY_PATH:$LIBINT_HOME/lib
+    export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$LIBINT_HOME/lib
     export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:PATH/TO/EIGEN3
     
     make smXX=1 precision=1 libint=1 libxc=2
