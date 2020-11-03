@@ -3,6 +3,7 @@
 ## Users
 * [Installing LIO](https://github.com/MALBECC/lio/wiki/LIO-installation)
 * [Installing LIO with MM](https://github.com/MALBECC/lio/wiki/LIO-plus-MM-software)
+* [Running CDFT](https://github.com/MALBECC/lio/wiki/Running-single-point-calculations)
 * [Running CDFT](https://github.com/MALBECC/lio/wiki/Running-Constrained-DFT-Calculations)
 ## Developers
 * [Code Compilation](https://github.com/MALBECC/lio/wiki/Code-Compilation)
