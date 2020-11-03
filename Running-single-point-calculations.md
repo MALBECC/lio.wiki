@@ -27,7 +27,7 @@ oxygen molecule:
 
 The input file above requests a calculation using the 6-31G* basis set (by default LIO only supports the PBE functional). natom indicates the number of atoms in the system and is mandatory except when using LIO as a QM/MM library. Charge indicates the total charge in the system, while open = t requests an open shell calculation (open = f, or not including it, is closed shell). nunp indicates the number of _unpaired electrons_, and **NOT** the multiplicity  (nunp = multiplicity -1).
 
-Now that we have our input files, lets call them oxy.in and oxy.xyz, we can simply run LIO as:
+Now that we have our input files, lets call them ``oxy.in`` and ``oxy.xyz``, we can simply run LIO as:
 
 ```
 liosolo -i oxy.in -c oxy.xyz > outputfile
