@@ -9,11 +9,11 @@
 * [Code Compilation](https://github.com/MALBECC/lio/wiki/Code-Compilation)
 * [Running LIO](https://github.com/MALBECC/lio/wiki/Running-LIO)
 * [External Libraries](https://github.com/MALBECC/lio/wiki/External-Libraries)
+* [Code Overview](https://github.com/MALBECC/lio/wiki/Code-Overview)
 
 ## Developer Guidelines
 * [General Overview](https://github.com/MALBECC/lio/wiki/General-Overview)
 * [Makefile Structure](https://github.com/MALBECC/lio/wiki/Makefile-Structure)
-* [Code Structure](https://github.com/MALBECC/lio/wiki/Code-Structure)
 * [Code Guidelines](https://github.com/MALBECC/lio/wiki/Code-Guidelines)
 * [Development Workflow](https://github.com/MALBECC/lio/wiki/Development-Workflow)
 * [Git : Basic Usage](https://github.com/MALBECC/lio/wiki/Git-:-Basic-Usage)
