@@ -20,7 +20,7 @@ Among the most commonly used data structures, we find:
 
 ## LIO Runtime flow.
 LIO runtime excecution can be easily divided in two major steps: initializations and calculations. In the following figures, purple represents excecutables, blue is for lioamber (FORTRAN) routines, red is for g2g (C++/CUDA) routines, and green is for general comments.
-Forces for external programs (AMBER, GROMACS, HYBRID) are calculated separately. 
+Forces for external programs (AMBER, GROMACS, HYBRID) are calculated separately, and are included here as a third step.
 
 ### LIO initialization
 In this section all relevant arrays are allocated, input options are read and some pre-calculations, such as factorials, are done.
@@ -31,3 +31,4 @@ In this step only a few arrays are reallocated.
 ![](https://i.imgur.com/aUB6QO5.png)
 
 ### LIO external forces calculation
+![](https://i.imgur.com/8qmXYAr.png)
