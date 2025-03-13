@@ -72,7 +72,7 @@ Where LIBINTFOLDER is the downloaded libint folder (extracted or otherwise). You
 You can get the latest version of LIBXC [here](https://www.tddft.org/programs/libxc/download/). At the time of writing, version 5.0 works well with LIO. You should also create a destination folder for LIBXC installation files other than the standard, since for the GPU version you need both LIBXC in CPU *and* GPU.
 Extract the downloaded files, and go to the downloaded libxc folder. Then execute the following lines:
 
-    cmake -H. -Bobjdir -DCMAKE_INSTALL_PREFIX=/PATH/TO/LIBXC
+    cmake -H. -Bobjdir -DCMAKE_INSTALL_PREFIX=/PATH/TO/LIBXC -DBUILD_SHARED_LIBS=ON -DDISABLE_KXC=OFF
     cd objdir && make
     make install
 
